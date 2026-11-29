@@ -4,7 +4,7 @@
   "title": "Gio_Lopez",
   "description": "American football player",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/UNC_vs_Richmond_2025_-_006_%28Lopez%29.jpg?width=64",
-  "total": 40892,
+  "total": 52196,
   "monthly": [
     {
       "period": "2025-09",
@@ -13,6 +13,10 @@
     {
       "period": "2026-09",
       "views": 9108
+    },
+    {
+      "period": "2026-11",
+      "views": 11304
     }
   ],
   "yearly": [
@@ -22,7 +26,7 @@
     },
     {
       "period": "2026",
-      "views": 9108
+      "views": 20412
     }
   ]
 }

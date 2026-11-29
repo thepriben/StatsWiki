@@ -1,0 +1,40 @@
+{
+  "qid": "Q908848",
+  "label": "Devo",
+  "title": "Devo",
+  "description": "American rock band",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Devo_2025.jpg?width=64",
+  "total": 120771,
+  "monthly": [
+    {
+      "period": "2020-05",
+      "views": 18683
+    },
+    {
+      "period": "2025-02",
+      "views": 39670
+    },
+    {
+      "period": "2025-08",
+      "views": 41993
+    },
+    {
+      "period": "2026-11",
+      "views": 20425
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2020",
+      "views": 18683
+    },
+    {
+      "period": "2025",
+      "views": 81663
+    },
+    {
+      "period": "2026",
+      "views": 20425
+    }
+  ]
+}

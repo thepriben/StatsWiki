@@ -4,7 +4,7 @@
   "title": "Corey_Harrison",
   "description": "American pawnbroker and television personality",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Corey_from_Pawn_Stars_%28cropped%29.jpg?width=64",
-  "total": 790670,
+  "total": 803193,
   "monthly": [
     {
       "period": "2016-03",
@@ -37,6 +37,10 @@
     {
       "period": "2026-06",
       "views": 54964
+    },
+    {
+      "period": "2026-11",
+      "views": 12523
     }
   ],
   "yearly": [
@@ -58,7 +62,7 @@
     },
     {
       "period": "2026",
-      "views": 150700
+      "views": 163223
     }
   ]
 }

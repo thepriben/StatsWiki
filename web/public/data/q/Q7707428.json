@@ -1,0 +1,52 @@
+{
+  "qid": "Q7707428",
+  "label": "Texas A&M Aggies football",
+  "title": "Texas_A&M_Aggies_football",
+  "description": "Texas A&M University American football team",
+  "image": "",
+  "total": 101052,
+  "monthly": [
+    {
+      "period": "2021-10",
+      "views": 23606
+    },
+    {
+      "period": "2024-09",
+      "views": 13287
+    },
+    {
+      "period": "2025-10",
+      "views": 10429
+    },
+    {
+      "period": "2025-11",
+      "views": 21318
+    },
+    {
+      "period": "2025-12",
+      "views": 21781
+    },
+    {
+      "period": "2026-11",
+      "views": 10631
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2021",
+      "views": 23606
+    },
+    {
+      "period": "2024",
+      "views": 13287
+    },
+    {
+      "period": "2025",
+      "views": 53528
+    },
+    {
+      "period": "2026",
+      "views": 10631
+    }
+  ]
+}

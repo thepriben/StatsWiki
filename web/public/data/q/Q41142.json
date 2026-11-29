@@ -4,7 +4,7 @@
   "title": "Jane_Fonda",
   "description": "American actress and activist",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Jane_Fonda_1963.jpg?width=64",
-  "total": 16369803,
+  "total": 16379919,
   "monthly": [
     {
       "period": "2015-07",
@@ -421,6 +421,10 @@
     {
       "period": "2026-09",
       "views": 193106
+    },
+    {
+      "period": "2026-11",
+      "views": 10116
     }
   ],
   "yearly": [
@@ -470,7 +474,7 @@
     },
     {
       "period": "2026",
-      "views": 1077361
+      "views": 1087477
     }
   ]
 }

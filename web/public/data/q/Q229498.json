@@ -4,7 +4,7 @@
   "title": "Chaka_Khan",
   "description": "American singer (born 1953)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Chaka_Khan_in_Chris_March_01_%28cropped%29.jpg?width=64",
-  "total": 1564369,
+  "total": 1601867,
   "monthly": [
     {
       "period": "2015-09",
@@ -121,6 +121,10 @@
     {
       "period": "2026-09",
       "views": 47367
+    },
+    {
+      "period": "2026-11",
+      "views": 37498
     }
   ],
   "yearly": [
@@ -166,7 +170,7 @@
     },
     {
       "period": "2026",
-      "views": 113415
+      "views": 150913
     }
   ]
 }

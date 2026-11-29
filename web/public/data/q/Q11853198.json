@@ -1,0 +1,44 @@
+{
+  "qid": "Q11853198",
+  "label": "dishwasher salmon",
+  "title": "Dishwasher_salmon",
+  "description": "American fish dish",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/2008-08-05ExtremeCooking010.jpg?width=64",
+  "total": 219320,
+  "monthly": [
+    {
+      "period": "2021-07",
+      "views": 82561
+    },
+    {
+      "period": "2022-10",
+      "views": 19548
+    },
+    {
+      "period": "2023-04",
+      "views": 86251
+    },
+    {
+      "period": "2026-11",
+      "views": 30960
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2021",
+      "views": 82561
+    },
+    {
+      "period": "2022",
+      "views": 19548
+    },
+    {
+      "period": "2023",
+      "views": 86251
+    },
+    {
+      "period": "2026",
+      "views": 30960
+    }
+  ]
+}

@@ -4,7 +4,7 @@
   "title": "Nastassja_Kinski",
   "description": "German actress",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Nastassja_Kinski_%282%29_crop.jpg?width=64",
-  "total": 440213,
+  "total": 451862,
   "monthly": [
     {
       "period": "2017-09",
@@ -37,6 +37,10 @@
     {
       "period": "2026-09",
       "views": 62039
+    },
+    {
+      "period": "2026-11",
+      "views": 11649
     }
   ],
   "yearly": [
@@ -66,7 +70,7 @@
     },
     {
       "period": "2026",
-      "views": 163039
+      "views": 174688
     }
   ]
 }

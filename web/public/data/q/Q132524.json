@@ -4,7 +4,7 @@
   "title": "Ayn_Rand",
   "description": "Russian-born American writer and public philosopher (1905–1982)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ayn_Rand_%281943_Talbot_portrait%29.jpg?width=64",
-  "total": 321211,
+  "total": 329682,
   "monthly": [
     {
       "period": "2016-05",
@@ -77,6 +77,10 @@
     {
       "period": "2026-08",
       "views": 9879
+    },
+    {
+      "period": "2026-11",
+      "views": 8471
     }
   ],
   "yearly": [
@@ -118,7 +122,7 @@
     },
     {
       "period": "2026",
-      "views": 45281
+      "views": 53752
     }
   ]
 }

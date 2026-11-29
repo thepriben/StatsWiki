@@ -4,17 +4,21 @@
   "title": "A_Christmas_Carol_(1999_film)",
   "description": "1999 television film directed by David Hugh Jones",
   "image": "",
-  "total": 7912,
+  "total": 17490,
   "monthly": [
     {
       "period": "2026-10",
       "views": 7912
+    },
+    {
+      "period": "2026-11",
+      "views": 9578
     }
   ],
   "yearly": [
     {
       "period": "2026",
-      "views": 7912
+      "views": 17490
     }
   ]
 }

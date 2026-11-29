@@ -4,7 +4,7 @@
   "title": "Vox_(political_party)",
   "description": "Spanish political party",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/VOX_logo.svg?width=64",
-  "total": 156786,
+  "total": 165038,
   "monthly": [
     {
       "period": "2019-04",
@@ -21,6 +21,10 @@
     {
       "period": "2026-10",
       "views": 11215
+    },
+    {
+      "period": "2026-11",
+      "views": 8252
     }
   ],
   "yearly": [
@@ -34,7 +38,7 @@
     },
     {
       "period": "2026",
-      "views": 11215
+      "views": 19467
     }
   ]
 }

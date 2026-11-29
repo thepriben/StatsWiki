@@ -4,7 +4,7 @@
   "title": "Teddy_Swims",
   "description": "American singer-songwriter",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Teddy_Swims_Warner_Records.jpg?width=64",
-  "total": 3290344,
+  "total": 3355412,
   "monthly": [
     {
       "period": "2022-08",
@@ -109,6 +109,10 @@
     {
       "period": "2026-10",
       "views": 25154
+    },
+    {
+      "period": "2026-11",
+      "views": 65068
     }
   ],
   "yearly": [
@@ -130,7 +134,7 @@
     },
     {
       "period": "2026",
-      "views": 147319
+      "views": 212387
     }
   ]
 }

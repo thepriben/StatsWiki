@@ -4,7 +4,7 @@
   "title": "Bo_Jackson",
   "description": "American football and baseball player (born 1962)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Bo_Jackson%2C_2011_NCAA_Honors_Celebration%2C_San_Antonio%2C_TX.jpg?width=64",
-  "total": 622346,
+  "total": 634387,
   "monthly": [
     {
       "period": "2015-07",
@@ -101,6 +101,10 @@
     {
       "period": "2026-09",
       "views": 13560
+    },
+    {
+      "period": "2026-11",
+      "views": 12041
     }
   ],
   "yearly": [
@@ -142,7 +146,7 @@
     },
     {
       "period": "2026",
-      "views": 69737
+      "views": 81778
     }
   ]
 }

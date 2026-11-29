@@ -4,7 +4,7 @@
   "title": "The_Vision_(professional_wrestling)",
   "description": "professional wrestling stable in WWE",
   "image": "",
-  "total": 119777,
+  "total": 145386,
   "monthly": [
     {
       "period": "2025-08",
@@ -29,6 +29,10 @@
     {
       "period": "2026-07",
       "views": 15824
+    },
+    {
+      "period": "2026-11",
+      "views": 25609
     }
   ],
   "yearly": [
@@ -38,7 +42,7 @@
     },
     {
       "period": "2026",
-      "views": 15824
+      "views": 41433
     }
   ]
 }
