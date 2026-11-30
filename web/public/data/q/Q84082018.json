@@ -4,7 +4,7 @@
   "title": "2023_Spanish_general_election",
   "description": "vote for the 15th Cortes Generales",
   "image": "",
-  "total": 466962,
+  "total": 521739,
   "monthly": [
     {
       "period": "2023-05",
@@ -17,6 +17,10 @@
     {
       "period": "2026-10",
       "views": 16381
+    },
+    {
+      "period": "2026-11",
+      "views": 54777
     }
   ],
   "yearly": [
@@ -26,7 +30,7 @@
     },
     {
       "period": "2026",
-      "views": 16381
+      "views": 71158
     }
   ]
 }

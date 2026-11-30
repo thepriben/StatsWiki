@@ -4,7 +4,7 @@
   "title": "Édith_Piaf",
   "description": "French singer (1915–1963)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Piaf_Harcourt_1946_2.jpg?width=64",
-  "total": 200681,
+  "total": 215734,
   "monthly": [
     {
       "period": "2015-12",
@@ -25,6 +25,10 @@
     {
       "period": "2026-07",
       "views": 21159
+    },
+    {
+      "period": "2026-11",
+      "views": 15053
     }
   ],
   "yearly": [
@@ -46,7 +50,7 @@
     },
     {
       "period": "2026",
-      "views": 21159
+      "views": 36212
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Sumar_(electoral_platform)",
   "description": "political alliance in Spain",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Sumar_logo.svg?width=64",
-  "total": 62173,
+  "total": 71351,
   "monthly": [
     {
       "period": "2023-07",
@@ -13,6 +13,10 @@
     {
       "period": "2026-10",
       "views": 8503
+    },
+    {
+      "period": "2026-11",
+      "views": 9178
     }
   ],
   "yearly": [
@@ -22,7 +26,7 @@
     },
     {
       "period": "2026",
-      "views": 8503
+      "views": 17681
     }
   ]
 }

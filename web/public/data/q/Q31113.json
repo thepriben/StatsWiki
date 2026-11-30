@@ -1,0 +1,64 @@
+{
+  "qid": "Q31113",
+  "label": "Kuomintang",
+  "title": "Kuomintang",
+  "description": "Republic of China political party",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Emblem_of_the_Kuomintang.svg?width=64",
+  "total": 251133,
+  "monthly": [
+    {
+      "period": "2016-01",
+      "views": 12639
+    },
+    {
+      "period": "2020-01",
+      "views": 17430
+    },
+    {
+      "period": "2022-08",
+      "views": 35393
+    },
+    {
+      "period": "2022-11",
+      "views": 29799
+    },
+    {
+      "period": "2024-01",
+      "views": 96260
+    },
+    {
+      "period": "2024-11",
+      "views": 13426
+    },
+    {
+      "period": "2026-04",
+      "views": 37687
+    },
+    {
+      "period": "2026-11",
+      "views": 8499
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2016",
+      "views": 12639
+    },
+    {
+      "period": "2020",
+      "views": 17430
+    },
+    {
+      "period": "2022",
+      "views": 65192
+    },
+    {
+      "period": "2024",
+      "views": 109686
+    },
+    {
+      "period": "2026",
+      "views": 46186
+    }
+  ]
+}

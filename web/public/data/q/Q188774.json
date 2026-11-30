@@ -4,7 +4,7 @@
   "title": "Ambergris",
   "description": "substance produced in the digestive system of sperm whales",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ambergris%2C_Skagway_Museum.JPG?width=64",
-  "total": 660928,
+  "total": 704277,
   "monthly": [
     {
       "period": "2015-09",
@@ -65,6 +65,10 @@
     {
       "period": "2026-10",
       "views": 15622
+    },
+    {
+      "period": "2026-11",
+      "views": 43349
     }
   ],
   "yearly": [
@@ -98,7 +102,7 @@
     },
     {
       "period": "2026",
-      "views": 15622
+      "views": 58971
     }
   ]
 }

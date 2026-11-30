@@ -4,7 +4,7 @@
   "title": "John_Denver",
   "description": "American singer (1943–1997)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/John_Denver_1975.JPG?width=64",
-  "total": 1679545,
+  "total": 1695053,
   "monthly": [
     {
       "period": "2015-08",
@@ -193,6 +193,10 @@
     {
       "period": "2026-10",
       "views": 24443
+    },
+    {
+      "period": "2026-11",
+      "views": 15508
     }
   ],
   "yearly": [
@@ -238,7 +242,7 @@
     },
     {
       "period": "2026",
-      "views": 178437
+      "views": 193945
     }
   ]
 }

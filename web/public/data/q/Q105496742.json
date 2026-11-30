@@ -4,7 +4,7 @@
   "title": "Alex_Golesh",
   "description": "American football coach",
   "image": "",
-  "total": 477479,
+  "total": 541677,
   "monthly": [
     {
       "period": "2023-09",
@@ -37,6 +37,10 @@
     {
       "period": "2026-10",
       "views": 34778
+    },
+    {
+      "period": "2026-11",
+      "views": 64198
     }
   ],
   "yearly": [
@@ -54,7 +58,7 @@
     },
     {
       "period": "2026",
-      "views": 76037
+      "views": 140235
     }
   ]
 }

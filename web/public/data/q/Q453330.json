@@ -2,9 +2,9 @@
   "qid": "Q453330",
   "label": "Mike Love",
   "title": "Mike_Love",
-  "description": "American singer",
+  "description": "American singer and lyricist (1941–2026)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mike_Love_2022_%28cropped%29.jpg?width=64",
-  "total": 733101,
+  "total": 1161331,
   "monthly": [
     {
       "period": "2016-05",
@@ -53,6 +53,10 @@
     {
       "period": "2026-10",
       "views": 66090
+    },
+    {
+      "period": "2026-11",
+      "views": 428230
     }
   ],
   "yearly": [
@@ -94,7 +98,7 @@
     },
     {
       "period": "2026",
-      "views": 66090
+      "views": 494320
     }
   ]
 }

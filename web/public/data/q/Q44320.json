@@ -4,7 +4,7 @@
   "title": "Thriller_(album)",
   "description": "1982 studio album by Michael Jackson",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Thrillerlog.png?width=64",
-  "total": 955303,
+  "total": 969271,
   "monthly": [
     {
       "period": "2022-11",
@@ -33,6 +33,10 @@
     {
       "period": "2026-06",
       "views": 156322
+    },
+    {
+      "period": "2026-11",
+      "views": 13968
     }
   ],
   "yearly": [
@@ -50,7 +54,7 @@
     },
     {
       "period": "2026",
-      "views": 887757
+      "views": 901725
     }
   ]
 }

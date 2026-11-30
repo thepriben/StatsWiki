@@ -4,7 +4,7 @@
   "title": "The_Rose_Tattoo_(film)",
   "description": "1955 film directed by Daniel Mann",
   "image": "",
-  "total": 55241,
+  "total": 65182,
   "monthly": [
     {
       "period": "2017-08",
@@ -17,6 +17,10 @@
     {
       "period": "2026-07",
       "views": 13011
+    },
+    {
+      "period": "2026-11",
+      "views": 9941
     }
   ],
   "yearly": [
@@ -30,7 +34,7 @@
     },
     {
       "period": "2026",
-      "views": 13011
+      "views": 22952
     }
   ]
 }

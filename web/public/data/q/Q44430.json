@@ -4,7 +4,7 @@
   "title": "Vince_McMahon",
   "description": "American professional wrestling promoter (born 1945)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Vince_McMahon_2.jpg?width=64",
-  "total": 6504920,
+  "total": 6514104,
   "monthly": [
     {
       "period": "2015-08",
@@ -285,6 +285,10 @@
     {
       "period": "2026-08",
       "views": 25670
+    },
+    {
+      "period": "2026-11",
+      "views": 9184
     }
   ],
   "yearly": [
@@ -334,7 +338,7 @@
     },
     {
       "period": "2026",
-      "views": 218477
+      "views": 227661
     }
   ]
 }

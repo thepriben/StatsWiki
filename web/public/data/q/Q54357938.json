@@ -4,7 +4,7 @@
   "title": "Tom_Grennan",
   "description": "English singer-songwriter",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tom_Grennan_%282021%29.jpg?width=64",
-  "total": 428212,
+  "total": 445915,
   "monthly": [
     {
       "period": "2021-02",
@@ -61,6 +61,10 @@
     {
       "period": "2026-08",
       "views": 9705
+    },
+    {
+      "period": "2026-11",
+      "views": 17703
     }
   ],
   "yearly": [
@@ -86,7 +90,7 @@
     },
     {
       "period": "2026",
-      "views": 9705
+      "views": 27408
     }
   ]
 }

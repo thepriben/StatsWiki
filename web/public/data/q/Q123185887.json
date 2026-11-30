@@ -4,7 +4,7 @@
   "title": "Anora",
   "description": "2024 film directed by Sean Baker",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Anora_logo.svg?width=64",
-  "total": 9160347,
+  "total": 9170725,
   "monthly": [
     {
       "period": "2024-12",
@@ -69,6 +69,10 @@
     {
       "period": "2026-10",
       "views": 8375
+    },
+    {
+      "period": "2026-11",
+      "views": 10378
     }
   ],
   "yearly": [
@@ -82,7 +86,7 @@
     },
     {
       "period": "2026",
-      "views": 239947
+      "views": 250325
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Davis_Cup",
   "description": "annual international team competition in men's tennis",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Davis_Cup_Praha_%C4%8CRo_2012-11-28_cropped_1.jpg?width=64",
-  "total": 731951,
+  "total": 745356,
   "monthly": [
     {
       "period": "2015-07",
@@ -77,6 +77,10 @@
     {
       "period": "2026-09",
       "views": 10100
+    },
+    {
+      "period": "2026-11",
+      "views": 13405
     }
   ],
   "yearly": [
@@ -114,7 +118,7 @@
     },
     {
       "period": "2026",
-      "views": 10100
+      "views": 23505
     }
   ]
 }

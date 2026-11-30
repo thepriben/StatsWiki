@@ -1,0 +1,32 @@
+{
+  "qid": "Q12020",
+  "label": "Google News",
+  "title": "Google_News",
+  "description": "news aggregator and app developed by Google",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Google_News_2015.svg?width=64",
+  "total": 524134,
+  "monthly": [
+    {
+      "period": "2021-08",
+      "views": 329943
+    },
+    {
+      "period": "2021-09",
+      "views": 185218
+    },
+    {
+      "period": "2026-11",
+      "views": 8973
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2021",
+      "views": 515161
+    },
+    {
+      "period": "2026",
+      "views": 8973
+    }
+  ]
+}

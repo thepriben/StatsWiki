@@ -4,7 +4,7 @@
   "title": "Malaysia",
   "description": "country in Southeast Asia",
   "image": "",
-  "total": 13258800,
+  "total": 13267467,
   "monthly": [
     {
       "period": "2015-07",
@@ -469,6 +469,10 @@
     {
       "period": "2026-10",
       "views": 22499
+    },
+    {
+      "period": "2026-11",
+      "views": 8667
     }
   ],
   "yearly": [
@@ -518,7 +522,7 @@
     },
     {
       "period": "2026",
-      "views": 63101
+      "views": 71768
     }
   ]
 }

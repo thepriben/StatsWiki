@@ -4,7 +4,7 @@
   "title": "Enzo_Fernández",
   "description": "Argentine footballer (born 2001)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Enzo_Fernandez_Argentina_v_Spain_19_July_2026-050_%28cropped%29.jpg?width=64",
-  "total": 3234291,
+  "total": 3243287,
   "monthly": [
     {
       "period": "2016-01",
@@ -109,6 +109,10 @@
     {
       "period": "2026-09",
       "views": 263634
+    },
+    {
+      "period": "2026-11",
+      "views": 8996
     }
   ],
   "yearly": [
@@ -146,7 +150,7 @@
     },
     {
       "period": "2026",
-      "views": 1323768
+      "views": 1332764
     }
   ]
 }

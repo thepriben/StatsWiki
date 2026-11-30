@@ -4,7 +4,7 @@
   "title": "Minka_Kelly",
   "description": "American actress",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Minka_Kelly_in_2020.png?width=64",
-  "total": 3938364,
+  "total": 3947020,
   "monthly": [
     {
       "period": "2015-07",
@@ -153,6 +153,10 @@
     {
       "period": "2026-10",
       "views": 26670
+    },
+    {
+      "period": "2026-11",
+      "views": 8656
     }
   ],
   "yearly": [
@@ -198,7 +202,7 @@
     },
     {
       "period": "2026",
-      "views": 579790
+      "views": 588446
     }
   ]
 }

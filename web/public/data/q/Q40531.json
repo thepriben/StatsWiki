@@ -4,7 +4,7 @@
   "title": "John_Wayne",
   "description": "American actor (1907–1979)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/John_Wayne_-_still_portrait.jpg?width=64",
-  "total": 7642668,
+  "total": 7652671,
   "monthly": [
     {
       "period": "2015-07",
@@ -437,6 +437,10 @@
     {
       "period": "2026-09",
       "views": 18096
+    },
+    {
+      "period": "2026-11",
+      "views": 10003
     }
   ],
   "yearly": [
@@ -486,7 +490,7 @@
     },
     {
       "period": "2026",
-      "views": 85205
+      "views": 95208
     }
   ]
 }

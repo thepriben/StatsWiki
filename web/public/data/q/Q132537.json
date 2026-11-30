@@ -4,7 +4,7 @@
   "title": "J._Robert_Oppenheimer",
   "description": "American theoretical physicist (1904–1967)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Oppenheimer_%28cropped%29.jpg?width=64",
-  "total": 38999031,
+  "total": 39019430,
   "monthly": [
     {
       "period": "2015-07",
@@ -245,6 +245,10 @@
     {
       "period": "2026-10",
       "views": 72075
+    },
+    {
+      "period": "2026-11",
+      "views": 20399
     }
   ],
   "yearly": [
@@ -286,7 +290,7 @@
     },
     {
       "period": "2026",
-      "views": 741768
+      "views": 762167
     }
   ]
 }

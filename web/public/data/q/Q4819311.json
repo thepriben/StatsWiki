@@ -4,7 +4,7 @@
   "title": "Auburn_Tigers_football",
   "description": "NCAA Division I FBS football program",
   "image": "",
-  "total": 234330,
+  "total": 250834,
   "monthly": [
     {
       "period": "2017-11",
@@ -57,6 +57,10 @@
     {
       "period": "2026-09",
       "views": 7862
+    },
+    {
+      "period": "2026-11",
+      "views": 16504
     }
   ],
   "yearly": [
@@ -86,7 +90,7 @@
     },
     {
       "period": "2026",
-      "views": 7862
+      "views": 24366
     }
   ]
 }
