@@ -4,7 +4,7 @@
   "title": "Harold_Perrineau",
   "description": "American actor",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Harold_Perrineau%2C_Constantine%2C_2014_Comic_Con_%28cropped%29.jpg?width=64",
-  "total": 97551,
+  "total": 105182,
   "monthly": [
     {
       "period": "2017-11",
@@ -21,6 +21,10 @@
     {
       "period": "2026-11",
       "views": 50818
+    },
+    {
+      "period": "2026-12",
+      "views": 7631
     }
   ],
   "yearly": [
@@ -34,7 +38,7 @@
     },
     {
       "period": "2026",
-      "views": 67989
+      "views": 75620
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Death_of_John_O'Keefe",
   "description": "2022 murder in Canton, Massachusetts, US",
   "image": "",
-  "total": 787856,
+  "total": 805151,
   "monthly": [
     {
       "period": "2025-05",
@@ -29,6 +29,10 @@
     {
       "period": "2026-11",
       "views": 205340
+    },
+    {
+      "period": "2026-12",
+      "views": 17295
     }
   ],
   "yearly": [
@@ -38,7 +42,7 @@
     },
     {
       "period": "2026",
-      "views": 235635
+      "views": 252930
     }
   ]
 }

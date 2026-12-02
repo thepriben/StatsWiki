@@ -4,7 +4,7 @@
   "title": "Morgan_Freeman",
   "description": "American actor and producer (born 1937)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Academy_Award-winning_actor_Morgan_Freeman_narrates_for_the_opening_ceremony_%2826904746425%29_%28cropped%29_3.jpg?width=64",
-  "total": 11382634,
+  "total": 11396055,
   "monthly": [
     {
       "period": "2015-07",
@@ -453,6 +453,10 @@
     {
       "period": "2026-11",
       "views": 45470
+    },
+    {
+      "period": "2026-12",
+      "views": 13421
     }
   ],
   "yearly": [
@@ -502,7 +506,7 @@
     },
     {
       "period": "2026",
-      "views": 664923
+      "views": 678344
     }
   ]
 }

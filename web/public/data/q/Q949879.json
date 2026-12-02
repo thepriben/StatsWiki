@@ -4,7 +4,7 @@
   "title": "Elf_(film)",
   "description": "2003 film directed by Jon Favreau",
   "image": "",
-  "total": 4366095,
+  "total": 4373720,
   "monthly": [
     {
       "period": "2015-12",
@@ -89,6 +89,10 @@
     {
       "period": "2026-11",
       "views": 33186
+    },
+    {
+      "period": "2026-12",
+      "views": 7625
     }
   ],
   "yearly": [
@@ -138,7 +142,7 @@
     },
     {
       "period": "2026",
-      "views": 33186
+      "views": 40811
     }
   ]
 }

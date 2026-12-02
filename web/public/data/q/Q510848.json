@@ -4,7 +4,7 @@
   "title": "Richard_Madden",
   "description": "Scottish actor (born 1986)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Richard_Madden_by_Gage_Skidmore_2.jpg?width=64",
-  "total": 7717646,
+  "total": 7732824,
   "monthly": [
     {
       "period": "2015-09",
@@ -217,6 +217,10 @@
     {
       "period": "2026-06",
       "views": 9578
+    },
+    {
+      "period": "2026-12",
+      "views": 15178
     }
   ],
   "yearly": [
@@ -262,7 +266,7 @@
     },
     {
       "period": "2026",
-      "views": 49624
+      "views": 64802
     }
   ]
 }

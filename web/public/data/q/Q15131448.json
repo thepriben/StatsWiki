@@ -4,7 +4,7 @@
   "title": "Teetotalism",
   "description": "abstinence from the consumption of alcohol",
   "image": "",
-  "total": 852638,
+  "total": 861546,
   "monthly": [
     {
       "period": "2016-02",
@@ -73,6 +73,10 @@
     {
       "period": "2026-08",
       "views": 29677
+    },
+    {
+      "period": "2026-12",
+      "views": 8908
     }
   ],
   "yearly": [
@@ -102,7 +106,7 @@
     },
     {
       "period": "2026",
-      "views": 173001
+      "views": 181909
     }
   ]
 }

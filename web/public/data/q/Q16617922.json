@@ -4,7 +4,7 @@
   "title": "XHamster",
   "description": "pornographic video sharing website",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/XHamster_logo.svg?width=64",
-  "total": 253010769,
+  "total": 253042146,
   "monthly": [
     {
       "period": "2016-01",
@@ -393,6 +393,10 @@
     {
       "period": "2026-11",
       "views": 540132
+    },
+    {
+      "period": "2026-12",
+      "views": 31377
     }
   ],
   "yearly": [
@@ -434,7 +438,7 @@
     },
     {
       "period": "2026",
-      "views": 4251919
+      "views": 4283296
     }
   ]
 }

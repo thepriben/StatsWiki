@@ -4,7 +4,7 @@
   "title": "Rhabdomyolysis",
   "description": "disease",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/RhabdoUrine.JPG?width=64",
-  "total": 205753,
+  "total": 223910,
   "monthly": [
     {
       "period": "2016-05",
@@ -29,6 +29,10 @@
     {
       "period": "2026-11",
       "views": 99180
+    },
+    {
+      "period": "2026-12",
+      "views": 18157
     }
   ],
   "yearly": [
@@ -50,7 +54,7 @@
     },
     {
       "period": "2026",
-      "views": 99180
+      "views": 117337
     }
   ]
 }

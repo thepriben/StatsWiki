@@ -4,7 +4,7 @@
   "title": "Francisco_Franco",
   "description": "Spanish general and dictator (1892-1975)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/RETRATO_DEL_GRAL._FRANCISCO_FRANCO_BAHAMONDE_%28adjusted_levels%29.jpg?width=64",
-  "total": 611050,
+  "total": 626251,
   "monthly": [
     {
       "period": "2015-11",
@@ -69,6 +69,10 @@
     {
       "period": "2026-11",
       "views": 12142
+    },
+    {
+      "period": "2026-12",
+      "views": 15201
     }
   ],
   "yearly": [
@@ -106,7 +110,7 @@
     },
     {
       "period": "2026",
-      "views": 22541
+      "views": 37742
     }
   ]
 }

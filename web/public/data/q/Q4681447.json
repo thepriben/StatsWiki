@@ -4,7 +4,7 @@
   "title": "Ade_Adepitan",
   "description": "British television presenter and sportsman",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ade_Adepitan.jpg?width=64",
-  "total": 563211,
+  "total": 583463,
   "monthly": [
     {
       "period": "2018-11",
@@ -29,6 +29,10 @@
     {
       "period": "2026-11",
       "views": 487480
+    },
+    {
+      "period": "2026-12",
+      "views": 20252
     }
   ],
   "yearly": [
@@ -50,7 +54,7 @@
     },
     {
       "period": "2026",
-      "views": 487480
+      "views": 507732
     }
   ]
 }

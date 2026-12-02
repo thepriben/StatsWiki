@@ -4,7 +4,7 @@
   "title": "Alanis_Morissette",
   "description": "Canadian-American singer (born 1974)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Alanis_Morissette_10_20_2013_-13_%2810395221685%29.jpg?width=64",
-  "total": 2607064,
+  "total": 2617581,
   "monthly": [
     {
       "period": "2015-11",
@@ -217,6 +217,10 @@
     {
       "period": "2026-11",
       "views": 92965
+    },
+    {
+      "period": "2026-12",
+      "views": 10517
     }
   ],
   "yearly": [
@@ -266,7 +270,7 @@
     },
     {
       "period": "2026",
-      "views": 156267
+      "views": 166784
     }
   ]
 }

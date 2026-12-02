@@ -4,7 +4,7 @@
   "title": "Lana_Del_Rey",
   "description": "American singer-songwriter (born 1985)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Lana_Del_Rey_Seattle.jpg?width=64",
-  "total": 13517271,
+  "total": 13528012,
   "monthly": [
     {
       "period": "2015-07",
@@ -413,6 +413,10 @@
     {
       "period": "2026-11",
       "views": 62770
+    },
+    {
+      "period": "2026-12",
+      "views": 10741
     }
   ],
   "yearly": [
@@ -462,7 +466,7 @@
     },
     {
       "period": "2026",
-      "views": 360600
+      "views": 371341
     }
   ]
 }

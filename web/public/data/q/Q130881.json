@@ -4,7 +4,7 @@
   "title": "Hanukkah",
   "description": "Jewish holiday",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Rostov-on-Don%2C_Hanukkah_Jewish_festival%2C_Hanukkah_menorah%2C_Judaism_in_Russia.jpg?width=64",
-  "total": 9276488,
+  "total": 9284025,
   "monthly": [
     {
       "period": "2015-11",
@@ -81,6 +81,10 @@
     {
       "period": "2025-12",
       "views": 670222
+    },
+    {
+      "period": "2026-12",
+      "views": 7537
     }
   ],
   "yearly": [
@@ -127,6 +131,10 @@
     {
       "period": "2025",
       "views": 700737
+    },
+    {
+      "period": "2026",
+      "views": 7537
     }
   ]
 }

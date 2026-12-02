@@ -4,7 +4,7 @@
   "title": "Rashida_Jones",
   "description": "American actress, writer, and producer (born 1976)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Rashida_Jones_at_2017_MIFF_%28cropped%29.jpg?width=64",
-  "total": 12056913,
+  "total": 12064873,
   "monthly": [
     {
       "period": "2015-07",
@@ -381,6 +381,10 @@
     {
       "period": "2026-11",
       "views": 46949
+    },
+    {
+      "period": "2026-12",
+      "views": 7960
     }
   ],
   "yearly": [
@@ -430,7 +434,7 @@
     },
     {
       "period": "2026",
-      "views": 200023
+      "views": 207983
     }
   ]
 }

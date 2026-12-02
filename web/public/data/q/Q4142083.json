@@ -4,7 +4,7 @@
   "title": "The_Hunger_Games:_Mockingjay_–_Part_1",
   "description": "2014 film by Francis Lawrence",
   "image": "",
-  "total": 1028897,
+  "total": 1039212,
   "monthly": [
     {
       "period": "2015-11",
@@ -33,6 +33,10 @@
     {
       "period": "2026-11",
       "views": 190399
+    },
+    {
+      "period": "2026-12",
+      "views": 10315
     }
   ],
   "yearly": [
@@ -54,7 +58,7 @@
     },
     {
       "period": "2026",
-      "views": 190399
+      "views": 200714
     }
   ]
 }

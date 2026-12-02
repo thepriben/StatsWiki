@@ -4,7 +4,7 @@
   "title": "Microdata_(HTML)",
   "description": "WHATWG HTML specification used to nest metadata within existing content on web. Similar to RDFa.",
   "image": "",
-  "total": 7503262,
+  "total": 7511928,
   "monthly": [
     {
       "period": "2020-12",
@@ -121,6 +121,10 @@
     {
       "period": "2026-11",
       "views": 71441
+    },
+    {
+      "period": "2026-12",
+      "views": 8666
     }
   ],
   "yearly": [
@@ -142,7 +146,7 @@
     },
     {
       "period": "2026",
-      "views": 4289801
+      "views": 4298467
     }
   ]
 }

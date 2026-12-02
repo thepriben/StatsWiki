@@ -4,7 +4,7 @@
   "title": "Peter_Buffett",
   "description": "American musician and writer",
   "image": "",
-  "total": 36550,
+  "total": 54430,
   "monthly": [
     {
       "period": "2025-05",
@@ -13,6 +13,10 @@
     {
       "period": "2026-09",
       "views": 12755
+    },
+    {
+      "period": "2026-12",
+      "views": 17880
     }
   ],
   "yearly": [
@@ -22,7 +26,7 @@
     },
     {
       "period": "2026",
-      "views": 12755
+      "views": 30635
     }
   ]
 }

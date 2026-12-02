@@ -4,7 +4,7 @@
   "title": "Julie_Andrews",
   "description": "British actress, singer and author (born 1935)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Julie_Andrews_Park_Hyatt%2C_Sydney%2C_Australia_2013.jpg?width=64",
-  "total": 10308015,
+  "total": 10316296,
   "monthly": [
     {
       "period": "2015-08",
@@ -401,6 +401,10 @@
     {
       "period": "2026-11",
       "views": 54044
+    },
+    {
+      "period": "2026-12",
+      "views": 8281
     }
   ],
   "yearly": [
@@ -450,7 +454,7 @@
     },
     {
       "period": "2026",
-      "views": 606561
+      "views": 614842
     }
   ]
 }

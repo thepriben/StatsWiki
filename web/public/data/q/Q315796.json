@@ -4,7 +4,7 @@
   "title": "Santa_Claus",
   "description": "legendary figure said to deliver gifts to people on Christmas Eve",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Jolly-old-saint-nick.gif?width=64",
-  "total": 9194759,
+  "total": 9202692,
   "monthly": [
     {
       "period": "2015-11",
@@ -97,6 +97,10 @@
     {
       "period": "2026-05",
       "views": 8826
+    },
+    {
+      "period": "2026-12",
+      "views": 7933
     }
   ],
   "yearly": [
@@ -146,7 +150,7 @@
     },
     {
       "period": "2026",
-      "views": 8826
+      "views": 16759
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "The_Ballad_of_Songbirds_and_Snakes",
   "description": "2020 novel by Suzanne Collins",
   "image": "",
-  "total": 3341518,
+  "total": 3355026,
   "monthly": [
     {
       "period": "2020-04",
@@ -81,6 +81,10 @@
     {
       "period": "2026-11",
       "views": 304317
+    },
+    {
+      "period": "2026-12",
+      "views": 13508
     }
   ],
   "yearly": [
@@ -106,7 +110,7 @@
     },
     {
       "period": "2026",
-      "views": 304317
+      "views": 317825
     }
   ]
 }

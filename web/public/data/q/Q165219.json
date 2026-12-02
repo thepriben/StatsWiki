@@ -4,7 +4,7 @@
   "title": "Robert_Downey,_Jr.",
   "description": "American actor (born 1965)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Robert_Downey_Jr_2014_Comic_Con_%28cropped%29.jpg?width=64",
-  "total": 42616228,
+  "total": 42625554,
   "monthly": [
     {
       "period": "2015-07",
@@ -517,6 +517,10 @@
     {
       "period": "2026-11",
       "views": 211525
+    },
+    {
+      "period": "2026-12",
+      "views": 9326
     }
   ],
   "yearly": [
@@ -566,7 +570,7 @@
     },
     {
       "period": "2026",
-      "views": 1260206
+      "views": 1269532
     }
   ]
 }

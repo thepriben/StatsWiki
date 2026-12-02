@@ -4,7 +4,7 @@
   "title": "The_Further_Mis-Adventures_of_Cliff_Booth",
   "description": "2026 film by David Fincher",
   "image": "",
-  "total": 862933,
+  "total": 896851,
   "monthly": [
     {
       "period": "2026-08",
@@ -17,12 +17,16 @@
     {
       "period": "2026-11",
       "views": 686564
+    },
+    {
+      "period": "2026-12",
+      "views": 33918
     }
   ],
   "yearly": [
     {
       "period": "2026",
-      "views": 862933
+      "views": 896851
     }
   ]
 }

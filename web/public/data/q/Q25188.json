@@ -4,7 +4,7 @@
   "title": "Inception",
   "description": "2010 film directed by Christopher Nolan",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/InceptionCast2July10.jpg?width=64",
-  "total": 4058455,
+  "total": 4068490,
   "monthly": [
     {
       "period": "2015-07",
@@ -177,6 +177,10 @@
     {
       "period": "2026-08",
       "views": 173415
+    },
+    {
+      "period": "2026-12",
+      "views": 10035
     }
   ],
   "yearly": [
@@ -222,7 +226,7 @@
     },
     {
       "period": "2026",
-      "views": 526571
+      "views": 536606
     }
   ]
 }

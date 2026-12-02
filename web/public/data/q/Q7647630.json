@@ -4,7 +4,7 @@
   "title": "Susan_Buffett",
   "description": "American activist (1932-2004)",
   "image": "",
-  "total": 125484,
+  "total": 155628,
   "monthly": [
     {
       "period": "2017-01",
@@ -25,6 +25,10 @@
     {
       "period": "2026-09",
       "views": 11439
+    },
+    {
+      "period": "2026-12",
+      "views": 30144
     }
   ],
   "yearly": [
@@ -42,7 +46,7 @@
     },
     {
       "period": "2026",
-      "views": 11439
+      "views": 41583
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Katseye",
   "description": "Los Angeles-based girl group",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/2025-12-13_Katseye_Beautiful_Chaos_Tour_02_%28cropped%29.jpg?width=64",
-  "total": 7580765,
+  "total": 7589516,
   "monthly": [
     {
       "period": "2024-08",
@@ -97,6 +97,10 @@
     {
       "period": "2026-11",
       "views": 325126
+    },
+    {
+      "period": "2026-12",
+      "views": 8751
     }
   ],
   "yearly": [
@@ -110,7 +114,7 @@
     },
     {
       "period": "2026",
-      "views": 3632953
+      "views": 3641704
     }
   ]
 }

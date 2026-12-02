@@ -4,7 +4,7 @@
   "title": "Street_Fighter_(2026_film)",
   "description": "2026 American-Japanese film directed by Kitao Sakurai",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Street_Fighter_2026_film_logo.svg?width=64",
-  "total": 3197171,
+  "total": 3219483,
   "monthly": [
     {
       "period": "2025-09",
@@ -37,6 +37,10 @@
     {
       "period": "2026-11",
       "views": 482399
+    },
+    {
+      "period": "2026-12",
+      "views": 22312
     }
   ],
   "yearly": [
@@ -46,7 +50,7 @@
     },
     {
       "period": "2026",
-      "views": 2638876
+      "views": 2661188
     }
   ]
 }

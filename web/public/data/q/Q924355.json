@@ -4,7 +4,7 @@
   "title": "XXXX_(beer)",
   "description": "XxxAustralian beer brand",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Castlemaine_Perkins_Brewery.jpg?width=64",
-  "total": 47341622,
+  "total": 47381740,
   "monthly": [
     {
       "period": "2022-02",
@@ -205,6 +205,10 @@
     {
       "period": "2026-11",
       "views": 1252759
+    },
+    {
+      "period": "2026-12",
+      "views": 40118
     }
   ],
   "yearly": [
@@ -226,7 +230,7 @@
     },
     {
       "period": "2026",
-      "views": 10631726
+      "views": 10671844
     }
   ]
 }

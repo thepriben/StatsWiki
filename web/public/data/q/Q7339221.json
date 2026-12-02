@@ -4,7 +4,7 @@
   "title": "Ro_Khanna",
   "description": "U.S. Representative from California",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ro_Khanna%2C_official_portrait%2C_115th_Congress.jpg?width=64",
-  "total": 616868,
+  "total": 632516,
   "monthly": [
     {
       "period": "2019-02",
@@ -53,6 +53,10 @@
     {
       "period": "2026-11",
       "views": 92693
+    },
+    {
+      "period": "2026-12",
+      "views": 15648
     }
   ],
   "yearly": [
@@ -70,7 +74,7 @@
     },
     {
       "period": "2026",
-      "views": 475743
+      "views": 491391
     }
   ]
 }

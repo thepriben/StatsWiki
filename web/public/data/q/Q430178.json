@@ -4,7 +4,7 @@
   "title": "Doctor_Doom",
   "description": "fictional character in Marvel Comics",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Doctor_Doom.jpg?width=64",
-  "total": 2941591,
+  "total": 2953480,
   "monthly": [
     {
       "period": "2015-07",
@@ -73,6 +73,10 @@
     {
       "period": "2026-11",
       "views": 222738
+    },
+    {
+      "period": "2026-12",
+      "views": 11889
     }
   ],
   "yearly": [
@@ -110,7 +114,7 @@
     },
     {
       "period": "2026",
-      "views": 978000
+      "views": 989889
     }
   ]
 }

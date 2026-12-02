@@ -4,7 +4,7 @@
   "title": "John_Candy",
   "description": "Canadian actor (1950–1994)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/John_Candy_%22SCTV_Network%22_%281982_NBC_press_photo%29.jpg?width=64",
-  "total": 10267933,
+  "total": 10276806,
   "monthly": [
     {
       "period": "2015-07",
@@ -405,6 +405,10 @@
     {
       "period": "2026-11",
       "views": 195674
+    },
+    {
+      "period": "2026-12",
+      "views": 8873
     }
   ],
   "yearly": [
@@ -454,7 +458,7 @@
     },
     {
       "period": "2026",
-      "views": 440718
+      "views": 449591
     }
   ]
 }

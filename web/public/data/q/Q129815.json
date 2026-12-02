@@ -4,7 +4,7 @@
   "title": "National_Democratic_Alliance",
   "description": "political coalition in India, led by the BJP",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/National_Democratic_Alliance.svg?width=64",
-  "total": 2860652,
+  "total": 2868137,
   "monthly": [
     {
       "period": "2019-12",
@@ -101,6 +101,10 @@
     {
       "period": "2026-06",
       "views": 8078
+    },
+    {
+      "period": "2026-12",
+      "views": 7485
     }
   ],
   "yearly": [
@@ -134,7 +138,7 @@
     },
     {
       "period": "2026",
-      "views": 112827
+      "views": 120312
     }
   ]
 }

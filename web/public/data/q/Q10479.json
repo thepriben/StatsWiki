@@ -4,7 +4,7 @@
   "title": "Catherine,_Princess_of_Wales",
   "description": "member of the British Royal Family and princess of Wales since 2022",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Princess_of_Wales_in_2023_%28cropped%2903.JPG?width=64",
-  "total": 7519587,
+  "total": 7537282,
   "monthly": [
     {
       "period": "2022-09",
@@ -113,6 +113,10 @@
     {
       "period": "2026-11",
       "views": 22396
+    },
+    {
+      "period": "2026-12",
+      "views": 17695
     }
   ],
   "yearly": [
@@ -134,7 +138,7 @@
     },
     {
       "period": "2026",
-      "views": 115476
+      "views": 133171
     }
   ]
 }

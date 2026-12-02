@@ -4,7 +4,7 @@
   "title": "Dravida_Munnetra_Kazhagam",
   "description": "political party in India",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_DMK.svg?width=64",
-  "total": 988070,
+  "total": 999067,
   "monthly": [
     {
       "period": "2016-05",
@@ -45,6 +45,10 @@
     {
       "period": "2026-11",
       "views": 9929
+    },
+    {
+      "period": "2026-12",
+      "views": 10997
     }
   ],
   "yearly": [
@@ -70,7 +74,7 @@
     },
     {
       "period": "2026",
-      "views": 426128
+      "views": 437125
     }
   ]
 }

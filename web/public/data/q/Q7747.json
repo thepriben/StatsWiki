@@ -4,7 +4,7 @@
   "title": "Vladimir_Putin",
   "description": "President of the Russian Federation",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Putin_V_2026_08_10.png?width=64",
-  "total": 72090491,
+  "total": 72098784,
   "monthly": [
     {
       "period": "2015-07",
@@ -553,6 +553,10 @@
     {
       "period": "2026-11",
       "views": 294262
+    },
+    {
+      "period": "2026-12",
+      "views": 8293
     }
   ],
   "yearly": [
@@ -602,7 +606,7 @@
     },
     {
       "period": "2026",
-      "views": 3347458
+      "views": 3355751
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Sharon_Tate",
   "description": "American actress and model (1943–1969)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Sharon_Tate_Valley_of_the_Dolls_1967_-_Restoration.jpg?width=64",
-  "total": 17417360,
+  "total": 17424968,
   "monthly": [
     {
       "period": "2015-08",
@@ -433,6 +433,10 @@
     {
       "period": "2026-11",
       "views": 9418
+    },
+    {
+      "period": "2026-12",
+      "views": 7608
     }
   ],
   "yearly": [
@@ -482,7 +486,7 @@
     },
     {
       "period": "2026",
-      "views": 467176
+      "views": 474784
     }
   ]
 }

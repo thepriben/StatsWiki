@@ -4,7 +4,7 @@
   "title": "Claire_Sweeney",
   "description": "English actress",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Claire_sweeney_crop.jpg?width=64",
-  "total": 404383,
+  "total": 436113,
   "monthly": [
     {
       "period": "2018-11",
@@ -41,6 +41,10 @@
     {
       "period": "2026-11",
       "views": 240411
+    },
+    {
+      "period": "2026-12",
+      "views": 31730
     }
   ],
   "yearly": [
@@ -70,7 +74,7 @@
     },
     {
       "period": "2026",
-      "views": 240411
+      "views": 272141
     }
   ]
 }

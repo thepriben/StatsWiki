@@ -4,7 +4,7 @@
   "title": "Johnny_Flynn",
   "description": "British actor, singer",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/JohnnyFlynn.jpg?width=64",
-  "total": 1192240,
+  "total": 1206382,
   "monthly": [
     {
       "period": "2022-07",
@@ -33,6 +33,10 @@
     {
       "period": "2026-11",
       "views": 727265
+    },
+    {
+      "period": "2026-12",
+      "views": 14142
     }
   ],
   "yearly": [
@@ -50,7 +54,7 @@
     },
     {
       "period": "2026",
-      "views": 930461
+      "views": 944603
     }
   ]
 }

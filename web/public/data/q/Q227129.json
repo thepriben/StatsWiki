@@ -4,7 +4,7 @@
   "title": "Zoë_Kravitz",
   "description": "American actress, director, singer and model (born 1988)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Zoe_Kravitz_2020_dvna_studio.jpg?width=64",
-  "total": 19611068,
+  "total": 19619938,
   "monthly": [
     {
       "period": "2015-07",
@@ -457,6 +457,10 @@
     {
       "period": "2026-11",
       "views": 212160
+    },
+    {
+      "period": "2026-12",
+      "views": 8870
     }
   ],
   "yearly": [
@@ -506,7 +510,7 @@
     },
     {
       "period": "2026",
-      "views": 1845302
+      "views": 1854172
     }
   ]
 }

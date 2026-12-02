@@ -4,7 +4,7 @@
   "title": "Barbra_Streisand",
   "description": "American singer and actress (born 1942)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Barbra_Streisand_with_Francis_Collins_and_Anthony_Fauci_%2827806589237%29_%28cropped%29.jpg?width=64",
-  "total": 7244700,
+  "total": 7252953,
   "monthly": [
     {
       "period": "2015-07",
@@ -397,6 +397,10 @@
     {
       "period": "2026-11",
       "views": 44008
+    },
+    {
+      "period": "2026-12",
+      "views": 8253
     }
   ],
   "yearly": [
@@ -446,7 +450,7 @@
     },
     {
       "period": "2026",
-      "views": 719051
+      "views": 727304
     }
   ]
 }

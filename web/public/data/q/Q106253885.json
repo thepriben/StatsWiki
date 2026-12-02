@@ -1,0 +1,44 @@
+{
+  "qid": "Q106253885",
+  "label": "Sansad TV",
+  "title": "Sansad_TV",
+  "description": "Indian television channel",
+  "image": "",
+  "total": 106761,
+  "monthly": [
+    {
+      "period": "2023-08",
+      "views": 31227
+    },
+    {
+      "period": "2024-07",
+      "views": 27384
+    },
+    {
+      "period": "2025-04",
+      "views": 22928
+    },
+    {
+      "period": "2026-12",
+      "views": 25222
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2023",
+      "views": 31227
+    },
+    {
+      "period": "2024",
+      "views": 27384
+    },
+    {
+      "period": "2025",
+      "views": 22928
+    },
+    {
+      "period": "2026",
+      "views": 25222
+    }
+  ]
+}

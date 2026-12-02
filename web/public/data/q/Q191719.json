@@ -4,7 +4,7 @@
   "title": "Zooey_Deschanel",
   "description": "American actress and singer (born 1980)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Zooey_Deschanel_-_Song_Sung_Blue.jpg?width=64",
-  "total": 13609861,
+  "total": 13620369,
   "monthly": [
     {
       "period": "2015-08",
@@ -373,6 +373,10 @@
     {
       "period": "2026-11",
       "views": 96568
+    },
+    {
+      "period": "2026-12",
+      "views": 10508
     }
   ],
   "yearly": [
@@ -422,7 +426,7 @@
     },
     {
       "period": "2026",
-      "views": 174031
+      "views": 184539
     }
   ]
 }

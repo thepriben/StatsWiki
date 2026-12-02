@@ -4,7 +4,7 @@
   "title": "Bharatiya_Janata_Party",
   "description": "right-wing political party in India",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Supporter_of_Bharatiya_Janata_Party_at_an_election_rally_in_Amethi.jpg?width=64",
-  "total": 7912513,
+  "total": 7919987,
   "monthly": [
     {
       "period": "2015-11",
@@ -285,6 +285,10 @@
     {
       "period": "2026-07",
       "views": 68687
+    },
+    {
+      "period": "2026-12",
+      "views": 7474
     }
   ],
   "yearly": [
@@ -334,7 +338,7 @@
     },
     {
       "period": "2026",
-      "views": 547049
+      "views": 554523
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Post_Malone",
   "description": "American musician (born 1995)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Post_Malone_at_the_2019_American_Music_Awards.png?width=64",
-  "total": 30776189,
+  "total": 30784470,
   "monthly": [
     {
       "period": "2015-12",
@@ -421,6 +421,10 @@
     {
       "period": "2026-08",
       "views": 15349
+    },
+    {
+      "period": "2026-12",
+      "views": 8281
     }
   ],
   "yearly": [
@@ -470,7 +474,7 @@
     },
     {
       "period": "2026",
-      "views": 146316
+      "views": 154597
     }
   ]
 }

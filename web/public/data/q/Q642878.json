@@ -4,7 +4,7 @@
   "title": "Marvel_Cinematic_Universe",
   "description": "media franchise and shared universe",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Marvel_Cinematic_Universe_logo.png?width=64",
-  "total": 63740960,
+  "total": 63752725,
   "monthly": [
     {
       "period": "2015-07",
@@ -545,6 +545,10 @@
     {
       "period": "2026-11",
       "views": 245428
+    },
+    {
+      "period": "2026-12",
+      "views": 11765
     }
   ],
   "yearly": [
@@ -594,7 +598,7 @@
     },
     {
       "period": "2026",
-      "views": 2063399
+      "views": 2075164
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Pornhub",
   "description": "pornographic video sharing website owned by Aylo",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Pornhub-logo.svg?width=64",
-  "total": 89919682,
+  "total": 89931121,
   "monthly": [
     {
       "period": "2015-07",
@@ -553,6 +553,10 @@
     {
       "period": "2026-11",
       "views": 486050
+    },
+    {
+      "period": "2026-12",
+      "views": 11439
     }
   ],
   "yearly": [
@@ -602,7 +606,7 @@
     },
     {
       "period": "2026",
-      "views": 6206281
+      "views": 6217720
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Duan_Jansen",
   "description": "South African cricketer",
   "image": "",
-  "total": 38582,
+  "total": 48918,
   "monthly": [
     {
       "period": "2023-04",
@@ -13,6 +13,10 @@
     {
       "period": "2026-09",
       "views": 13376
+    },
+    {
+      "period": "2026-12",
+      "views": 10336
     }
   ],
   "yearly": [
@@ -22,7 +26,7 @@
     },
     {
       "period": "2026",
-      "views": 13376
+      "views": 23712
     }
   ]
 }

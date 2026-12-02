@@ -4,7 +4,7 @@
   "title": "2026",
   "description": "current calendar year",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/2026-01-03_New-Year-illustration_by-David-Revoy.jpg?width=64",
-  "total": 2798414,
+  "total": 2808989,
   "monthly": [
     {
       "period": "2025-12",
@@ -53,6 +53,10 @@
     {
       "period": "2026-11",
       "views": 260611
+    },
+    {
+      "period": "2026-12",
+      "views": 10575
     }
   ],
   "yearly": [
@@ -62,7 +66,7 @@
     },
     {
       "period": "2026",
-      "views": 2740478
+      "views": 2751053
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "2026_Israeli_legislative_election",
   "description": "2026 Israeli election",
   "image": "",
-  "total": 3307525,
+  "total": 3323352,
   "monthly": [
     {
       "period": "2026-04",
@@ -21,12 +21,16 @@
     {
       "period": "2026-11",
       "views": 712743
+    },
+    {
+      "period": "2026-12",
+      "views": 15827
     }
   ],
   "yearly": [
     {
       "period": "2026",
-      "views": 3307525
+      "views": 3323352
     }
   ]
 }

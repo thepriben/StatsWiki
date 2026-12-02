@@ -4,7 +4,7 @@
   "title": "Mauricio_Pochettino",
   "description": "Argentine association football player and coach",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mauricio_Pochettino_USMNT_v_Belgium_Mar_28_2026-2.jpg?width=64",
-  "total": 5754589,
+  "total": 5762698,
   "monthly": [
     {
       "period": "2016-02",
@@ -253,6 +253,10 @@
     {
       "period": "2026-11",
       "views": 1099068
+    },
+    {
+      "period": "2026-12",
+      "views": 8109
     }
   ],
   "yearly": [
@@ -298,7 +302,7 @@
     },
     {
       "period": "2026",
-      "views": 2981519
+      "views": 2989628
     }
   ]
 }

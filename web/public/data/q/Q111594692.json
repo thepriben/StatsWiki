@@ -4,7 +4,7 @@
   "title": "2027_French_presidential_election",
   "description": "elections scheduled to be held in France in April 2027",
   "image": "",
-  "total": 277261,
+  "total": 287217,
   "monthly": [
     {
       "period": "2024-06",
@@ -41,6 +41,10 @@
     {
       "period": "2026-11",
       "views": 10358
+    },
+    {
+      "period": "2026-12",
+      "views": 9956
     }
   ],
   "yearly": [
@@ -54,7 +58,7 @@
     },
     {
       "period": "2026",
-      "views": 207756
+      "views": 217712
     }
   ]
 }

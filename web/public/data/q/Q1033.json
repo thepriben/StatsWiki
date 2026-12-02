@@ -4,7 +4,7 @@
   "title": "Nigeria",
   "description": "sovereign state in West Africa",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/The_City_Gate_of_Abuja.jpg?width=64",
-  "total": 8543442,
+  "total": 8551229,
   "monthly": [
     {
       "period": "2015-07",
@@ -457,6 +457,10 @@
     {
       "period": "2026-10",
       "views": 11838
+    },
+    {
+      "period": "2026-12",
+      "views": 7787
     }
   ],
   "yearly": [
@@ -506,7 +510,7 @@
     },
     {
       "period": "2026",
-      "views": 54948
+      "views": 62735
     }
   ]
 }

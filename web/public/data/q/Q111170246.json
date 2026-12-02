@@ -4,7 +4,7 @@
   "title": "Violent_Night",
   "description": "2022 film directed by Tommy Wirkola",
   "image": "",
-  "total": 1054645,
+  "total": 1063279,
   "monthly": [
     {
       "period": "2022-10",
@@ -45,6 +45,10 @@
     {
       "period": "2026-11",
       "views": 8718
+    },
+    {
+      "period": "2026-12",
+      "views": 8634
     }
   ],
   "yearly": [
@@ -66,7 +70,7 @@
     },
     {
       "period": "2026",
-      "views": 24356
+      "views": 32990
     }
   ]
 }

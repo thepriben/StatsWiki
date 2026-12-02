@@ -4,7 +4,7 @@
   "title": "Love_Actually",
   "description": "2003 film directed by Richard Curtis",
   "image": "",
-  "total": 8302108,
+  "total": 8310433,
   "monthly": [
     {
       "period": "2015-07",
@@ -141,6 +141,10 @@
     {
       "period": "2026-11",
       "views": 37373
+    },
+    {
+      "period": "2026-12",
+      "views": 8325
     }
   ],
   "yearly": [
@@ -190,7 +194,7 @@
     },
     {
       "period": "2026",
-      "views": 37373
+      "views": 45698
     }
   ]
 }

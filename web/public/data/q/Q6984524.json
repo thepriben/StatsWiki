@@ -4,7 +4,7 @@
   "title": "Neatsville,_Kentucky",
   "description": "township in Adair County, Kentucky",
   "image": "",
-  "total": 46084885,
+  "total": 46093603,
   "monthly": [
     {
       "period": "2022-04",
@@ -201,6 +201,10 @@
     {
       "period": "2026-11",
       "views": 534850
+    },
+    {
+      "period": "2026-12",
+      "views": 8718
     }
   ],
   "yearly": [
@@ -222,7 +226,7 @@
     },
     {
       "period": "2026",
-      "views": 27262954
+      "views": 27271672
     }
   ]
 }

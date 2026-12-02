@@ -4,7 +4,7 @@
   "title": "Theodore_Roosevelt",
   "description": "26th President of the United States from 1901 to 1909 (1858–1919)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Theodore_Roosevelt_by_the_Pach_Bros.jpg?width=64",
-  "total": 28977110,
+  "total": 28985214,
   "monthly": [
     {
       "period": "2015-07",
@@ -549,6 +549,10 @@
     {
       "period": "2026-11",
       "views": 146315
+    },
+    {
+      "period": "2026-12",
+      "views": 8104
     }
   ],
   "yearly": [
@@ -598,7 +602,7 @@
     },
     {
       "period": "2026",
-      "views": 2594404
+      "views": 2602508
     }
   ]
 }

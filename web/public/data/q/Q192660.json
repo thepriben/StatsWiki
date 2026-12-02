@@ -4,7 +4,7 @@
   "title": "Battle_of_Okinawa",
   "description": "1945 major battle of the Pacific War",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Okinawa_01.jpg?width=64",
-  "total": 759213,
+  "total": 769228,
   "monthly": [
     {
       "period": "2016-11",
@@ -37,6 +37,10 @@
     {
       "period": "2026-11",
       "views": 53594
+    },
+    {
+      "period": "2026-12",
+      "views": 10015
     }
   ],
   "yearly": [
@@ -58,7 +62,7 @@
     },
     {
       "period": "2026",
-      "views": 53594
+      "views": 63609
     }
   ]
 }

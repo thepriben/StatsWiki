@@ -4,7 +4,7 @@
   "title": "Harry_Styles",
   "description": "English singer, songwriter and actor",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/HarryStylesWembley170623_%2814_of_93%29_%2852982076132%29_%28cropped%29.jpg?width=64",
-  "total": 31763475,
+  "total": 31771360,
   "monthly": [
     {
       "period": "2015-07",
@@ -429,6 +429,10 @@
     {
       "period": "2026-11",
       "views": 148280
+    },
+    {
+      "period": "2026-12",
+      "views": 7885
     }
   ],
   "yearly": [
@@ -478,7 +482,7 @@
     },
     {
       "period": "2026",
-      "views": 3293515
+      "views": 3301400
     }
   ]
 }

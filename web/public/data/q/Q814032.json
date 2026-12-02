@@ -4,7 +4,7 @@
   "title": "Beeg",
   "description": "Wikimedia disambiguation page",
   "image": "",
-  "total": 1203646,
+  "total": 1214996,
   "monthly": [
     {
       "period": "2018-06",
@@ -41,6 +41,10 @@
     {
       "period": "2026-11",
       "views": 337193
+    },
+    {
+      "period": "2026-12",
+      "views": 11350
     }
   ],
   "yearly": [
@@ -54,7 +58,7 @@
     },
     {
       "period": "2026",
-      "views": 967480
+      "views": 978830
     }
   ]
 }

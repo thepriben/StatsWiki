@@ -4,7 +4,7 @@
   "title": "Jason_Duval",
   "description": "2026 video game developed and published by Rockstar Games",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Grand_Theft_Auto_VI_logo.svg?width=64",
-  "total": 10061333,
+  "total": 10140783,
   "monthly": [
     {
       "period": "2023-12",
@@ -97,6 +97,10 @@
     {
       "period": "2026-11",
       "views": 4515928
+    },
+    {
+      "period": "2026-12",
+      "views": 79450
     }
   ],
   "yearly": [
@@ -114,7 +118,7 @@
     },
     {
       "period": "2026",
-      "views": 7219543
+      "views": 7298993
     }
   ]
 }

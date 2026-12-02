@@ -4,7 +4,7 @@
   "title": "Egypt",
   "description": "country in Northeast Africa and Southwest Asia",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/All_Gizah_Pyramids.jpg?width=64",
-  "total": 5012828,
+  "total": 5022170,
   "monthly": [
     {
       "period": "2015-07",
@@ -333,6 +333,10 @@
     {
       "period": "2026-10",
       "views": 53852
+    },
+    {
+      "period": "2026-12",
+      "views": 9342
     }
   ],
   "yearly": [
@@ -382,7 +386,7 @@
     },
     {
       "period": "2026",
-      "views": 250672
+      "views": 260014
     }
   ]
 }

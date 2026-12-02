@@ -4,7 +4,7 @@
   "title": "Prince_(musician)",
   "description": "American musician (1958–2016)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Prince_Brussels_1986_%28retouched%29.jpg?width=64",
-  "total": 50097057,
+  "total": 50104944,
   "monthly": [
     {
       "period": "2015-07",
@@ -553,6 +553,10 @@
     {
       "period": "2026-11",
       "views": 147690
+    },
+    {
+      "period": "2026-12",
+      "views": 7887
     }
   ],
   "yearly": [
@@ -602,7 +606,7 @@
     },
     {
       "period": "2026",
-      "views": 3586576
+      "views": 3594463
     }
   ]
 }

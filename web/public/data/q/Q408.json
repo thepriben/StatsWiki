@@ -4,7 +4,7 @@
   "title": "Australia",
   "description": "country in Oceania",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Australia_satellite_plane.jpg?width=64",
-  "total": 68493140,
+  "total": 68502839,
   "monthly": [
     {
       "period": "2015-07",
@@ -553,6 +553,10 @@
     {
       "period": "2026-11",
       "views": 254889
+    },
+    {
+      "period": "2026-12",
+      "views": 9699
     }
   ],
   "yearly": [
@@ -602,7 +606,7 @@
     },
     {
       "period": "2026",
-      "views": 3972540
+      "views": 3982239
     }
   ]
 }

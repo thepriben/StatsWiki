@@ -4,17 +4,21 @@
   "title": "Robert_Pattinson_filmography",
   "description": "",
   "image": "",
-  "total": 481815,
+  "total": 490508,
   "monthly": [
     {
       "period": "2026-11",
       "views": 481815
+    },
+    {
+      "period": "2026-12",
+      "views": 8693
     }
   ],
   "yearly": [
     {
       "period": "2026",
-      "views": 481815
+      "views": 490508
     }
   ]
 }

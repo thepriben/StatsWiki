@@ -4,7 +4,7 @@
   "title": "Dave_Canales",
   "description": "American football player and coach (born 1981)",
   "image": "",
-  "total": 380569,
+  "total": 395083,
   "monthly": [
     {
       "period": "2024-01",
@@ -37,6 +37,10 @@
     {
       "period": "2026-10",
       "views": 50426
+    },
+    {
+      "period": "2026-12",
+      "views": 14514
     }
   ],
   "yearly": [
@@ -50,7 +54,7 @@
     },
     {
       "period": "2026",
-      "views": 119315
+      "views": 133829
     }
   ]
 }

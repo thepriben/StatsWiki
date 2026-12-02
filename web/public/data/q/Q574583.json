@@ -4,7 +4,7 @@
   "title": "The_Hunger_Games:_Catching_Fire",
   "description": "2013 film by Francis Lawrence",
   "image": "",
-  "total": 803119,
+  "total": 816687,
   "monthly": [
     {
       "period": "2015-11",
@@ -37,6 +37,10 @@
     {
       "period": "2026-11",
       "views": 276693
+    },
+    {
+      "period": "2026-12",
+      "views": 13568
     }
   ],
   "yearly": [
@@ -54,7 +58,7 @@
     },
     {
       "period": "2026",
-      "views": 276693
+      "views": 290261
     }
   ]
 }

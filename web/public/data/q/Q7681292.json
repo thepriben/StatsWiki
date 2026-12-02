@@ -4,7 +4,7 @@
   "title": "Tamil_Nadu_Legislative_Assembly",
   "description": "unicameral legislature of the Indian state of Tamil Nadu",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/1937_Madras_Legislative_Assembly.jpg?width=64",
-  "total": 1251644,
+  "total": 1259382,
   "monthly": [
     {
       "period": "2016-05",
@@ -45,6 +45,10 @@
     {
       "period": "2026-11",
       "views": 10867
+    },
+    {
+      "period": "2026-12",
+      "views": 7738
     }
   ],
   "yearly": [
@@ -70,7 +74,7 @@
     },
     {
       "period": "2026",
-      "views": 1111167
+      "views": 1118905
     }
   ]
 }

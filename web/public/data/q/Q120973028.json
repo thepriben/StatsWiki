@@ -4,7 +4,7 @@
   "title": "Next_Spanish_general_election",
   "description": "",
   "image": "",
-  "total": 687004,
+  "total": 783440,
   "monthly": [
     {
       "period": "2026-07",
@@ -17,12 +17,16 @@
     {
       "period": "2026-11",
       "views": 507744
+    },
+    {
+      "period": "2026-12",
+      "views": 96436
     }
   ],
   "yearly": [
     {
       "period": "2026",
-      "views": 687004
+      "views": 783440
     }
   ]
 }

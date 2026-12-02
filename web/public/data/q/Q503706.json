@@ -4,7 +4,7 @@
   "title": "Chris_Pratt",
   "description": "American actor (born 1979)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Chris_Pratt_2018.jpg?width=64",
-  "total": 38740299,
+  "total": 38752225,
   "monthly": [
     {
       "period": "2015-07",
@@ -541,6 +541,10 @@
     {
       "period": "2026-11",
       "views": 331078
+    },
+    {
+      "period": "2026-12",
+      "views": 11926
     }
   ],
   "yearly": [
@@ -590,7 +594,7 @@
     },
     {
       "period": "2026",
-      "views": 2224356
+      "views": 2236282
     }
   ]
 }

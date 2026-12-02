@@ -4,7 +4,7 @@
   "title": "Dark_web",
   "description": "part of the World Wide Web that is not directly reachable from the public Internet",
   "image": "",
-  "total": 10119989,
+  "total": 10128407,
   "monthly": [
     {
       "period": "2016-06",
@@ -261,6 +261,10 @@
     {
       "period": "2026-11",
       "views": 225007
+    },
+    {
+      "period": "2026-12",
+      "views": 8418
     }
   ],
   "yearly": [
@@ -298,7 +302,7 @@
     },
     {
       "period": "2026",
-      "views": 2316214
+      "views": 2324632
     }
   ]
 }

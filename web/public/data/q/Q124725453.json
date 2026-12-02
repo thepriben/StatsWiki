@@ -4,7 +4,7 @@
   "title": "Jalen_Coker",
   "description": "American football player",
   "image": "",
-  "total": 45946,
+  "total": 60668,
   "monthly": [
     {
       "period": "2026-01",
@@ -13,12 +13,16 @@
     {
       "period": "2026-09",
       "views": 19751
+    },
+    {
+      "period": "2026-12",
+      "views": 14722
     }
   ],
   "yearly": [
     {
       "period": "2026",
-      "views": 45946
+      "views": 60668
     }
   ]
 }

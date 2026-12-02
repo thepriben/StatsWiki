@@ -4,7 +4,7 @@
   "title": "Sweetpea_(TV_series)",
   "description": "British television series",
   "image": "",
-  "total": 609761,
+  "total": 618673,
   "monthly": [
     {
       "period": "2024-10",
@@ -17,6 +17,10 @@
     {
       "period": "2026-11",
       "views": 50750
+    },
+    {
+      "period": "2026-12",
+      "views": 8912
     }
   ],
   "yearly": [
@@ -26,7 +30,7 @@
     },
     {
       "period": "2026",
-      "views": 50750
+      "views": 59662
     }
   ]
 }

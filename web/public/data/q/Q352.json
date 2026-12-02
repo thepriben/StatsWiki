@@ -4,7 +4,7 @@
   "title": "Adolf_Hitler",
   "description": "Dictator of Germany from 1933 to 1945 (1889–1945)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Adolf_Hitler_cropped_restored_3x4.jpg?width=64",
-  "total": 93125167,
+  "total": 93140778,
   "monthly": [
     {
       "period": "2015-07",
@@ -553,6 +553,10 @@
     {
       "period": "2026-11",
       "views": 486479
+    },
+    {
+      "period": "2026-12",
+      "views": 15611
     }
   ],
   "yearly": [
@@ -602,7 +606,7 @@
     },
     {
       "period": "2026",
-      "views": 6050794
+      "views": 6066405
     }
   ]
 }

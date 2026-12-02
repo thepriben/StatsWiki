@@ -4,7 +4,7 @@
   "title": "Bucky_Irving",
   "description": "American football player",
   "image": "",
-  "total": 156610,
+  "total": 177917,
   "monthly": [
     {
       "period": "2024-10",
@@ -25,6 +25,10 @@
     {
       "period": "2026-11",
       "views": 52163
+    },
+    {
+      "period": "2026-12",
+      "views": 21307
     }
   ],
   "yearly": [
@@ -38,7 +42,7 @@
     },
     {
       "period": "2026",
-      "views": 89006
+      "views": 110313
     }
   ]
 }

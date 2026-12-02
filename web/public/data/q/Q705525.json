@@ -4,7 +4,7 @@
   "title": "Peter_Thiel",
   "description": "German-American entrepreneur and venture capitalist (born 1967)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Peter_Thiel_by_Gage_Skidmore.jpg?width=64",
-  "total": 12502403,
+  "total": 12510868,
   "monthly": [
     {
       "period": "2016-05",
@@ -241,6 +241,10 @@
     {
       "period": "2026-11",
       "views": 312809
+    },
+    {
+      "period": "2026-12",
+      "views": 8465
     }
   ],
   "yearly": [
@@ -286,7 +290,7 @@
     },
     {
       "period": "2026",
-      "views": 4247604
+      "views": 4256069
     }
   ]
 }

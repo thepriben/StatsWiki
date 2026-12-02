@@ -4,7 +4,7 @@
   "title": "Spanish_Socialist_Workers'_Party",
   "description": "Spanish political party",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/37_Congreso_PSOE.jpg?width=64",
-  "total": 117745,
+  "total": 130071,
   "monthly": [
     {
       "period": "2018-06",
@@ -25,6 +25,10 @@
     {
       "period": "2026-11",
       "views": 20145
+    },
+    {
+      "period": "2026-12",
+      "views": 12326
     }
   ],
   "yearly": [
@@ -42,7 +46,7 @@
     },
     {
       "period": "2026",
-      "views": 20145
+      "views": 32471
     }
   ]
 }

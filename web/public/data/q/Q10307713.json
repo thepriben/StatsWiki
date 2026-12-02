@@ -4,7 +4,7 @@
   "title": "The_Hunger_Games:_Mockingjay_–_Part_2",
   "description": "2015 film directed by Francis Lawrence",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/The-hunger-games-mockingjay---part-2-.svg?width=64",
-  "total": 3456592,
+  "total": 3469607,
   "monthly": [
     {
       "period": "2015-07",
@@ -61,6 +61,10 @@
     {
       "period": "2026-11",
       "views": 233618
+    },
+    {
+      "period": "2026-12",
+      "views": 13015
     }
   ],
   "yearly": [
@@ -82,7 +86,7 @@
     },
     {
       "period": "2026",
-      "views": 233618
+      "views": 246633
     }
   ]
 }

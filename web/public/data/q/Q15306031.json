@@ -4,7 +4,7 @@
   "title": "Awkwafina",
   "description": "American actress, comedian, and rapper",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Awkwafina_by_Gage_Skidmore.jpg?width=64",
-  "total": 11495223,
+  "total": 11509213,
   "monthly": [
     {
       "period": "2016-08",
@@ -253,6 +253,10 @@
     {
       "period": "2026-11",
       "views": 129987
+    },
+    {
+      "period": "2026-12",
+      "views": 13990
     }
   ],
   "yearly": [
@@ -298,7 +302,7 @@
     },
     {
       "period": "2026",
-      "views": 143545
+      "views": 157535
     }
   ]
 }

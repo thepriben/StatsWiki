@@ -4,7 +4,7 @@
   "title": "Robert_F._Kennedy",
   "description": "American politician and lawyer (1925–1968)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Robert_F._Kennedy.jpg?width=64",
-  "total": 14689220,
+  "total": 14699235,
   "monthly": [
     {
       "period": "2015-11",
@@ -385,6 +385,10 @@
     {
       "period": "2026-11",
       "views": 17250
+    },
+    {
+      "period": "2026-12",
+      "views": 10015
     }
   ],
   "yearly": [
@@ -434,7 +438,7 @@
     },
     {
       "period": "2026",
-      "views": 1426380
+      "views": 1436395
     }
   ]
 }

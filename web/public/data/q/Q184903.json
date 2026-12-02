@@ -4,7 +4,7 @@
   "title": "David_Fincher",
   "description": "American film director (born 1962)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/TheKillerBFILFF051023_%288_of_22%29_%2853255176376%29_%28cropped2%29.jpg?width=64",
-  "total": 1032766,
+  "total": 1041895,
   "monthly": [
     {
       "period": "2017-10",
@@ -85,6 +85,10 @@
     {
       "period": "2026-11",
       "views": 72666
+    },
+    {
+      "period": "2026-12",
+      "views": 9129
     }
   ],
   "yearly": [
@@ -118,7 +122,7 @@
     },
     {
       "period": "2026",
-      "views": 120456
+      "views": 129585
     }
   ]
 }

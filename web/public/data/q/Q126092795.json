@@ -4,7 +4,7 @@
   "title": "VisionQuest",
   "description": "2026 American superhero television miniseries",
   "image": "",
-  "total": 3046014,
+  "total": 3059230,
   "monthly": [
     {
       "period": "2025-10",
@@ -33,6 +33,10 @@
     {
       "period": "2026-11",
       "views": 1426579
+    },
+    {
+      "period": "2026-12",
+      "views": 13216
     }
   ],
   "yearly": [
@@ -42,7 +46,7 @@
     },
     {
       "period": "2026",
-      "views": 3034919
+      "views": 3048135
     }
   ]
 }

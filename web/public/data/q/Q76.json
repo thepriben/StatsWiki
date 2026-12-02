@@ -4,7 +4,7 @@
   "title": "Barack_obama",
   "description": "president of the United States from 2009 to 2017 (born 1961)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/President_Barack_Obama.jpg?width=64",
-  "total": 107917923,
+  "total": 107930798,
   "monthly": [
     {
       "period": "2015-07",
@@ -553,6 +553,10 @@
     {
       "period": "2026-11",
       "views": 604492
+    },
+    {
+      "period": "2026-12",
+      "views": 12875
     }
   ],
   "yearly": [
@@ -602,7 +606,7 @@
     },
     {
       "period": "2026",
-      "views": 5802438
+      "views": 5815313
     }
   ]
 }

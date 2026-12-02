@@ -4,7 +4,7 @@
   "title": "Faith_Evans",
   "description": "American singer (born 1973)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Faith_Evans_1998.jpg?width=64",
-  "total": 929272,
+  "total": 938425,
   "monthly": [
     {
       "period": "2016-03",
@@ -93,6 +93,10 @@
     {
       "period": "2026-11",
       "views": 29494
+    },
+    {
+      "period": "2026-12",
+      "views": 9153
     }
   ],
   "yearly": [
@@ -134,7 +138,7 @@
     },
     {
       "period": "2026",
-      "views": 29494
+      "views": 38647
     }
   ]
 }

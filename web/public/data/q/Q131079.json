@@ -4,7 +4,7 @@
   "title": "List_of_United_States_cities_by_population",
   "description": "Wikimedia list article",
   "image": "",
-  "total": 43283344,
+  "total": 43293495,
   "monthly": [
     {
       "period": "2015-07",
@@ -541,6 +541,10 @@
     {
       "period": "2026-11",
       "views": 167380
+    },
+    {
+      "period": "2026-12",
+      "views": 10151
     }
   ],
   "yearly": [
@@ -590,7 +594,7 @@
     },
     {
       "period": "2026",
-      "views": 2874107
+      "views": 2884258
     }
   ]
 }

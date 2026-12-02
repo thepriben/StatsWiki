@@ -4,7 +4,7 @@
   "title": "The_Odyssey_(2026_film)",
   "description": "2026 film directed by Christopher Nolan",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Odyssey_Press_Conference_at_Seoul_%28August_3%2C_2026%29.jpg?width=64",
-  "total": 31997762,
+  "total": 32024861,
   "monthly": [
     {
       "period": "2025-02",
@@ -93,6 +93,10 @@
     {
       "period": "2026-11",
       "views": 1305598
+    },
+    {
+      "period": "2026-12",
+      "views": 27099
     }
   ],
   "yearly": [
@@ -102,7 +106,7 @@
     },
     {
       "period": "2026",
-      "views": 27612331
+      "views": 27639430
     }
   ]
 }

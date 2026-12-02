@@ -4,7 +4,7 @@
   "title": "Colin_Farrell",
   "description": "Irish actor (born 1976)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/2025_Colin_Farrell_-_2_%28cropped%29.jpg?width=64",
-  "total": 8005828,
+  "total": 8019999,
   "monthly": [
     {
       "period": "2015-07",
@@ -261,6 +261,10 @@
     {
       "period": "2026-11",
       "views": 183825
+    },
+    {
+      "period": "2026-12",
+      "views": 14171
     }
   ],
   "yearly": [
@@ -310,7 +314,7 @@
     },
     {
       "period": "2026",
-      "views": 489474
+      "views": 503645
     }
   ]
 }

@@ -1,0 +1,44 @@
+{
+  "qid": "Q507816",
+  "label": "ranch dressing",
+  "title": "Ranch_dressing",
+  "description": "salad dressing",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ranch_dressing.jpg?width=64",
+  "total": 260106,
+  "monthly": [
+    {
+      "period": "2015-08",
+      "views": 116974
+    },
+    {
+      "period": "2017-05",
+      "views": 18270
+    },
+    {
+      "period": "2021-02",
+      "views": 104307
+    },
+    {
+      "period": "2026-12",
+      "views": 20555
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2015",
+      "views": 116974
+    },
+    {
+      "period": "2017",
+      "views": 18270
+    },
+    {
+      "period": "2021",
+      "views": 104307
+    },
+    {
+      "period": "2026",
+      "views": 20555
+    }
+  ]
+}

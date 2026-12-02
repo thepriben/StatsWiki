@@ -4,7 +4,7 @@
   "title": "Sharvari",
   "description": "Indian actress",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Sharvari_Wagh.png?width=64",
-  "total": 2180493,
+  "total": 2189395,
   "monthly": [
     {
       "period": "2024-06",
@@ -49,6 +49,10 @@
     {
       "period": "2026-11",
       "views": 126550
+    },
+    {
+      "period": "2026-12",
+      "views": 8902
     }
   ],
   "yearly": [
@@ -62,7 +66,7 @@
     },
     {
       "period": "2026",
-      "views": 1109317
+      "views": 1118219
     }
   ]
 }

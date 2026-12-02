@@ -4,7 +4,7 @@
   "title": "The_Dropout",
   "description": "American TV series",
   "image": "",
-  "total": 1147073,
+  "total": 1158861,
   "monthly": [
     {
       "period": "2022-04",
@@ -41,6 +41,10 @@
     {
       "period": "2026-11",
       "views": 297430
+    },
+    {
+      "period": "2026-12",
+      "views": 11788
     }
   ],
   "yearly": [
@@ -58,7 +62,7 @@
     },
     {
       "period": "2026",
-      "views": 742003
+      "views": 753791
     }
   ]
 }

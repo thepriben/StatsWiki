@@ -4,7 +4,7 @@
   "title": "Amanda_Seyfried",
   "description": "American actress (born 1985)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Amanda_Seyfried_at_Berlinale_2024%2C_cropped.jpg?width=64",
-  "total": 9935776,
+  "total": 9977110,
   "monthly": [
     {
       "period": "2015-07",
@@ -329,6 +329,10 @@
     {
       "period": "2026-11",
       "views": 670499
+    },
+    {
+      "period": "2026-12",
+      "views": 41334
     }
   ],
   "yearly": [
@@ -378,7 +382,7 @@
     },
     {
       "period": "2026",
-      "views": 3032408
+      "views": 3073742
     }
   ]
 }

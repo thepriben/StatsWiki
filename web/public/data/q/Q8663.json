@@ -4,7 +4,7 @@
   "title": "Korean_War",
   "description": "war between North and South Korea, 1950–1953",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Korean_War_Montage_2.png?width=64",
-  "total": 9926539,
+  "total": 9935459,
   "monthly": [
     {
       "period": "2015-07",
@@ -429,6 +429,10 @@
     {
       "period": "2026-11",
       "views": 17418
+    },
+    {
+      "period": "2026-12",
+      "views": 8920
     }
   ],
   "yearly": [
@@ -478,7 +482,7 @@
     },
     {
       "period": "2026",
-      "views": 185119
+      "views": 194039
     }
   ]
 }

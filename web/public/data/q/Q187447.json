@@ -4,7 +4,7 @@
   "title": "Pablo_Escobar",
   "description": "Colombian drug lord (1949–1993)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Pablo_Escobar_Mug.jpg?width=64",
-  "total": 74674469,
+  "total": 74683070,
   "monthly": [
     {
       "period": "2015-07",
@@ -537,6 +537,10 @@
     {
       "period": "2026-08",
       "views": 24742
+    },
+    {
+      "period": "2026-12",
+      "views": 8601
     }
   ],
   "yearly": [
@@ -586,7 +590,7 @@
     },
     {
       "period": "2026",
-      "views": 1054488
+      "views": 1063089
     }
   ]
 }

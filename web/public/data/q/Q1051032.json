@@ -4,7 +4,7 @@
   "title": "The_Italian_Job",
   "description": "1969 film directed by Peter Collinson",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Italian_Job_-_geograph.org.uk_-_953936.jpg?width=64",
-  "total": 129497,
+  "total": 158511,
   "monthly": [
     {
       "period": "2020-12",
@@ -37,6 +37,10 @@
     {
       "period": "2026-08",
       "views": 10264
+    },
+    {
+      "period": "2026-12",
+      "views": 29014
     }
   ],
   "yearly": [
@@ -62,7 +66,7 @@
     },
     {
       "period": "2026",
-      "views": 10264
+      "views": 39278
     }
   ]
 }

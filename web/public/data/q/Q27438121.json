@@ -4,7 +4,7 @@
   "title": "Red_Dead_Redemption_2",
   "description": "2018 western-themed action-adventure video game",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Red_Dead_Redemption_2_Logo.png?width=64",
-  "total": 5283734,
+  "total": 5292849,
   "monthly": [
     {
       "period": "2016-10",
@@ -77,6 +77,10 @@
     {
       "period": "2026-11",
       "views": 225347
+    },
+    {
+      "period": "2026-12",
+      "views": 9115
     }
   ],
   "yearly": [
@@ -102,7 +106,7 @@
     },
     {
       "period": "2026",
-      "views": 246035
+      "views": 255150
     }
   ]
 }

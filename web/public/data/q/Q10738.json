@@ -4,7 +4,7 @@
   "title": "Dwayne_Johnson",
   "description": "American actor and professional wrestler (born 1972)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Dwayne_Johnson-1809_%28cropped%29.jpg?width=64",
-  "total": 93415176,
+  "total": 93426862,
   "monthly": [
     {
       "period": "2015-07",
@@ -553,6 +553,10 @@
     {
       "period": "2026-11",
       "views": 324673
+    },
+    {
+      "period": "2026-12",
+      "views": 11686
     }
   ],
   "yearly": [
@@ -602,7 +606,7 @@
     },
     {
       "period": "2026",
-      "views": 2709496
+      "views": 2721182
     }
   ]
 }

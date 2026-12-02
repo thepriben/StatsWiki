@@ -4,7 +4,7 @@
   "title": "Grand_Theft_Auto_IV",
   "description": "2008 open world action-adventure video game",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/GTA_IV_logo.svg?width=64",
-  "total": 546817,
+  "total": 560816,
   "monthly": [
     {
       "period": "2023-12",
@@ -17,6 +17,10 @@
     {
       "period": "2026-11",
       "views": 427643
+    },
+    {
+      "period": "2026-12",
+      "views": 13999
     }
   ],
   "yearly": [
@@ -26,7 +30,7 @@
     },
     {
       "period": "2026",
-      "views": 447175
+      "views": 461174
     }
   ]
 }

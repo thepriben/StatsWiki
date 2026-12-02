@@ -4,7 +4,7 @@
   "title": "Meet_the_Fockers",
   "description": "2004 film by Jay Roach",
   "image": "",
-  "total": 176919,
+  "total": 184862,
   "monthly": [
     {
       "period": "2015-07",
@@ -21,6 +21,10 @@
     {
       "period": "2026-11",
       "views": 111779
+    },
+    {
+      "period": "2026-12",
+      "views": 7943
     }
   ],
   "yearly": [
@@ -34,7 +38,7 @@
     },
     {
       "period": "2026",
-      "views": 154476
+      "views": 162419
     }
   ]
 }

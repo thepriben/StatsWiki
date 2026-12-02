@@ -4,7 +4,7 @@
   "title": "Jailer_2",
   "description": "film by atlee",
   "image": "",
-  "total": 5509048,
+  "total": 5523917,
   "monthly": [
     {
       "period": "2025-08",
@@ -33,6 +33,10 @@
     {
       "period": "2026-11",
       "views": 1703868
+    },
+    {
+      "period": "2026-12",
+      "views": 14869
     }
   ],
   "yearly": [
@@ -42,7 +46,7 @@
     },
     {
       "period": "2026",
-      "views": 5436581
+      "views": 5451450
     }
   ]
 }

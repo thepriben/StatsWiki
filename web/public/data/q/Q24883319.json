@@ -4,7 +4,7 @@
   "title": "Phoebe_Bridgers",
   "description": "American musician (born 1994)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/BoygeniusKingstonEarly240823_%2829_of_45%29_%2853138924957%29_Cropped.jpg?width=64",
-  "total": 3054257,
+  "total": 3061921,
   "monthly": [
     {
       "period": "2019-02",
@@ -141,6 +141,10 @@
     {
       "period": "2026-11",
       "views": 307502
+    },
+    {
+      "period": "2026-12",
+      "views": 7664
     }
   ],
   "yearly": [
@@ -174,7 +178,7 @@
     },
     {
       "period": "2026",
-      "views": 1132962
+      "views": 1140626
     }
   ]
 }

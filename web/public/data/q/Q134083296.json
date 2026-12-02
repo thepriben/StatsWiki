@@ -4,7 +4,7 @@
   "title": "The_Invite",
   "description": "2026 film directed by Olivia Wilde",
   "image": "",
-  "total": 2302864,
+  "total": 2312947,
   "monthly": [
     {
       "period": "2026-04",
@@ -33,12 +33,16 @@
     {
       "period": "2026-11",
       "views": 306426
+    },
+    {
+      "period": "2026-12",
+      "views": 10083
     }
   ],
   "yearly": [
     {
       "period": "2026",
-      "views": 2302864
+      "views": 2312947
     }
   ]
 }

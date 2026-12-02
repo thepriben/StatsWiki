@@ -4,7 +4,7 @@
   "title": "Deshaun_Watson",
   "description": "American football player (born 1995)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Deshaun_Watson_2016.jpg?width=64",
-  "total": 3653970,
+  "total": 3669101,
   "monthly": [
     {
       "period": "2015-12",
@@ -197,6 +197,10 @@
     {
       "period": "2026-11",
       "views": 10492
+    },
+    {
+      "period": "2026-12",
+      "views": 15131
     }
   ],
   "yearly": [
@@ -246,7 +250,7 @@
     },
     {
       "period": "2026",
-      "views": 358395
+      "views": 373526
     }
   ]
 }

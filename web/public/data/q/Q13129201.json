@@ -4,7 +4,7 @@
   "title": "Huw_Edwards",
   "description": "Welsh journalist and newsreader (born 1961)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Huw_Edwards_%28James_Tamim_crop%29.jpg?width=64",
-  "total": 3197759,
+  "total": 3291584,
   "monthly": [
     {
       "period": "2021-04",
@@ -53,6 +53,10 @@
     {
       "period": "2026-11",
       "views": 119961
+    },
+    {
+      "period": "2026-12",
+      "views": 93825
     }
   ],
   "yearly": [
@@ -74,7 +78,7 @@
     },
     {
       "period": "2026",
-      "views": 638147
+      "views": 731972
     }
   ]
 }

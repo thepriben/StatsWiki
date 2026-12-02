@@ -4,7 +4,7 @@
   "title": "Candice_Bergen",
   "description": "American actress (born 1946)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/CandiceBergen-byPhilipRomano.jpg?width=64",
-  "total": 1176873,
+  "total": 1186280,
   "monthly": [
     {
       "period": "2017-01",
@@ -89,6 +89,10 @@
     {
       "period": "2026-09",
       "views": 45351
+    },
+    {
+      "period": "2026-12",
+      "views": 9407
     }
   ],
   "yearly": [
@@ -126,7 +130,7 @@
     },
     {
       "period": "2026",
-      "views": 125190
+      "views": 134597
     }
   ]
 }

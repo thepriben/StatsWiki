@@ -4,7 +4,7 @@
   "title": "Charlie_Kirk",
   "description": "American political activist (1993–2025)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Charlie_Kirk_%2853952923573%29_%28headshot_cropped%29.jpg?width=64",
-  "total": 49196048,
+  "total": 49205548,
   "monthly": [
     {
       "period": "2024-07",
@@ -113,6 +113,10 @@
     {
       "period": "2026-11",
       "views": 314883
+    },
+    {
+      "period": "2026-12",
+      "views": 9500
     }
   ],
   "yearly": [
@@ -126,7 +130,7 @@
     },
     {
       "period": "2026",
-      "views": 6174733
+      "views": 6184233
     }
   ]
 }

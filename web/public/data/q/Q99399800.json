@@ -4,7 +4,7 @@
   "title": "Joe_Milton",
   "description": "American football player (born 2000)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Joe_Milton_Senior_Bowl.png?width=64",
-  "total": 1195355,
+  "total": 1206286,
   "monthly": [
     {
       "period": "2023-09",
@@ -53,6 +53,10 @@
     {
       "period": "2026-11",
       "views": 730122
+    },
+    {
+      "period": "2026-12",
+      "views": 10931
     }
   ],
   "yearly": [
@@ -70,7 +74,7 @@
     },
     {
       "period": "2026",
-      "views": 843197
+      "views": 854128
     }
   ]
 }

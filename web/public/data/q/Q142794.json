@@ -4,7 +4,7 @@
   "title": "Neymar",
   "description": "Brazilian footballer (born 1992)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Neymar_Junior_Brazil_V_Morocco_13_June_2026-40.jpg?width=64",
-  "total": 34332202,
+  "total": 34342176,
   "monthly": [
     {
       "period": "2015-07",
@@ -521,6 +521,10 @@
     {
       "period": "2026-09",
       "views": 16213
+    },
+    {
+      "period": "2026-12",
+      "views": 9974
     }
   ],
   "yearly": [
@@ -570,7 +574,7 @@
     },
     {
       "period": "2026",
-      "views": 3657320
+      "views": 3667294
     }
   ]
 }

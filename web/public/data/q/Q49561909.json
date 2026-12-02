@@ -4,7 +4,7 @@
   "title": "Sydney_Sweeney",
   "description": "American actress (born 1997)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Sydney_Sweeney_at_the_2024_Toronto_International_Film_Festival_04_%28Cropped%29.jpg?width=64",
-  "total": 35308020,
+  "total": 35318089,
   "monthly": [
     {
       "period": "2019-06",
@@ -273,6 +273,10 @@
     {
       "period": "2026-11",
       "views": 336485
+    },
+    {
+      "period": "2026-12",
+      "views": 10069
     }
   ],
   "yearly": [
@@ -306,7 +310,7 @@
     },
     {
       "period": "2026",
-      "views": 7037211
+      "views": 7047280
     }
   ]
 }

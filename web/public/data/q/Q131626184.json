@@ -4,7 +4,7 @@
   "title": "Fina_Strazza",
   "description": "American actress",
   "image": "",
-  "total": 86114,
+  "total": 94718,
   "monthly": [
     {
       "period": "2025-05",
@@ -13,6 +13,10 @@
     {
       "period": "2026-11",
       "views": 62522
+    },
+    {
+      "period": "2026-12",
+      "views": 8604
     }
   ],
   "yearly": [
@@ -22,7 +26,7 @@
     },
     {
       "period": "2026",
-      "views": 62522
+      "views": 71126
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Avengers:_Secret_Wars",
   "description": "group of superhero films and television series",
   "image": "",
-  "total": 4439985,
+  "total": 4449781,
   "monthly": [
     {
       "period": "2022-07",
@@ -121,6 +121,10 @@
     {
       "period": "2026-11",
       "views": 171129
+    },
+    {
+      "period": "2026-12",
+      "views": 9796
     }
   ],
   "yearly": [
@@ -142,7 +146,7 @@
     },
     {
       "period": "2026",
-      "views": 1512293
+      "views": 1522089
     }
   ]
 }

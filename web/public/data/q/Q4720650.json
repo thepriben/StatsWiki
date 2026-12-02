@@ -4,7 +4,7 @@
   "title": "Alexandra_Grant",
   "description": "American artist (*1973)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Alexandra_Grant_2009.jpg?width=64",
-  "total": 4124838,
+  "total": 4135835,
   "monthly": [
     {
       "period": "2019-11",
@@ -181,6 +181,10 @@
     {
       "period": "2026-11",
       "views": 30698
+    },
+    {
+      "period": "2026-12",
+      "views": 10997
     }
   ],
   "yearly": [
@@ -214,7 +218,7 @@
     },
     {
       "period": "2026",
-      "views": 163144
+      "views": 174141
     }
   ]
 }

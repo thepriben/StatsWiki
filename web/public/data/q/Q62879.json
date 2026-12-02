@@ -4,7 +4,7 @@
   "title": "A_Christmas_Carol",
   "description": "novella by the English author Charles Dickens, first published in 1843",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Charles_Dickens-A_Christmas_Carol-Title_page-First_edition_1843.jpg?width=64",
-  "total": 4179741,
+  "total": 4187809,
   "monthly": [
     {
       "period": "2015-12",
@@ -61,6 +61,10 @@
     {
       "period": "2026-11",
       "views": 25784
+    },
+    {
+      "period": "2026-12",
+      "views": 8068
     }
   ],
   "yearly": [
@@ -110,7 +114,7 @@
     },
     {
       "period": "2026",
-      "views": 35704
+      "views": 43772
     }
   ]
 }

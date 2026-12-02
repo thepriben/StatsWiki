@@ -4,17 +4,21 @@
   "title": "Wrestlepalooza_(2026)",
   "description": "WWE premium live event",
   "image": "",
-  "total": 44193,
+  "total": 69023,
   "monthly": [
     {
       "period": "2026-11",
       "views": 44193
+    },
+    {
+      "period": "2026-12",
+      "views": 24830
     }
   ],
   "yearly": [
     {
       "period": "2026",
-      "views": 44193
+      "views": 69023
     }
   ]
 }

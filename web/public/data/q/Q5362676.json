@@ -4,7 +4,7 @@
   "title": "Elizabeth_Debicki",
   "description": "Australian actress",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Elizabeth_Debicki_by_Gage_Skidmore.jpg?width=64",
-  "total": 4801855,
+  "total": 4811899,
   "monthly": [
     {
       "period": "2015-08",
@@ -173,6 +173,10 @@
     {
       "period": "2026-11",
       "views": 222669
+    },
+    {
+      "period": "2026-12",
+      "views": 10044
     }
   ],
   "yearly": [
@@ -218,7 +222,7 @@
     },
     {
       "period": "2026",
-      "views": 661832
+      "views": 671876
     }
   ]
 }

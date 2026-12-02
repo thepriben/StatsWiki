@@ -4,7 +4,7 @@
   "title": "Philippines",
   "description": "archipelagic country in Southeast Asia",
   "image": "",
-  "total": 45748957,
+  "total": 45756612,
   "monthly": [
     {
       "period": "2015-07",
@@ -553,6 +553,10 @@
     {
       "period": "2026-11",
       "views": 72455
+    },
+    {
+      "period": "2026-12",
+      "views": 7655
     }
   ],
   "yearly": [
@@ -602,7 +606,7 @@
     },
     {
       "period": "2026",
-      "views": 1392824
+      "views": 1400479
     }
   ]
 }

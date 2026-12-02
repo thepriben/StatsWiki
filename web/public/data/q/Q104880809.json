@@ -4,7 +4,7 @@
   "title": "Slow_Horses",
   "description": "British spy thriller television series",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Slow_Horses_TV_Series_Logo.svg?width=64",
-  "total": 12631114,
+  "total": 12646662,
   "monthly": [
     {
       "period": "2022-04",
@@ -125,6 +125,10 @@
     {
       "period": "2026-11",
       "views": 591182
+    },
+    {
+      "period": "2026-12",
+      "views": 15548
     }
   ],
   "yearly": [
@@ -146,7 +150,7 @@
     },
     {
       "period": "2026",
-      "views": 3324437
+      "views": 3339985
     }
   ]
 }

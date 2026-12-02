@@ -4,7 +4,7 @@
   "title": "Maya_Le_Tissier",
   "description": "English footballer",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Maya-Le-Tissier.jpg?width=64",
-  "total": 627038,
+  "total": 635784,
   "monthly": [
     {
       "period": "2022-03",
@@ -69,6 +69,10 @@
     {
       "period": "2026-11",
       "views": 14590
+    },
+    {
+      "period": "2026-12",
+      "views": 8746
     }
   ],
   "yearly": [
@@ -90,7 +94,7 @@
     },
     {
       "period": "2026",
-      "views": 52140
+      "views": 60886
     }
   ]
 }

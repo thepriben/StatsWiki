@@ -4,7 +4,7 @@
   "title": "Olivia_Colman",
   "description": "British actress",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Olivia_Colman_Soccer_Aid_for_UNICEF_2024.jpg?width=64",
-  "total": 7047691,
+  "total": 7065645,
   "monthly": [
     {
       "period": "2016-01",
@@ -233,6 +233,10 @@
     {
       "period": "2026-11",
       "views": 210975
+    },
+    {
+      "period": "2026-12",
+      "views": 17954
     }
   ],
   "yearly": [
@@ -278,7 +282,7 @@
     },
     {
       "period": "2026",
-      "views": 944315
+      "views": 962269
     }
   ]
 }

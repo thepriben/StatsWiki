@@ -4,7 +4,7 @@
   "title": "Grand_Theft_Auto_(video_game)",
   "description": "1997 action-adventure open world video game",
   "image": "",
-  "total": 388611,
+  "total": 396893,
   "monthly": [
     {
       "period": "2023-12",
@@ -13,6 +13,10 @@
     {
       "period": "2026-11",
       "views": 312422
+    },
+    {
+      "period": "2026-12",
+      "views": 8282
     }
   ],
   "yearly": [
@@ -22,7 +26,7 @@
     },
     {
       "period": "2026",
-      "views": 312422
+      "views": 320704
     }
   ]
 }

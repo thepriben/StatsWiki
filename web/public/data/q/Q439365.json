@@ -4,7 +4,7 @@
   "title": "Stacey_Solomon",
   "description": "English singer",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Stacey_Solomon_%28Live_X_Factor_2010%29_3.png?width=64",
-  "total": 742621,
+  "total": 754164,
   "monthly": [
     {
       "period": "2016-11",
@@ -97,6 +97,10 @@
     {
       "period": "2026-11",
       "views": 37332
+    },
+    {
+      "period": "2026-12",
+      "views": 11543
     }
   ],
   "yearly": [
@@ -138,7 +142,7 @@
     },
     {
       "period": "2026",
-      "views": 37332
+      "views": 48875
     }
   ]
 }

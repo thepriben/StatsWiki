@@ -4,7 +4,7 @@
   "title": "Sam_Claflin",
   "description": "British actor",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Sam_Claflin.jpg?width=64",
-  "total": 4023001,
+  "total": 4031559,
   "monthly": [
     {
       "period": "2015-11",
@@ -165,6 +165,10 @@
     {
       "period": "2026-11",
       "views": 248166
+    },
+    {
+      "period": "2026-12",
+      "views": 8558
     }
   ],
   "yearly": [
@@ -210,7 +214,7 @@
     },
     {
       "period": "2026",
-      "views": 301571
+      "views": 310129
     }
   ]
 }

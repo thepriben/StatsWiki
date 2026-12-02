@@ -4,7 +4,7 @@
   "title": "Jeffrey_Epstein",
   "description": "American sex offender and financier (1953–2019)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Epstein_2013_mugshot.jpg?width=64",
-  "total": 74256107,
+  "total": 74264218,
   "monthly": [
     {
       "period": "2016-05",
@@ -389,6 +389,10 @@
     {
       "period": "2026-11",
       "views": 304552
+    },
+    {
+      "period": "2026-12",
+      "views": 8111
     }
   ],
   "yearly": [
@@ -434,7 +438,7 @@
     },
     {
       "period": "2026",
-      "views": 18767873
+      "views": 18775984
     }
   ]
 }

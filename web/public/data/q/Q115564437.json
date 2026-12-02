@@ -4,7 +4,7 @@
   "title": "ChatGPT",
   "description": "artificial intelligence chatbot developed by OpenAI",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/ChatGPT_5.2_Thinking_Wikipedia_historia_PDF_screenshot.png?width=64",
-  "total": 133318473,
+  "total": 133366093,
   "monthly": [
     {
       "period": "2022-12",
@@ -197,6 +197,10 @@
     {
       "period": "2026-11",
       "views": 1509893
+    },
+    {
+      "period": "2026-12",
+      "views": 47620
     }
   ],
   "yearly": [
@@ -218,7 +222,7 @@
     },
     {
       "period": "2026",
-      "views": 25391033
+      "views": 25438653
     }
   ]
 }

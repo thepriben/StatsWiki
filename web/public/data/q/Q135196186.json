@@ -1,10 +1,10 @@
 {
   "qid": "Q135196186",
-  "label": "Ramayana: Part 1 (2026)",
-  "title": "Ramayana_(2026_film)",
-  "description": "2026 film by Nitesh Tiwari",
+  "label": "Ramayana: Rise of a Legend",
+  "title": "Ramayana:_Part_1",
+  "description": "2026 Hindi language film by Nitesh Tiwari",
   "image": "",
-  "total": 13193978,
+  "total": 13396413,
   "monthly": [
     {
       "period": "2025-07",
@@ -25,6 +25,10 @@
     {
       "period": "2026-11",
       "views": 12183524
+    },
+    {
+      "period": "2026-12",
+      "views": 202435
     }
   ],
   "yearly": [
@@ -34,7 +38,7 @@
     },
     {
       "period": "2026",
-      "views": 13183024
+      "views": 13385459
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Silo_(TV_series)",
   "description": "science fiction television series",
   "image": "",
-  "total": 9563254,
+  "total": 9570910,
   "monthly": [
     {
       "period": "2023-03",
@@ -97,6 +97,10 @@
     {
       "period": "2026-11",
       "views": 121126
+    },
+    {
+      "period": "2026-12",
+      "views": 7656
     }
   ],
   "yearly": [
@@ -114,7 +118,7 @@
     },
     {
       "period": "2026",
-      "views": 3536637
+      "views": 3544293
     }
   ]
 }

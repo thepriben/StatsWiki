@@ -4,17 +4,21 @@
   "title": "P._J._Gallagher_(comedian)",
   "description": "Irish comedian (1975–2026)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/PJ_Gallagher_2014.jpg?width=64",
-  "total": 248900,
+  "total": 263809,
   "monthly": [
     {
       "period": "2026-11",
       "views": 248900
+    },
+    {
+      "period": "2026-12",
+      "views": 14909
     }
   ],
   "yearly": [
     {
       "period": "2026",
-      "views": 248900
+      "views": 263809
     }
   ]
 }

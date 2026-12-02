@@ -4,7 +4,7 @@
   "title": "Tony_(2026_film)",
   "description": "2026 film directed by Matt Johnson",
   "image": "",
-  "total": 890876,
+  "total": 900748,
   "monthly": [
     {
       "period": "2026-05",
@@ -29,12 +29,16 @@
     {
       "period": "2026-11",
       "views": 105426
+    },
+    {
+      "period": "2026-12",
+      "views": 9872
     }
   ],
   "yearly": [
     {
       "period": "2026",
-      "views": 890876
+      "views": 900748
     }
   ]
 }

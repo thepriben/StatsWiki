@@ -4,17 +4,21 @@
   "title": "Kim_Matula",
   "description": "American actress",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Kimberly_Matula_-_Monte-Carlo_Television_Festival.JPG?width=64",
-  "total": 19675,
+  "total": 27149,
   "monthly": [
     {
       "period": "2026-11",
       "views": 19675
+    },
+    {
+      "period": "2026-12",
+      "views": 7474
     }
   ],
   "yearly": [
     {
       "period": "2026",
-      "views": 19675
+      "views": 27149
     }
   ]
 }

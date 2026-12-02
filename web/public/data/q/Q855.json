@@ -4,7 +4,7 @@
   "title": "Joseph_Stalin",
   "description": "leader of the Soviet Union from 1924 to 1953",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Joseph_Stalin_official_portrait.jpg?width=64",
-  "total": 45550900,
+  "total": 45559951,
   "monthly": [
     {
       "period": "2015-07",
@@ -553,6 +553,10 @@
     {
       "period": "2026-11",
       "views": 232202
+    },
+    {
+      "period": "2026-12",
+      "views": 9051
     }
   ],
   "yearly": [
@@ -602,7 +606,7 @@
     },
     {
       "period": "2026",
-      "views": 2670865
+      "views": 2679916
     }
   ]
 }

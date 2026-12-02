@@ -4,7 +4,7 @@
   "title": "Hakeem_Jeffries",
   "description": "American politician (born 1970)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Rep-Hakeem-Jeffries-Official-Portrait_%28cropped%29.jpg?width=64",
-  "total": 3424159,
+  "total": 3435668,
   "monthly": [
     {
       "period": "2017-11",
@@ -117,6 +117,10 @@
     {
       "period": "2026-11",
       "views": 930616
+    },
+    {
+      "period": "2026-12",
+      "views": 11509
     }
   ],
   "yearly": [
@@ -154,7 +158,7 @@
     },
     {
       "period": "2026",
-      "views": 974908
+      "views": 986417
     }
   ]
 }

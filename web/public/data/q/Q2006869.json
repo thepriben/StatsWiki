@@ -4,7 +4,7 @@
   "title": "X-Men_(film_series)",
   "description": "American superhero film series",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo_X-Men_films.svg?width=64",
-  "total": 25456365,
+  "total": 25464594,
   "monthly": [
     {
       "period": "2015-07",
@@ -329,6 +329,10 @@
     {
       "period": "2026-11",
       "views": 76907
+    },
+    {
+      "period": "2026-12",
+      "views": 8229
     }
   ],
   "yearly": [
@@ -370,7 +374,7 @@
     },
     {
       "period": "2026",
-      "views": 783859
+      "views": 792088
     }
   ]
 }

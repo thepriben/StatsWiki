@@ -4,7 +4,7 @@
   "title": "Chromium_(web_browser)",
   "description": "free and open-source cross-platform web browser",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Chromium_140_on_Linux_screenshot.webp?width=64",
-  "total": 78799,
+  "total": 87127,
   "monthly": [
     {
       "period": "2017-03",
@@ -13,6 +13,10 @@
     {
       "period": "2026-11",
       "views": 31843
+    },
+    {
+      "period": "2026-12",
+      "views": 8328
     }
   ],
   "yearly": [
@@ -22,7 +26,7 @@
     },
     {
       "period": "2026",
-      "views": 31843
+      "views": 40171
     }
   ]
 }

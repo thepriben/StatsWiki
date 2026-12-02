@@ -4,7 +4,7 @@
   "title": "XXX:_Return_of_Xander_Cage",
   "description": "2017 film directed by D. J. Caruso",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/XXx_REACTIVADO_Conferencia_de_Prensa.jpg?width=64",
-  "total": 78404466,
+  "total": 78435527,
   "monthly": [
     {
       "period": "2016-07",
@@ -369,6 +369,10 @@
     {
       "period": "2026-11",
       "views": 666982
+    },
+    {
+      "period": "2026-12",
+      "views": 31061
     }
   ],
   "yearly": [
@@ -410,7 +414,7 @@
     },
     {
       "period": "2026",
-      "views": 4214066
+      "views": 4245127
     }
   ]
 }

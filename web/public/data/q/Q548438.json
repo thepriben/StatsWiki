@@ -4,7 +4,7 @@
   "title": "Bruce_Johnston",
   "description": "American musician (born 1942)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/2019_The_Beach_Boys_-_by_2eight_-_DSC5170.jpg?width=64",
-  "total": 197125,
+  "total": 205861,
   "monthly": [
     {
       "period": "2016-05",
@@ -29,6 +29,10 @@
     {
       "period": "2026-11",
       "views": 40257
+    },
+    {
+      "period": "2026-12",
+      "views": 8736
     }
   ],
   "yearly": [
@@ -50,7 +54,7 @@
     },
     {
       "period": "2026",
-      "views": 40257
+      "views": 48993
     }
   ]
 }

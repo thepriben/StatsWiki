@@ -4,7 +4,7 @@
   "title": "North_Korea",
   "description": "sovereign state in East Asia",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Jinrichengsquare.JPG?width=64",
-  "total": 19714195,
+  "total": 19723948,
   "monthly": [
     {
       "period": "2015-07",
@@ -437,6 +437,10 @@
     {
       "period": "2026-11",
       "views": 96857
+    },
+    {
+      "period": "2026-12",
+      "views": 9753
     }
   ],
   "yearly": [
@@ -486,7 +490,7 @@
     },
     {
       "period": "2026",
-      "views": 836530
+      "views": 846283
     }
   ]
 }

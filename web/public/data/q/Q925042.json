@@ -4,7 +4,7 @@
   "title": "Krampus",
   "description": "mythical figure",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Krampus_1900s_4.jpg?width=64",
-  "total": 10925125,
+  "total": 10933904,
   "monthly": [
     {
       "period": "2015-09",
@@ -97,6 +97,10 @@
     {
       "period": "2025-12",
       "views": 442399
+    },
+    {
+      "period": "2026-12",
+      "views": 8779
     }
   ],
   "yearly": [
@@ -143,6 +147,10 @@
     {
       "period": "2025",
       "views": 484331
+    },
+    {
+      "period": "2026",
+      "views": 8779
     }
   ]
 }

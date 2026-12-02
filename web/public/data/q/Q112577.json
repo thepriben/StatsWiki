@@ -4,7 +4,7 @@
   "title": "The_Twelve_Days_of_Christmas_(song)",
   "description": "English traditional Christmas carol",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/12-days-title.png?width=64",
-  "total": 8692845,
+  "total": 8701336,
   "monthly": [
     {
       "period": "2015-11",
@@ -89,6 +89,10 @@
     {
       "period": "2025-12",
       "views": 495760
+    },
+    {
+      "period": "2026-12",
+      "views": 8491
     }
   ],
   "yearly": [
@@ -135,6 +139,10 @@
     {
       "period": "2025",
       "views": 495760
+    },
+    {
+      "period": "2026",
+      "views": 8491
     }
   ]
 }

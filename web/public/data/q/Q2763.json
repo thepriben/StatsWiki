@@ -4,7 +4,7 @@
   "title": "The_Holocaust",
   "description": "genocide of around 6 million Jews by Nazi Germany, other Axis powers and local collaborators in occupied territories",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Selection_on_the_ramp_at_Auschwitz-Birkenau%2C_1944_%28Auschwitz_Album%29_1b.jpg?width=64",
-  "total": 28117680,
+  "total": 28125533,
   "monthly": [
     {
       "period": "2015-07",
@@ -517,6 +517,10 @@
     {
       "period": "2026-11",
       "views": 66698
+    },
+    {
+      "period": "2026-12",
+      "views": 7853
     }
   ],
   "yearly": [
@@ -566,7 +570,7 @@
     },
     {
       "period": "2026",
-      "views": 2461753
+      "views": 2469606
     }
   ]
 }

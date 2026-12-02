@@ -4,7 +4,7 @@
   "title": "Todd_Bowles",
   "description": "American football player and coach",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tampa_Bay_Buccaneers_HC_Todd_Bowles_with_Meredith_Marakovits_%2871Zy1MYJ2tk%29.png?width=64",
-  "total": 1028861,
+  "total": 1039601,
   "monthly": [
     {
       "period": "2015-09",
@@ -129,6 +129,10 @@
     {
       "period": "2026-11",
       "views": 29920
+    },
+    {
+      "period": "2026-12",
+      "views": 10740
     }
   ],
   "yearly": [
@@ -170,7 +174,7 @@
     },
     {
       "period": "2026",
-      "views": 48720
+      "views": 59460
     }
   ]
 }

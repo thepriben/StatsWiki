@@ -4,7 +4,7 @@
   "title": "Robert_Wagner",
   "description": "American actor (born 1930)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Robert_Wagner_It_Takes_a_Thief_1969.JPG?width=64",
-  "total": 1400544,
+  "total": 1408683,
   "monthly": [
     {
       "period": "2016-03",
@@ -125,6 +125,10 @@
     {
       "period": "2026-11",
       "views": 8671
+    },
+    {
+      "period": "2026-12",
+      "views": 8139
     }
   ],
   "yearly": [
@@ -166,7 +170,7 @@
     },
     {
       "period": "2026",
-      "views": 18120
+      "views": 26259
     }
   ]
 }

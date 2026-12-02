@@ -4,7 +4,7 @@
   "title": "Nathan_Fielder",
   "description": "Canadian filmmaker, writer and comedian",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Nathan_Fielder.jpg?width=64",
-  "total": 4180677,
+  "total": 4215348,
   "monthly": [
     {
       "period": "2022-07",
@@ -49,6 +49,10 @@
     {
       "period": "2026-11",
       "views": 893835
+    },
+    {
+      "period": "2026-12",
+      "views": 34671
     }
   ],
   "yearly": [
@@ -66,7 +70,7 @@
     },
     {
       "period": "2026",
-      "views": 2879803
+      "views": 2914474
     }
   ]
 }

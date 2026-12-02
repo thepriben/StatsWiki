@@ -4,7 +4,7 @@
   "title": "Josh_Allen",
   "description": "American football player (born 1996)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Josh_Allen.jpg?width=64",
-  "total": 7110079,
+  "total": 7119334,
   "monthly": [
     {
       "period": "2023-09",
@@ -117,6 +117,10 @@
     {
       "period": "2026-11",
       "views": 281213
+    },
+    {
+      "period": "2026-12",
+      "views": 9255
     }
   ],
   "yearly": [
@@ -134,7 +138,7 @@
     },
     {
       "period": "2026",
-      "views": 1693195
+      "views": 1702450
     }
   ]
 }

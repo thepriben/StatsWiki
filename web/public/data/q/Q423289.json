@@ -4,7 +4,7 @@
   "title": "BBC_World_Service",
   "description": "international radio station of the BBC",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Broadcasting_House_and_East_Wing.jpg?width=64",
-  "total": 54842281,
+  "total": 54850287,
   "monthly": [
     {
       "period": "2019-04",
@@ -373,6 +373,10 @@
     {
       "period": "2026-11",
       "views": 179895
+    },
+    {
+      "period": "2026-12",
+      "views": 8006
     }
   ],
   "yearly": [
@@ -406,7 +410,7 @@
     },
     {
       "period": "2026",
-      "views": 3000465
+      "views": 3008471
     }
   ]
 }

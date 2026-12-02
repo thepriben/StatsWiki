@@ -4,7 +4,7 @@
   "title": "John_Madden",
   "description": "American football coach (1936–2021)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/John_Madden_in_2007.jpg?width=64",
-  "total": 4892888,
+  "total": 4908447,
   "monthly": [
     {
       "period": "2015-07",
@@ -185,6 +185,10 @@
     {
       "period": "2026-11",
       "views": 707944
+    },
+    {
+      "period": "2026-12",
+      "views": 15559
     }
   ],
   "yearly": [
@@ -234,7 +238,7 @@
     },
     {
       "period": "2026",
-      "views": 773880
+      "views": 789439
     }
   ]
 }

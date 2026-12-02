@@ -4,7 +4,7 @@
   "title": "World_Chess_Championship_2026",
   "description": "world chess championship match",
   "image": "",
-  "total": 207082,
+  "total": 229663,
   "monthly": [
     {
       "period": "2024-12",
@@ -17,6 +17,10 @@
     {
       "period": "2026-11",
       "views": 150680
+    },
+    {
+      "period": "2026-12",
+      "views": 22581
     }
   ],
   "yearly": [
@@ -26,7 +30,7 @@
     },
     {
       "period": "2026",
-      "views": 183675
+      "views": 206256
     }
   ]
 }

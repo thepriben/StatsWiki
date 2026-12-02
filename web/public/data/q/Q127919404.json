@@ -4,7 +4,7 @@
   "title": "Dexter:_Resurrection",
   "description": "2025 television series",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Dexter_Resurrection_at_53rd_Saturn_Awards_2026.jpg?width=64",
-  "total": 2898203,
+  "total": 2908448,
   "monthly": [
     {
       "period": "2025-04",
@@ -37,6 +37,10 @@
     {
       "period": "2026-11",
       "views": 393606
+    },
+    {
+      "period": "2026-12",
+      "views": 10245
     }
   ],
   "yearly": [
@@ -46,7 +50,7 @@
     },
     {
       "period": "2026",
-      "views": 456166
+      "views": 466411
     }
   ]
 }

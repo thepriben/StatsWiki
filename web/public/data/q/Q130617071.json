@@ -4,7 +4,7 @@
   "title": "List_of_From_episodes",
   "description": "Wikimedia list article",
   "image": "",
-  "total": 1795095,
+  "total": 1809671,
   "monthly": [
     {
       "period": "2024-10",
@@ -37,6 +37,10 @@
     {
       "period": "2026-11",
       "views": 319952
+    },
+    {
+      "period": "2026-12",
+      "views": 14576
     }
   ],
   "yearly": [
@@ -46,7 +50,7 @@
     },
     {
       "period": "2026",
-      "views": 1580459
+      "views": 1595035
     }
   ]
 }

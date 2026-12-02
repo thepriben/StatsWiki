@@ -4,7 +4,7 @@
   "title": "RDFa",
   "description": "format for expressing RDF statements in HTML documents",
   "image": "",
-  "total": 7443569,
+  "total": 7452064,
   "monthly": [
     {
       "period": "2020-12",
@@ -121,6 +121,10 @@
     {
       "period": "2026-11",
       "views": 70553
+    },
+    {
+      "period": "2026-12",
+      "views": 8495
     }
   ],
   "yearly": [
@@ -142,7 +146,7 @@
     },
     {
       "period": "2026",
-      "views": 4213663
+      "views": 4222158
     }
   ]
 }

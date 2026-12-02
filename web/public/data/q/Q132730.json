@@ -4,7 +4,7 @@
   "title": "Grand_Theft_Auto",
   "description": "action-adventure video game series",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Grand_Theft_Auto_logo_series.svg?width=64",
-  "total": 2299551,
+  "total": 2323457,
   "monthly": [
     {
       "period": "2017-07",
@@ -73,6 +73,10 @@
     {
       "period": "2026-11",
       "views": 1128496
+    },
+    {
+      "period": "2026-12",
+      "views": 23906
     }
   ],
   "yearly": [
@@ -106,7 +110,7 @@
     },
     {
       "period": "2026",
-      "views": 1321291
+      "views": 1345197
     }
   ]
 }

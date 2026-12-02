@@ -4,7 +4,7 @@
   "title": "Nancy_Sinatra",
   "description": "American singer and actress (born 1940)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Nancy_Sinatra.JPG?width=64",
-  "total": 652047,
+  "total": 663998,
   "monthly": [
     {
       "period": "2015-12",
@@ -73,6 +73,10 @@
     {
       "period": "2026-06",
       "views": 16772
+    },
+    {
+      "period": "2026-12",
+      "views": 11951
     }
   ],
   "yearly": [
@@ -110,7 +114,7 @@
     },
     {
       "period": "2026",
-      "views": 29281
+      "views": 41232
     }
   ]
 }

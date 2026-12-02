@@ -4,7 +4,7 @@
   "title": "Al_Jardine",
   "description": "American musician",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Al_Jardine_2019_by_Glenn_Francis.jpg?width=64",
-  "total": 459419,
+  "total": 478819,
   "monthly": [
     {
       "period": "2016-05",
@@ -37,6 +37,10 @@
     {
       "period": "2026-11",
       "views": 141007
+    },
+    {
+      "period": "2026-12",
+      "views": 19400
     }
   ],
   "yearly": [
@@ -62,7 +66,7 @@
     },
     {
       "period": "2026",
-      "views": 149282
+      "views": 168682
     }
   ]
 }

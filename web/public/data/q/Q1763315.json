@@ -4,7 +4,7 @@
   "title": "Doordarshan",
   "description": "India's public service broadcaster",
   "image": "",
-  "total": 9176284,
+  "total": 9187842,
   "monthly": [
     {
       "period": "2017-06",
@@ -217,6 +217,10 @@
     {
       "period": "2026-10",
       "views": 8786
+    },
+    {
+      "period": "2026-12",
+      "views": 11558
     }
   ],
   "yearly": [
@@ -254,7 +258,7 @@
     },
     {
       "period": "2026",
-      "views": 979465
+      "views": 991023
     }
   ]
 }

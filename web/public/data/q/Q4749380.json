@@ -4,7 +4,7 @@
   "title": "Amy_Schumer",
   "description": "American comedian and actress (born 1981)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Amy_Schumer_%282015%29_%28cropped1%29.jpg?width=64",
-  "total": 8801765,
+  "total": 8810619,
   "monthly": [
     {
       "period": "2015-07",
@@ -229,6 +229,10 @@
     {
       "period": "2026-11",
       "views": 10900
+    },
+    {
+      "period": "2026-12",
+      "views": 8854
     }
   ],
   "yearly": [
@@ -278,7 +282,7 @@
     },
     {
       "period": "2026",
-      "views": 19457
+      "views": 28311
     }
   ]
 }

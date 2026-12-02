@@ -4,7 +4,7 @@
   "title": "Pedro_Pascal",
   "description": "Chilean and American actor (born 1975)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Pedro_Pascal_by_Gage_Skidmore.jpg?width=64",
-  "total": 29499008,
+  "total": 29535093,
   "monthly": [
     {
       "period": "2015-08",
@@ -341,6 +341,10 @@
     {
       "period": "2026-11",
       "views": 245459
+    },
+    {
+      "period": "2026-12",
+      "views": 36085
     }
   ],
   "yearly": [
@@ -390,7 +394,7 @@
     },
     {
       "period": "2026",
-      "views": 2093622
+      "views": 2129707
     }
   ]
 }

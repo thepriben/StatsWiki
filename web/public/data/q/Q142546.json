@@ -4,7 +4,7 @@
   "title": "Tippi_Hedren",
   "description": "American actress, model and activist",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tippi_Hedren_in_1964.jpg?width=64",
-  "total": 905863,
+  "total": 917521,
   "monthly": [
     {
       "period": "2015-07",
@@ -157,6 +157,10 @@
     {
       "period": "2026-11",
       "views": 8064
+    },
+    {
+      "period": "2026-12",
+      "views": 11658
     }
   ],
   "yearly": [
@@ -202,7 +206,7 @@
     },
     {
       "period": "2026",
-      "views": 48283
+      "views": 59941
     }
   ]
 }

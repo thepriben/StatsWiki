@@ -4,7 +4,7 @@
   "title": "Catherine_O'Hara",
   "description": "Canadian-American actress (1954–2026)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/CATHERINE_OHARA.jpg?width=64",
-  "total": 15803734,
+  "total": 15815833,
   "monthly": [
     {
       "period": "2015-12",
@@ -233,6 +233,10 @@
     {
       "period": "2026-11",
       "views": 292483
+    },
+    {
+      "period": "2026-12",
+      "views": 12099
     }
   ],
   "yearly": [
@@ -282,7 +286,7 @@
     },
     {
       "period": "2026",
-      "views": 9081344
+      "views": 9093443
     }
   ]
 }

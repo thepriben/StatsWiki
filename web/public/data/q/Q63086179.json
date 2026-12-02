@@ -4,7 +4,7 @@
   "title": "Emma_Corrin",
   "description": "British actor (born 1995)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Emma_Corrin_in_2024_by_Gage_Skidmore.jpg?width=64",
-  "total": 3903309,
+  "total": 3921330,
   "monthly": [
     {
       "period": "2020-11",
@@ -113,6 +113,10 @@
     {
       "period": "2026-11",
       "views": 20796
+    },
+    {
+      "period": "2026-12",
+      "views": 18021
     }
   ],
   "yearly": [
@@ -142,7 +146,7 @@
     },
     {
       "period": "2026",
-      "views": 43229
+      "views": 61250
     }
   ]
 }

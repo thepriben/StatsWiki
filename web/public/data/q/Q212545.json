@@ -4,7 +4,7 @@
   "title": "Natasha_Richardson",
   "description": "British actress (1963–2009)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Natasha_Richardson_1999_%28cropped%29.jpg?width=64",
-  "total": 7595332,
+  "total": 7603404,
   "monthly": [
     {
       "period": "2015-07",
@@ -429,6 +429,10 @@
     {
       "period": "2026-11",
       "views": 48492
+    },
+    {
+      "period": "2026-12",
+      "views": 8072
     }
   ],
   "yearly": [
@@ -478,7 +482,7 @@
     },
     {
       "period": "2026",
-      "views": 328307
+      "views": 336379
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Grand_Theft_Auto_V",
   "description": "2013 video game",
   "image": "",
-  "total": 5362427,
+  "total": 5380921,
   "monthly": [
     {
       "period": "2015-09",
@@ -205,6 +205,10 @@
     {
       "period": "2026-11",
       "views": 858500
+    },
+    {
+      "period": "2026-12",
+      "views": 18494
     }
   ],
   "yearly": [
@@ -250,7 +254,7 @@
     },
     {
       "period": "2026",
-      "views": 1779148
+      "views": 1797642
     }
   ]
 }

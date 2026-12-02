@@ -4,7 +4,7 @@
   "title": "Timothée_Chalamet",
   "description": "French-American actor (born 1995)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Timoth%C3%A9e_Chalamet-63541_%28cropped%29.jpg?width=64",
-  "total": 52392241,
+  "total": 52414327,
   "monthly": [
     {
       "period": "2017-08",
@@ -433,6 +433,10 @@
     {
       "period": "2026-11",
       "views": 283200
+    },
+    {
+      "period": "2026-12",
+      "views": 22086
     }
   ],
   "yearly": [
@@ -474,7 +478,7 @@
     },
     {
       "period": "2026",
-      "views": 6424058
+      "views": 6446144
     }
   ]
 }

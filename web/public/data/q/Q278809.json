@@ -4,7 +4,7 @@
   "title": "Limonene",
   "description": "chemical compound",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Limonene.jpg?width=64",
-  "total": 35042602,
+  "total": 35050588,
   "monthly": [
     {
       "period": "2022-02",
@@ -209,6 +209,10 @@
     {
       "period": "2026-11",
       "views": 326440
+    },
+    {
+      "period": "2026-12",
+      "views": 7986
     }
   ],
   "yearly": [
@@ -230,7 +234,7 @@
     },
     {
       "period": "2026",
-      "views": 17616869
+      "views": 17624855
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Christmas",
   "description": "holiday originating in Christianity, usually December 25",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Adoration_of_the_Shepherds%2C_Murillo_%28Prado_Museum%29.jpg?width=64",
-  "total": 13019325,
+  "total": 13029059,
   "monthly": [
     {
       "period": "2015-11",
@@ -141,6 +141,10 @@
     {
       "period": "2025-12",
       "views": 518928
+    },
+    {
+      "period": "2026-12",
+      "views": 9734
     }
   ],
   "yearly": [
@@ -187,6 +191,10 @@
     {
       "period": "2025",
       "views": 549023
+    },
+    {
+      "period": "2026",
+      "views": 9734
     }
   ]
 }

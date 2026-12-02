@@ -4,7 +4,7 @@
   "title": "Ella_Langley",
   "description": "American country singer",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ella_Langley_2026_%28cropped%29.jpg?width=64",
-  "total": 4419829,
+  "total": 4429701,
   "monthly": [
     {
       "period": "2024-11",
@@ -65,6 +65,10 @@
     {
       "period": "2026-11",
       "views": 475414
+    },
+    {
+      "period": "2026-12",
+      "views": 9872
     }
   ],
   "yearly": [
@@ -78,7 +82,7 @@
     },
     {
       "period": "2026",
-      "views": 4154582
+      "views": 4164454
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Dog",
   "description": "domesticated mammal of the family Canidae",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Greenland_467_%2835130903436%29_%28cropped%29.jpg?width=64",
-  "total": 6795496,
+  "total": 6803036,
   "monthly": [
     {
       "period": "2015-08",
@@ -353,6 +353,10 @@
     {
       "period": "2026-11",
       "views": 51345
+    },
+    {
+      "period": "2026-12",
+      "views": 7540
     }
   ],
   "yearly": [
@@ -402,7 +406,7 @@
     },
     {
       "period": "2026",
-      "views": 97956
+      "views": 105496
     }
   ]
 }

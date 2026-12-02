@@ -4,7 +4,7 @@
   "title": "Guyana",
   "description": "country in South America",
   "image": "",
-  "total": 1891992,
+  "total": 1905833,
   "monthly": [
     {
       "period": "2016-05",
@@ -161,6 +161,10 @@
     {
       "period": "2026-10",
       "views": 31351
+    },
+    {
+      "period": "2026-12",
+      "views": 13841
     }
   ],
   "yearly": [
@@ -202,7 +206,7 @@
     },
     {
       "period": "2026",
-      "views": 172402
+      "views": 186243
     }
   ]
 }

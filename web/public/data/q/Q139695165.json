@@ -4,17 +4,21 @@
   "title": "2027_MotoGP_World_Championship",
   "description": "79th running of the MotoGP World Championship",
   "image": "",
-  "total": 21614,
+  "total": 29488,
   "monthly": [
     {
       "period": "2026-11",
       "views": 21614
+    },
+    {
+      "period": "2026-12",
+      "views": 7874
     }
   ],
   "yearly": [
     {
       "period": "2026",
-      "views": 21614
+      "views": 29488
     }
   ]
 }

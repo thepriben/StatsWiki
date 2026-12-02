@@ -4,7 +4,7 @@
   "title": "Jimmy_Carr",
   "description": "British comedian and humourist",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Jimmy_Carr%2C_2015-04-13_2.jpg?width=64",
-  "total": 548171,
+  "total": 555929,
   "monthly": [
     {
       "period": "2016-03",
@@ -73,6 +73,10 @@
     {
       "period": "2026-11",
       "views": 105542
+    },
+    {
+      "period": "2026-12",
+      "views": 7758
     }
   ],
   "yearly": [
@@ -110,7 +114,7 @@
     },
     {
       "period": "2026",
-      "views": 124407
+      "views": 132165
     }
   ]
 }
