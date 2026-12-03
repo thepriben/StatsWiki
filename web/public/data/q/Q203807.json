@@ -1,0 +1,28 @@
+{
+  "qid": "Q203807",
+  "label": "The Giving Pledge",
+  "title": "The_Giving_Pledge",
+  "description": "charitable campaign for rich people to donate at least 50% of their wealth",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Giving_Pledge_Logo.svg?width=64",
+  "total": 74875,
+  "monthly": [
+    {
+      "period": "2019-11",
+      "views": 64324
+    },
+    {
+      "period": "2026-12",
+      "views": 10551
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2019",
+      "views": 64324
+    },
+    {
+      "period": "2026",
+      "views": 10551
+    }
+  ]
+}

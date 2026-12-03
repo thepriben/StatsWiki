@@ -4,7 +4,7 @@
   "title": "George_Soros",
   "description": "Hungarian-American investor and philanthropist (born 1930)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/George_Soros_-_May_31%2C_2017.jpg?width=64",
-  "total": 16147267,
+  "total": 16157172,
   "monthly": [
     {
       "period": "2016-01",
@@ -433,6 +433,10 @@
     {
       "period": "2026-08",
       "views": 8141
+    },
+    {
+      "period": "2026-12",
+      "views": 9905
     }
   ],
   "yearly": [
@@ -478,7 +482,7 @@
     },
     {
       "period": "2026",
-      "views": 56249
+      "views": 66154
     }
   ]
 }

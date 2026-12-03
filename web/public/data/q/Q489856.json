@@ -4,7 +4,7 @@
   "title": "Haley_Joel_Osment",
   "description": "American actor",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Haley_Joel_Osment_TIFF_2014.jpg?width=64",
-  "total": 1340719,
+  "total": 1349960,
   "monthly": [
     {
       "period": "2015-08",
@@ -121,6 +121,10 @@
     {
       "period": "2026-11",
       "views": 9436
+    },
+    {
+      "period": "2026-12",
+      "views": 9241
     }
   ],
   "yearly": [
@@ -158,7 +162,7 @@
     },
     {
       "period": "2026",
-      "views": 95871
+      "views": 105112
     }
   ]
 }

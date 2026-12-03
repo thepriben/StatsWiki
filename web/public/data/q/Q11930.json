@@ -4,7 +4,7 @@
   "title": "Kevin_Costner",
   "description": "American actor",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Kevin_Costner_2016.jpg?width=64",
-  "total": 14644757,
+  "total": 14652914,
   "monthly": [
     {
       "period": "2015-07",
@@ -405,6 +405,10 @@
     {
       "period": "2026-11",
       "views": 25215
+    },
+    {
+      "period": "2026-12",
+      "views": 8157
     }
   ],
   "yearly": [
@@ -454,7 +458,7 @@
     },
     {
       "period": "2026",
-      "views": 113838
+      "views": 121995
     }
   ]
 }

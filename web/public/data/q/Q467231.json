@@ -4,17 +4,33 @@
   "title": "Kanimozhi_Rajathi_Karunanidhi",
   "description": "Indian politician and poet",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Kanimozhi_Karunanidhi_01.jpg?width=64",
-  "total": 31458,
+  "total": 187603,
   "monthly": [
     {
+      "period": "2017-12",
+      "views": 17553
+    },
+    {
+      "period": "2018-08",
+      "views": 116478
+    },
+    {
       "period": "2026-12",
-      "views": 31458
+      "views": 53572
     }
   ],
   "yearly": [
     {
+      "period": "2017",
+      "views": 17553
+    },
+    {
+      "period": "2018",
+      "views": 116478
+    },
+    {
       "period": "2026",
-      "views": 31458
+      "views": 53572
     }
   ]
 }

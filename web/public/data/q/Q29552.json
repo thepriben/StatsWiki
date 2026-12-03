@@ -4,7 +4,7 @@
   "title": "Democratic_Party_(United_States)",
   "description": "American political party",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/US_Democratic_Party_2025_logo_%28positive%29.svg?width=64",
-  "total": 16275271,
+  "total": 16282772,
   "monthly": [
     {
       "period": "2015-08",
@@ -417,6 +417,10 @@
     {
       "period": "2026-11",
       "views": 712681
+    },
+    {
+      "period": "2026-12",
+      "views": 7501
     }
   ],
   "yearly": [
@@ -466,7 +470,7 @@
     },
     {
       "period": "2026",
-      "views": 1282298
+      "views": 1289799
     }
   ]
 }

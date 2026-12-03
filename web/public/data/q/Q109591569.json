@@ -1,0 +1,60 @@
+{
+  "qid": "Q109591569",
+  "label": "Spotify Wrapped",
+  "title": "Spotify_Wrapped",
+  "description": "Spotify viral marketing campaign",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Spotify_Wrapped_2020_example.jpg?width=64",
+  "total": 257175,
+  "monthly": [
+    {
+      "period": "2022-11",
+      "views": 25061
+    },
+    {
+      "period": "2022-12",
+      "views": 19382
+    },
+    {
+      "period": "2023-11",
+      "views": 28834
+    },
+    {
+      "period": "2024-11",
+      "views": 31625
+    },
+    {
+      "period": "2024-12",
+      "views": 77545
+    },
+    {
+      "period": "2025-12",
+      "views": 62769
+    },
+    {
+      "period": "2026-12",
+      "views": 11959
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2022",
+      "views": 44443
+    },
+    {
+      "period": "2023",
+      "views": 28834
+    },
+    {
+      "period": "2024",
+      "views": 109170
+    },
+    {
+      "period": "2025",
+      "views": 62769
+    },
+    {
+      "period": "2026",
+      "views": 11959
+    }
+  ]
+}

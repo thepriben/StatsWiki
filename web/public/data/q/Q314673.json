@@ -4,7 +4,7 @@
   "title": "Scott_Caan",
   "description": "American actor (born 1976)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Scott_Caan_by_David_Shankbone.jpg?width=64",
-  "total": 849235,
+  "total": 859876,
   "monthly": [
     {
       "period": "2017-12",
@@ -53,6 +53,10 @@
     {
       "period": "2026-11",
       "views": 70738
+    },
+    {
+      "period": "2026-12",
+      "views": 10641
     }
   ],
   "yearly": [
@@ -78,7 +82,7 @@
     },
     {
       "period": "2026",
-      "views": 243649
+      "views": 254290
     }
   ]
 }

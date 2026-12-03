@@ -4,7 +4,7 @@
   "title": "Blink_Twice",
   "description": "2024 film directed by Zoë Kravitz",
   "image": "",
-  "total": 3202525,
+  "total": 3215931,
   "monthly": [
     {
       "period": "2024-04",
@@ -49,6 +49,10 @@
     {
       "period": "2026-09",
       "views": 54215
+    },
+    {
+      "period": "2026-12",
+      "views": 13406
     }
   ],
   "yearly": [
@@ -62,7 +66,7 @@
     },
     {
       "period": "2026",
-      "views": 100815
+      "views": 114221
     }
   ]
 }

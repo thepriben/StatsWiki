@@ -4,7 +4,7 @@
   "title": "Comoros",
   "description": "sovereign state situated on an archipelago in the Indian Ocean off the eastern coast of Africa",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Fish_Harvest.jpg?width=64",
-  "total": 255894,
+  "total": 265291,
   "monthly": [
     {
       "period": "2016-08",
@@ -45,6 +45,10 @@
     {
       "period": "2026-06",
       "views": 8728
+    },
+    {
+      "period": "2026-12",
+      "views": 9397
     }
   ],
   "yearly": [
@@ -74,7 +78,7 @@
     },
     {
       "period": "2026",
-      "views": 8728
+      "views": 18125
     }
   ]
 }

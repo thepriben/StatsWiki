@@ -4,7 +4,7 @@
   "title": "Good_American_Family",
   "description": "Hulu limited series",
   "image": "",
-  "total": 3709662,
+  "total": 3717601,
   "monthly": [
     {
       "period": "2025-02",
@@ -33,6 +33,10 @@
     {
       "period": "2026-10",
       "views": 40753
+    },
+    {
+      "period": "2026-12",
+      "views": 7939
     }
   ],
   "yearly": [
@@ -42,7 +46,7 @@
     },
     {
       "period": "2026",
-      "views": 97245
+      "views": 105184
     }
   ]
 }

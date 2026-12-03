@@ -4,7 +4,7 @@
   "title": "Google_News",
   "description": "news aggregator and app developed by Google",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Google_News_2015.svg?width=64",
-  "total": 540774,
+  "total": 567184,
   "monthly": [
     {
       "period": "2021-08",
@@ -20,7 +20,7 @@
     },
     {
       "period": "2026-12",
-      "views": 16640
+      "views": 43050
     }
   ],
   "yearly": [
@@ -30,7 +30,7 @@
     },
     {
       "period": "2026",
-      "views": 25613
+      "views": 52023
     }
   ]
 }

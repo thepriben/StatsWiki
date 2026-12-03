@@ -4,7 +4,7 @@
   "title": "Chuck_Norris",
   "description": "American martial artist and action actor (1940–2026)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Chuck_Norris_May_2015.jpg?width=64",
-  "total": 9812691,
+  "total": 9821528,
   "monthly": [
     {
       "period": "2015-09",
@@ -229,6 +229,10 @@
     {
       "period": "2026-10",
       "views": 8570
+    },
+    {
+      "period": "2026-12",
+      "views": 8837
     }
   ],
   "yearly": [
@@ -278,7 +282,7 @@
     },
     {
       "period": "2026",
-      "views": 6729213
+      "views": 6738050
     }
   ]
 }

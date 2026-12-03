@@ -1,0 +1,28 @@
+{
+  "qid": "Q1692316",
+  "label": "John Wayne Airport",
+  "title": "John_Wayne_Airport",
+  "description": "airport in Orange County, California, United States",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/John_Wayne_Airport_Terminal_photo_Don_Ramey_Logan.jpg?width=64",
+  "total": 57135,
+  "monthly": [
+    {
+      "period": "2020-01",
+      "views": 41395
+    },
+    {
+      "period": "2026-12",
+      "views": 15740
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2020",
+      "views": 41395
+    },
+    {
+      "period": "2026",
+      "views": 15740
+    }
+  ]
+}

@@ -4,7 +4,7 @@
   "title": "Luke_Shaw",
   "description": "English association football player (born 1995)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Luke_Shaw%2C_Manchester_United_v_Newcastle_United%2C_11_September_2021_%2844%29_%28cropped%29.jpg?width=64",
-  "total": 891741,
+  "total": 900724,
   "monthly": [
     {
       "period": "2015-09",
@@ -65,6 +65,10 @@
     {
       "period": "2026-09",
       "views": 8142
+    },
+    {
+      "period": "2026-12",
+      "views": 8983
     }
   ],
   "yearly": [
@@ -98,7 +102,7 @@
     },
     {
       "period": "2026",
-      "views": 23013
+      "views": 31996
     }
   ]
 }

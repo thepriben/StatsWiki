@@ -4,7 +4,7 @@
   "title": "Mary_Tyler_Moore",
   "description": "American actress and television producer (1936-2017)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mary_Tyler_Moore_rework.jpg?width=64",
-  "total": 4687858,
+  "total": 4697938,
   "monthly": [
     {
       "period": "2015-10",
@@ -149,6 +149,10 @@
     {
       "period": "2026-08",
       "views": 7638
+    },
+    {
+      "period": "2026-12",
+      "views": 10080
     }
   ],
   "yearly": [
@@ -198,7 +202,7 @@
     },
     {
       "period": "2026",
-      "views": 7638
+      "views": 17718
     }
   ]
 }

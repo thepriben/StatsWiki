@@ -4,7 +4,7 @@
   "title": "Antonio_Brown",
   "description": "American football player (born 1988)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Antonio_Brown_2015.jpg?width=64",
-  "total": 6843794,
+  "total": 6853523,
   "monthly": [
     {
       "period": "2015-09",
@@ -233,6 +233,10 @@
     {
       "period": "2026-09",
       "views": 16981
+    },
+    {
+      "period": "2026-12",
+      "views": 9729
     }
   ],
   "yearly": [
@@ -282,7 +286,7 @@
     },
     {
       "period": "2026",
-      "views": 16981
+      "views": 26710
     }
   ]
 }

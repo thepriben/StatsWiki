@@ -4,7 +4,7 @@
   "title": "Carey_Hart",
   "description": "American freestyle motocross, motorcycle and off-road truck racer",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/CareyHartMay10.jpg?width=64",
-  "total": 637314,
+  "total": 645721,
   "monthly": [
     {
       "period": "2016-11",
@@ -73,6 +73,10 @@
     {
       "period": "2026-06",
       "views": 19994
+    },
+    {
+      "period": "2026-12",
+      "views": 8407
     }
   ],
   "yearly": [
@@ -110,7 +114,7 @@
     },
     {
       "period": "2026",
-      "views": 31609
+      "views": 40016
     }
   ]
 }

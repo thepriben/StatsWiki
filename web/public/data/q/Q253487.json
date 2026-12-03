@@ -4,7 +4,7 @@
   "title": "Mia_Sara",
   "description": "American actress",
   "image": "",
-  "total": 639539,
+  "total": 651060,
   "monthly": [
     {
       "period": "2015-08",
@@ -85,6 +85,10 @@
     {
       "period": "2026-06",
       "views": 42308
+    },
+    {
+      "period": "2026-12",
+      "views": 11521
     }
   ],
   "yearly": [
@@ -126,7 +130,7 @@
     },
     {
       "period": "2026",
-      "views": 51741
+      "views": 63262
     }
   ]
 }

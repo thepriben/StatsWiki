@@ -4,7 +4,7 @@
   "title": "Erin_Andrews",
   "description": "American sportscaster and television personality",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Erin_Andrews_2012_Shankbone.JPG?width=64",
-  "total": 2912341,
+  "total": 2919769,
   "monthly": [
     {
       "period": "2015-10",
@@ -213,6 +213,10 @@
     {
       "period": "2026-11",
       "views": 62505
+    },
+    {
+      "period": "2026-12",
+      "views": 7428
     }
   ],
   "yearly": [
@@ -262,7 +266,7 @@
     },
     {
       "period": "2026",
-      "views": 278452
+      "views": 285880
     }
   ]
 }

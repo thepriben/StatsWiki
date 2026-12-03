@@ -4,7 +4,7 @@
   "title": "Rufus_Sewell",
   "description": "English actor (born 1967)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Rufus_Sewell_%28cropped%29.png?width=64",
-  "total": 2315280,
+  "total": 2322995,
   "monthly": [
     {
       "period": "2016-08",
@@ -97,6 +97,10 @@
     {
       "period": "2026-11",
       "views": 78105
+    },
+    {
+      "period": "2026-12",
+      "views": 7715
     }
   ],
   "yearly": [
@@ -134,7 +138,7 @@
     },
     {
       "period": "2026",
-      "views": 341917
+      "views": 349632
     }
   ]
 }

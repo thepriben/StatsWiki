@@ -4,7 +4,7 @@
   "title": "Ella_Eyre",
   "description": "British singer and songwriter",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ella_Eyre.png?width=64",
-  "total": 137715,
+  "total": 145139,
   "monthly": [
     {
       "period": "2018-03",
@@ -29,6 +29,10 @@
     {
       "period": "2026-11",
       "views": 30464
+    },
+    {
+      "period": "2026-12",
+      "views": 7424
     }
   ],
   "yearly": [
@@ -50,7 +54,7 @@
     },
     {
       "period": "2026",
-      "views": 79634
+      "views": 87058
     }
   ]
 }

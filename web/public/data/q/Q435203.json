@@ -4,7 +4,7 @@
   "title": "Katharine_Graham",
   "description": "American publisher, editor and author",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Katharine_Graham_927-9432_%28cropped_retouched%29.jpg?width=64",
-  "total": 716903,
+  "total": 727706,
   "monthly": [
     {
       "period": "2017-11",
@@ -49,6 +49,10 @@
     {
       "period": "2026-06",
       "views": 23205
+    },
+    {
+      "period": "2026-12",
+      "views": 10803
     }
   ],
   "yearly": [
@@ -74,7 +78,7 @@
     },
     {
       "period": "2026",
-      "views": 23205
+      "views": 34008
     }
   ]
 }

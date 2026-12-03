@@ -4,7 +4,7 @@
   "title": "Warren_Beatty",
   "description": "American actor and filmmaker",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Warren_Beatty.jpg?width=64",
-  "total": 3279538,
+  "total": 3291270,
   "monthly": [
     {
       "period": "2015-11",
@@ -201,6 +201,10 @@
     {
       "period": "2026-11",
       "views": 20406
+    },
+    {
+      "period": "2026-12",
+      "views": 11732
     }
   ],
   "yearly": [
@@ -250,7 +254,7 @@
     },
     {
       "period": "2026",
-      "views": 886681
+      "views": 898413
     }
   ]
 }

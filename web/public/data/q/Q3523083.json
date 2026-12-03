@@ -4,7 +4,7 @@
   "title": "Dayanidhi_Maran",
   "description": "Indian politician",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Dayanidhi_Maran.jpg?width=64",
-  "total": 140340,
+  "total": 150801,
   "monthly": [
     {
       "period": "2018-08",
@@ -21,6 +21,10 @@
     {
       "period": "2026-11",
       "views": 23414
+    },
+    {
+      "period": "2026-12",
+      "views": 10461
     }
   ],
   "yearly": [
@@ -34,7 +38,7 @@
     },
     {
       "period": "2026",
-      "views": 48006
+      "views": 58467
     }
   ]
 }

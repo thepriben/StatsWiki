@@ -4,7 +4,7 @@
   "title": "Steve_Martin",
   "description": "American comedian, actor, musician and writer (born 1945)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Steve_Martin_by_David_Shankbone.jpg?width=64",
-  "total": 4642372,
+  "total": 4653588,
   "monthly": [
     {
       "period": "2015-07",
@@ -301,6 +301,10 @@
     {
       "period": "2026-11",
       "views": 72835
+    },
+    {
+      "period": "2026-12",
+      "views": 11216
     }
   ],
   "yearly": [
@@ -350,7 +354,7 @@
     },
     {
       "period": "2026",
-      "views": 141849
+      "views": 153065
     }
   ]
 }

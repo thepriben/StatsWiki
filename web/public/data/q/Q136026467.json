@@ -4,17 +4,21 @@
   "title": "DATE_World",
   "description": "fictional universe",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/U.S._Army_logo_of_the_Decisive_Action_Training_Environment.png?width=64",
-  "total": 8338,
+  "total": 37196,
   "monthly": [
     {
       "period": "2026-08",
       "views": 8338
+    },
+    {
+      "period": "2026-12",
+      "views": 28858
     }
   ],
   "yearly": [
     {
       "period": "2026",
-      "views": 8338
+      "views": 37196
     }
   ]
 }

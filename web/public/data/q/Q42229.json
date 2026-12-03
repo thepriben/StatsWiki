@@ -4,7 +4,7 @@
   "title": "Mel_Gibson",
   "description": "American actor, director, producer and screenwriter (born 1956)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mel_Gibson_Cannes_2016_2.jpg?width=64",
-  "total": 18810563,
+  "total": 18818795,
   "monthly": [
     {
       "period": "2015-07",
@@ -525,6 +525,10 @@
     {
       "period": "2026-11",
       "views": 184208
+    },
+    {
+      "period": "2026-12",
+      "views": 8232
     }
   ],
   "yearly": [
@@ -574,7 +578,7 @@
     },
     {
       "period": "2026",
-      "views": 1285872
+      "views": 1294104
     }
   ]
 }

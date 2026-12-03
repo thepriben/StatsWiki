@@ -4,7 +4,7 @@
   "title": "The_World's_Billionaires",
   "description": "annual ranking by net worth by Forbes magazine",
   "image": "",
-  "total": 21592010,
+  "total": 21607810,
   "monthly": [
     {
       "period": "2015-12",
@@ -397,6 +397,10 @@
     {
       "period": "2026-11",
       "views": 165435
+    },
+    {
+      "period": "2026-12",
+      "views": 15800
     }
   ],
   "yearly": [
@@ -446,7 +450,7 @@
     },
     {
       "period": "2026",
-      "views": 857753
+      "views": 873553
     }
   ]
 }

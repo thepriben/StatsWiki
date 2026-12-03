@@ -4,7 +4,7 @@
   "title": "Ben_Affleck",
   "description": "American film actor, director and screenwriter (born 1972)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ben_Affleck_at_83rd_Venice_International_Film_Festival-1_%28cropped_3x4%29.jpg?width=64",
-  "total": 44632373,
+  "total": 44640255,
   "monthly": [
     {
       "period": "2015-07",
@@ -549,6 +549,10 @@
     {
       "period": "2026-11",
       "views": 255541
+    },
+    {
+      "period": "2026-12",
+      "views": 7882
     }
   ],
   "yearly": [
@@ -598,7 +602,7 @@
     },
     {
       "period": "2026",
-      "views": 2888387
+      "views": 2896269
     }
   ]
 }
