@@ -2,9 +2,9 @@
   "qid": "Q115541",
   "label": "Dakota Fanning",
   "title": "Dakota_Fanning",
-  "description": "American actress (born 1994)",
+  "description": "American actress and model (born 1994)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Dakota_Fanning_SAG_AWARDS_2020_%28cropped%29.jpg?width=64",
-  "total": 10070536,
+  "total": 10091310,
   "monthly": [
     {
       "period": "2015-09",
@@ -417,6 +417,10 @@
     {
       "period": "2026-11",
       "views": 113991
+    },
+    {
+      "period": "2026-12",
+      "views": 20774
     }
   ],
   "yearly": [
@@ -466,7 +470,7 @@
     },
     {
       "period": "2026",
-      "views": 1391438
+      "views": 1412212
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Ginger_Rogers",
   "description": "American actress and dancer (1911–1995)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ginger_Rogers_-_Tender_Comrade.jpg?width=64",
-  "total": 387433,
+  "total": 397346,
   "monthly": [
     {
       "period": "2015-07",
@@ -101,6 +101,10 @@
     {
       "period": "2026-09",
       "views": 13994
+    },
+    {
+      "period": "2026-12",
+      "views": 9913
     }
   ],
   "yearly": [
@@ -142,7 +146,7 @@
     },
     {
       "period": "2026",
-      "views": 23663
+      "views": 33576
     }
   ]
 }

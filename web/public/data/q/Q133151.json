@@ -4,7 +4,7 @@
   "title": "Ozzy_Osbourne",
   "description": "English musician and television personality (1948–2025)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/OzzyChangingHands02-20-2010.jpg?width=64",
-  "total": 27146242,
+  "total": 27157505,
   "monthly": [
     {
       "period": "2015-10",
@@ -425,6 +425,10 @@
     {
       "period": "2026-10",
       "views": 72014
+    },
+    {
+      "period": "2026-12",
+      "views": 11263
     }
   ],
   "yearly": [
@@ -474,7 +478,7 @@
     },
     {
       "period": "2026",
-      "views": 716959
+      "views": 728222
     }
   ]
 }

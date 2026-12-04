@@ -4,7 +4,7 @@
   "title": "Quinta_Brunson",
   "description": "American comedian, writer, producer and actress",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Quinta_Brunson_Peabody_Awards%2C_Jun_2023.jpg?width=64",
-  "total": 870268,
+  "total": 880671,
   "monthly": [
     {
       "period": "2022-02",
@@ -53,6 +53,10 @@
     {
       "period": "2026-06",
       "views": 38264
+    },
+    {
+      "period": "2026-12",
+      "views": 10403
     }
   ],
   "yearly": [
@@ -74,7 +78,7 @@
     },
     {
       "period": "2026",
-      "views": 38264
+      "views": 48667
     }
   ]
 }

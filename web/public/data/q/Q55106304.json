@@ -4,7 +4,7 @@
   "title": "Jamie_Demetriou",
   "description": "English comedian and actor",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Jamie_Demetriou_in_2021.jpg?width=64",
-  "total": 86026,
+  "total": 96800,
   "monthly": [
     {
       "period": "2023-07",
@@ -21,6 +21,10 @@
     {
       "period": "2026-09",
       "views": 9958
+    },
+    {
+      "period": "2026-12",
+      "views": 10774
     }
   ],
   "yearly": [
@@ -38,7 +42,7 @@
     },
     {
       "period": "2026",
-      "views": 9958
+      "views": 20732
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Dominic_Cooper",
   "description": "British actor",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Dominic_Cooper_by_Gage_Skidmore.jpg?width=64",
-  "total": 1838391,
+  "total": 1846244,
   "monthly": [
     {
       "period": "2015-11",
@@ -97,6 +97,10 @@
     {
       "period": "2026-11",
       "views": 68978
+    },
+    {
+      "period": "2026-12",
+      "views": 7853
     }
   ],
   "yearly": [
@@ -138,7 +142,7 @@
     },
     {
       "period": "2026",
-      "views": 193053
+      "views": 200906
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Bhopal_disaster",
   "description": "gas leak accident in Bhopal, India on 3 December 1984",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Bhopal_Plant_7.JPG?width=64",
-  "total": 3663220,
+  "total": 3678621,
   "monthly": [
     {
       "period": "2015-08",
@@ -161,6 +161,10 @@
     {
       "period": "2026-10",
       "views": 12065
+    },
+    {
+      "period": "2026-12",
+      "views": 15401
     }
   ],
   "yearly": [
@@ -210,7 +214,7 @@
     },
     {
       "period": "2026",
-      "views": 12065
+      "views": 27466
     }
   ]
 }

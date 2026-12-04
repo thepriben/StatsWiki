@@ -4,7 +4,7 @@
   "title": "Rock_Hudson",
   "description": "American actor (1925–1985)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Rock_Hudson_in_1954.jpg?width=64",
-  "total": 3556222,
+  "total": 3564792,
   "monthly": [
     {
       "period": "2015-10",
@@ -209,6 +209,10 @@
     {
       "period": "2026-10",
       "views": 8850
+    },
+    {
+      "period": "2026-12",
+      "views": 8570
     }
   ],
   "yearly": [
@@ -254,7 +258,7 @@
     },
     {
       "period": "2026",
-      "views": 22069
+      "views": 30639
     }
   ]
 }

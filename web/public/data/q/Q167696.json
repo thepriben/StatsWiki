@@ -4,7 +4,7 @@
   "title": "Nicole_Scherzinger",
   "description": "American singer",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Nicole_Scherzinger_2012.jpg?width=64",
-  "total": 8855982,
+  "total": 8867404,
   "monthly": [
     {
       "period": "2015-07",
@@ -389,6 +389,10 @@
     {
       "period": "2026-11",
       "views": 28836
+    },
+    {
+      "period": "2026-12",
+      "views": 11422
     }
   ],
   "yearly": [
@@ -438,7 +442,7 @@
     },
     {
       "period": "2026",
-      "views": 641776
+      "views": 653198
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Mark_Warner",
   "description": "United States Senator from Virginia",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mark_Warner%2C_official_112th_Congress_Senate_portrait.jpg?width=64",
-  "total": 409351,
+  "total": 424985,
   "monthly": [
     {
       "period": "2016-07",
@@ -53,6 +53,10 @@
     {
       "period": "2026-11",
       "views": 22196
+    },
+    {
+      "period": "2026-12",
+      "views": 15634
     }
   ],
   "yearly": [
@@ -78,7 +82,7 @@
     },
     {
       "period": "2026",
-      "views": 59690
+      "views": 75324
     }
   ]
 }

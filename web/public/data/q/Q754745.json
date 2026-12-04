@@ -4,7 +4,7 @@
   "title": "Irréversible",
   "description": "2002 film by Gaspar Noé",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Irr%C3%A9versible_%28movie%29_Logo.png?width=64",
-  "total": 359664,
+  "total": 368109,
   "monthly": [
     {
       "period": "2018-02",
@@ -41,6 +41,10 @@
     {
       "period": "2026-06",
       "views": 34624
+    },
+    {
+      "period": "2026-12",
+      "views": 8445
     }
   ],
   "yearly": [
@@ -58,7 +62,7 @@
     },
     {
       "period": "2026",
-      "views": 90564
+      "views": 99009
     }
   ]
 }

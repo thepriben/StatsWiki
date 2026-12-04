@@ -4,7 +4,7 @@
   "title": "Fred_Astaire",
   "description": "American dancer, choreographer, actor, and singer (1899–1987)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Fred_Astaire.png?width=64",
-  "total": 1303093,
+  "total": 1313877,
   "monthly": [
     {
       "period": "2015-07",
@@ -205,6 +205,10 @@
     {
       "period": "2026-09",
       "views": 78888
+    },
+    {
+      "period": "2026-12",
+      "views": 10784
     }
   ],
   "yearly": [
@@ -250,7 +254,7 @@
     },
     {
       "period": "2026",
-      "views": 127142
+      "views": 137926
     }
   ]
 }

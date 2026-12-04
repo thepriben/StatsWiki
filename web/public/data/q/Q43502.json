@@ -1,0 +1,100 @@
+{
+  "qid": "Q43502",
+  "label": "Dodo",
+  "title": "Dodo",
+  "description": "species of extinct bird",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Oxford_Dodo_display.jpg?width=64",
+  "total": 1611883,
+  "monthly": [
+    {
+      "period": "2016-06",
+      "views": 16696
+    },
+    {
+      "period": "2016-11",
+      "views": 10835
+    },
+    {
+      "period": "2017-09",
+      "views": 14912
+    },
+    {
+      "period": "2018-04",
+      "views": 19130
+    },
+    {
+      "period": "2019-09",
+      "views": 184379
+    },
+    {
+      "period": "2019-10",
+      "views": 795022
+    },
+    {
+      "period": "2019-11",
+      "views": 198410
+    },
+    {
+      "period": "2020-01",
+      "views": 13379
+    },
+    {
+      "period": "2020-04",
+      "views": 157858
+    },
+    {
+      "period": "2020-08",
+      "views": 133785
+    },
+    {
+      "period": "2023-02",
+      "views": 34555
+    },
+    {
+      "period": "2023-10",
+      "views": 13846
+    },
+    {
+      "period": "2025-04",
+      "views": 11690
+    },
+    {
+      "period": "2026-12",
+      "views": 7386
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2016",
+      "views": 27531
+    },
+    {
+      "period": "2017",
+      "views": 14912
+    },
+    {
+      "period": "2018",
+      "views": 19130
+    },
+    {
+      "period": "2019",
+      "views": 1177811
+    },
+    {
+      "period": "2020",
+      "views": 305022
+    },
+    {
+      "period": "2023",
+      "views": 48401
+    },
+    {
+      "period": "2025",
+      "views": 11690
+    },
+    {
+      "period": "2026",
+      "views": 7386
+    }
+  ]
+}

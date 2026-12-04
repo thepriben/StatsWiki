@@ -4,7 +4,7 @@
   "title": "Joe_Jonas",
   "description": "American singer, actor and musician",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Joe_Jonas_Raleigh_928_%28cropped%29.jpg?width=64",
-  "total": 8007100,
+  "total": 8016986,
   "monthly": [
     {
       "period": "2015-08",
@@ -281,6 +281,10 @@
     {
       "period": "2026-09",
       "views": 48657
+    },
+    {
+      "period": "2026-12",
+      "views": 9886
     }
   ],
   "yearly": [
@@ -330,7 +334,7 @@
     },
     {
       "period": "2026",
-      "views": 76167
+      "views": 86053
     }
   ]
 }

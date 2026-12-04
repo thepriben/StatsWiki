@@ -4,7 +4,7 @@
   "title": "Josh_Brolin",
   "description": "American actor (born 1968)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Josh_Brolin_TIFF_2025_%28cropped%29.jpg?width=64",
-  "total": 17993783,
+  "total": 18001324,
   "monthly": [
     {
       "period": "2015-09",
@@ -437,6 +437,10 @@
     {
       "period": "2026-11",
       "views": 39319
+    },
+    {
+      "period": "2026-12",
+      "views": 7541
     }
   ],
   "yearly": [
@@ -486,7 +490,7 @@
     },
     {
       "period": "2026",
-      "views": 1121176
+      "views": 1128717
     }
   ]
 }

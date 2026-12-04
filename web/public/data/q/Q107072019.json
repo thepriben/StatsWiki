@@ -4,7 +4,7 @@
   "title": "Abbott_Elementary",
   "description": "American television sitcom",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Abbott_Elementary_logo.svg?width=64",
-  "total": 1254625,
+  "total": 1262479,
   "monthly": [
     {
       "period": "2021-12",
@@ -101,6 +101,10 @@
     {
       "period": "2026-10",
       "views": 25526
+    },
+    {
+      "period": "2026-12",
+      "views": 7854
     }
   ],
   "yearly": [
@@ -126,7 +130,7 @@
     },
     {
       "period": "2026",
-      "views": 33855
+      "views": 41709
     }
   ]
 }

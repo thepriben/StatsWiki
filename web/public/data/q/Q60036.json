@@ -4,7 +4,7 @@
   "title": "Heidi_Klum",
   "description": "German-American model, television personality and businesswoman",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Heidi_Klum_%282010%29.jpg?width=64",
-  "total": 6706779,
+  "total": 6721111,
   "monthly": [
     {
       "period": "2015-07",
@@ -389,6 +389,10 @@
     {
       "period": "2026-11",
       "views": 221543
+    },
+    {
+      "period": "2026-12",
+      "views": 14332
     }
   ],
   "yearly": [
@@ -438,7 +442,7 @@
     },
     {
       "period": "2026",
-      "views": 450106
+      "views": 464438
     }
   ]
 }

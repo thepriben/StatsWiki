@@ -4,7 +4,7 @@
   "title": "Cole_Hauser",
   "description": "American actor",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Cole_Hauser.jpg?width=64",
-  "total": 5473146,
+  "total": 5489354,
   "monthly": [
     {
       "period": "2018-06",
@@ -181,6 +181,10 @@
     {
       "period": "2026-09",
       "views": 7593
+    },
+    {
+      "period": "2026-12",
+      "views": 16208
     }
   ],
   "yearly": [
@@ -218,7 +222,7 @@
     },
     {
       "period": "2026",
-      "views": 710260
+      "views": 726468
     }
   ]
 }

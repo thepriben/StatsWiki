@@ -4,7 +4,7 @@
   "title": "Disappearance_of_Nancy_Guthrie",
   "description": "2026 U.S. missing persons case",
   "image": "",
-  "total": 3580826,
+  "total": 3588726,
   "monthly": [
     {
       "period": "2026-02",
@@ -37,12 +37,16 @@
     {
       "period": "2026-11",
       "views": 29471
+    },
+    {
+      "period": "2026-12",
+      "views": 7900
     }
   ],
   "yearly": [
     {
       "period": "2026",
-      "views": 3580826
+      "views": 3588726
     }
   ]
 }

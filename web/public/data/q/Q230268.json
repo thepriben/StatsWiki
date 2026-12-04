@@ -4,7 +4,7 @@
   "title": "Jane_Krakowski",
   "description": "American actress and singer, comedian",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Jane_Krakowski_at_the_2008_Emmys_red_carpet.jpg?width=64",
-  "total": 1033284,
+  "total": 1044854,
   "monthly": [
     {
       "period": "2015-07",
@@ -141,6 +141,10 @@
     {
       "period": "2026-10",
       "views": 7503
+    },
+    {
+      "period": "2026-12",
+      "views": 11570
     }
   ],
   "yearly": [
@@ -186,7 +190,7 @@
     },
     {
       "period": "2026",
-      "views": 77701
+      "views": 89271
     }
   ]
 }

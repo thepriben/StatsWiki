@@ -4,7 +4,7 @@
   "title": "James_Acaster",
   "description": "English comedian (born 1985)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/James_Acaster_at_the_2026_Edinburgh_Fringe-_Craig_Simons_at_the_2026_Edinburgh_Fringe-020.jpg?width=64",
-  "total": 744174,
+  "total": 751613,
   "monthly": [
     {
       "period": "2017-12",
@@ -49,6 +49,10 @@
     {
       "period": "2026-11",
       "views": 57538
+    },
+    {
+      "period": "2026-12",
+      "views": 7439
     }
   ],
   "yearly": [
@@ -82,7 +86,7 @@
     },
     {
       "period": "2026",
-      "views": 585144
+      "views": 592583
     }
   ]
 }

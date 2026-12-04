@@ -4,7 +4,7 @@
   "title": "U.S._state",
   "description": "constituent political entity of the United States of America",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Map_of_USA_with_state_names.svg?width=64",
-  "total": 22175810,
+  "total": 22187107,
   "monthly": [
     {
       "period": "2016-11",
@@ -405,6 +405,10 @@
     {
       "period": "2026-11",
       "views": 30078
+    },
+    {
+      "period": "2026-12",
+      "views": 11297
     }
   ],
   "yearly": [
@@ -450,7 +454,7 @@
     },
     {
       "period": "2026",
-      "views": 719402
+      "views": 730699
     }
   ]
 }

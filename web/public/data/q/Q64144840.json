@@ -4,7 +4,7 @@
   "title": "AEW_World_Championship",
   "description": "Wrestling Championship from the All Elite Wrestling promotion",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/WMC_AEWOMEGA-CHAMP.jpg?width=64",
-  "total": 382343,
+  "total": 389986,
   "monthly": [
     {
       "period": "2019-05",
@@ -77,6 +77,10 @@
     {
       "period": "2026-07",
       "views": 8960
+    },
+    {
+      "period": "2026-12",
+      "views": 7643
     }
   ],
   "yearly": [
@@ -110,7 +114,7 @@
     },
     {
       "period": "2026",
-      "views": 32891
+      "views": 40534
     }
   ]
 }

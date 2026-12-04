@@ -4,7 +4,7 @@
   "title": "I,_Robot_(film)",
   "description": "2004 film directed by Alex Proyas",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Irobot_head.jpg?width=64",
-  "total": 3109686,
+  "total": 3123043,
   "monthly": [
     {
       "period": "2019-04",
@@ -109,6 +109,10 @@
     {
       "period": "2026-11",
       "views": 372244
+    },
+    {
+      "period": "2026-12",
+      "views": 13357
     }
   ],
   "yearly": [
@@ -134,7 +138,7 @@
     },
     {
       "period": "2026",
-      "views": 1811619
+      "views": 1824976
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Louis_Partridge",
   "description": "British actor (born 2003)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Louis_Partridge.jpg?width=64",
-  "total": 2151912,
+  "total": 2165749,
   "monthly": [
     {
       "period": "2020-09",
@@ -85,6 +85,10 @@
     {
       "period": "2026-07",
       "views": 263508
+    },
+    {
+      "period": "2026-12",
+      "views": 13837
     }
   ],
   "yearly": [
@@ -110,7 +114,7 @@
     },
     {
       "period": "2026",
-      "views": 471232
+      "views": 485069
     }
   ]
 }

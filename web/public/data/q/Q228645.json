@@ -4,7 +4,7 @@
   "title": "Ashley_Judd",
   "description": "American actress",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ashley_Judd_SXSW_2024.jpg?width=64",
-  "total": 3877692,
+  "total": 3889164,
   "monthly": [
     {
       "period": "2015-10",
@@ -193,6 +193,10 @@
     {
       "period": "2026-10",
       "views": 60212
+    },
+    {
+      "period": "2026-12",
+      "views": 11472
     }
   ],
   "yearly": [
@@ -242,7 +246,7 @@
     },
     {
       "period": "2026",
-      "views": 135479
+      "views": 146951
     }
   ]
 }

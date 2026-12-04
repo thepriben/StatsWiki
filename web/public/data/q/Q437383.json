@@ -4,7 +4,7 @@
   "title": "Dune_Messiah",
   "description": "1969 novel by Frank Herbert",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Dune_Messiah_%281969%29_cover.jpg?width=64",
-  "total": 2568607,
+  "total": 2576126,
   "monthly": [
     {
       "period": "2020-09",
@@ -49,6 +49,10 @@
     {
       "period": "2026-10",
       "views": 16602
+    },
+    {
+      "period": "2026-12",
+      "views": 7519
     }
   ],
   "yearly": [
@@ -70,7 +74,7 @@
     },
     {
       "period": "2026",
-      "views": 284678
+      "views": 292197
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "FitGirl_Repacks",
   "description": "video game repacker",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/FitGirl_logo.png?width=64",
-  "total": 113024,
+  "total": 120998,
   "monthly": [
     {
       "period": "2022-08",
@@ -29,6 +29,10 @@
     {
       "period": "2026-07",
       "views": 11507
+    },
+    {
+      "period": "2026-12",
+      "views": 7974
     }
   ],
   "yearly": [
@@ -46,7 +50,7 @@
     },
     {
       "period": "2026",
-      "views": 49686
+      "views": 57660
     }
   ]
 }

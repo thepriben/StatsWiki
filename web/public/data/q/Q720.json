@@ -4,7 +4,7 @@
   "title": "Genghis_Khan",
   "description": "founder and first khan of the Mongol Empire (1162–1227)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/YuanEmperorAlbumGenghisPortrait.jpg?width=64",
-  "total": 17746108,
+  "total": 17753722,
   "monthly": [
     {
       "period": "2015-07",
@@ -541,6 +541,10 @@
     {
       "period": "2026-11",
       "views": 37160
+    },
+    {
+      "period": "2026-12",
+      "views": 7614
     }
   ],
   "yearly": [
@@ -590,7 +594,7 @@
     },
     {
       "period": "2026",
-      "views": 1233480
+      "views": 1241094
     }
   ]
 }

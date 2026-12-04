@@ -4,7 +4,7 @@
   "title": "Nicolas_Cage",
   "description": "American actor (born 1964)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Nicolas_Cage_Deauville_2013_2.jpg?width=64",
-  "total": 33180022,
+  "total": 33187253,
   "monthly": [
     {
       "period": "2015-07",
@@ -553,6 +553,10 @@
     {
       "period": "2026-11",
       "views": 192480
+    },
+    {
+      "period": "2026-12",
+      "views": 7231
     }
   ],
   "yearly": [
@@ -602,7 +606,7 @@
     },
     {
       "period": "2026",
-      "views": 2138830
+      "views": 2146061
     }
   ]
 }

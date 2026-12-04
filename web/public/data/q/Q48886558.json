@@ -4,7 +4,7 @@
   "title": "Nikolas_Cruz",
   "description": "American mass shooter and former student of Stoneman Douglas High School",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Nikolas_Cruz.png?width=64",
-  "total": 152526,
+  "total": 161524,
   "monthly": [
     {
       "period": "2018-02",
@@ -45,6 +45,10 @@
     {
       "period": "2026-11",
       "views": 14079
+    },
+    {
+      "period": "2026-12",
+      "views": 8998
     }
   ],
   "yearly": [
@@ -70,7 +74,7 @@
     },
     {
       "period": "2026",
-      "views": 14079
+      "views": 23077
     }
   ]
 }

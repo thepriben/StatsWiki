@@ -4,7 +4,7 @@
   "title": "By_Any_Means_(2026_film)",
   "description": "2026 American film directed by Elegance Bratton",
   "image": "",
-  "total": 379398,
+  "total": 387090,
   "monthly": [
     {
       "period": "2026-06",
@@ -21,12 +21,16 @@
     {
       "period": "2026-10",
       "views": 90043
+    },
+    {
+      "period": "2026-12",
+      "views": 7692
     }
   ],
   "yearly": [
     {
       "period": "2026",
-      "views": 379398
+      "views": 387090
     }
   ]
 }

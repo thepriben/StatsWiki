@@ -4,7 +4,7 @@
   "title": "Dejounte_Murray",
   "description": "American basketball player (born 1996)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Dejounte_Murray_Tours_the_METC_%285148235%29_%28cropped%29.jpg?width=64",
-  "total": 334120,
+  "total": 345529,
   "monthly": [
     {
       "period": "2016-06",
@@ -61,6 +61,10 @@
     {
       "period": "2026-11",
       "views": 8624
+    },
+    {
+      "period": "2026-12",
+      "views": 11409
     }
   ],
   "yearly": [
@@ -98,7 +102,7 @@
     },
     {
       "period": "2026",
-      "views": 8624
+      "views": 20033
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Jesse_Watters",
   "description": "American conservative political commentator",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Jesse_Watters_by_Gage_Skidmore_2.jpg?width=64",
-  "total": 472869,
+  "total": 480522,
   "monthly": [
     {
       "period": "2016-10",
@@ -85,6 +85,10 @@
     {
       "period": "2026-08",
       "views": 23358
+    },
+    {
+      "period": "2026-12",
+      "views": 7653
     }
   ],
   "yearly": [
@@ -126,7 +130,7 @@
     },
     {
       "period": "2026",
-      "views": 23358
+      "views": 31011
     }
   ]
 }

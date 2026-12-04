@@ -4,7 +4,7 @@
   "title": "NATO_phonetic_alphabet",
   "description": "most widely used spelling alphabet",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/FAA_Phonetic_and_Morse_Chart2.svg?width=64",
-  "total": 26637013,
+  "total": 26645035,
   "monthly": [
     {
       "period": "2015-07",
@@ -441,6 +441,10 @@
     {
       "period": "2026-10",
       "views": 10470
+    },
+    {
+      "period": "2026-12",
+      "views": 8022
     }
   ],
   "yearly": [
@@ -490,7 +494,7 @@
     },
     {
       "period": "2026",
-      "views": 151255
+      "views": 159277
     }
   ]
 }

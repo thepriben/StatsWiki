@@ -4,7 +4,7 @@
   "title": "Thom_Tillis",
   "description": "American politician (born 1960)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Senator_Thom_Tillis_Official_Portrait.jpg?width=64",
-  "total": 625561,
+  "total": 639597,
   "monthly": [
     {
       "period": "2015-11",
@@ -61,6 +61,10 @@
     {
       "period": "2026-11",
       "views": 24313
+    },
+    {
+      "period": "2026-12",
+      "views": 14036
     }
   ],
   "yearly": [
@@ -90,7 +94,7 @@
     },
     {
       "period": "2026",
-      "views": 248410
+      "views": 262446
     }
   ]
 }
