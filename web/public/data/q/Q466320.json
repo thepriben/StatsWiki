@@ -4,7 +4,7 @@
   "title": "Mira_Nair",
   "description": "Indian-American filmmaker (born 1957)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mira_Nair.jpg?width=64",
-  "total": 5022637,
+  "total": 5030807,
   "monthly": [
     {
       "period": "2020-04",
@@ -45,6 +45,10 @@
     {
       "period": "2026-11",
       "views": 19530
+    },
+    {
+      "period": "2026-12",
+      "views": 8170
     }
   ],
   "yearly": [
@@ -58,7 +62,7 @@
     },
     {
       "period": "2026",
-      "views": 500689
+      "views": 508859
     }
   ]
 }

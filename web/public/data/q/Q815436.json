@@ -4,7 +4,7 @@
   "title": "The_Troubles",
   "description": "1960s–1990s conflict in Northern Ireland",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Dsc1877ne2.jpg?width=64",
-  "total": 1889107,
+  "total": 1896139,
   "monthly": [
     {
       "period": "2016-06",
@@ -217,6 +217,10 @@
     {
       "period": "2026-10",
       "views": 8632
+    },
+    {
+      "period": "2026-12",
+      "views": 7032
     }
   ],
   "yearly": [
@@ -262,7 +266,7 @@
     },
     {
       "period": "2026",
-      "views": 132406
+      "views": 139438
     }
   ]
 }

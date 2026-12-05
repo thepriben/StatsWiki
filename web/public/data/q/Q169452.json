@@ -4,7 +4,7 @@
   "title": "Shaquille_O'Neal",
   "description": "American basketball player",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Shaquille_O%27Neal_October_2017_%28cropped%29.jpg?width=64",
-  "total": 42852974,
+  "total": 42864369,
   "monthly": [
     {
       "period": "2015-07",
@@ -545,6 +545,10 @@
     {
       "period": "2026-11",
       "views": 102787
+    },
+    {
+      "period": "2026-12",
+      "views": 11395
     }
   ],
   "yearly": [
@@ -594,7 +598,7 @@
     },
     {
       "period": "2026",
-      "views": 1433279
+      "views": 1444674
     }
   ]
 }

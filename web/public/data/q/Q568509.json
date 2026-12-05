@@ -4,7 +4,7 @@
   "title": "Theo_James",
   "description": "British actor and musician",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Theo_James_Divergent_premiere.jpg?width=64",
-  "total": 7936153,
+  "total": 7943809,
   "monthly": [
     {
       "period": "2015-07",
@@ -193,6 +193,10 @@
     {
       "period": "2026-11",
       "views": 175235
+    },
+    {
+      "period": "2026-12",
+      "views": 7656
     }
   ],
   "yearly": [
@@ -242,7 +246,7 @@
     },
     {
       "period": "2026",
-      "views": 1899345
+      "views": 1907001
     }
   ]
 }

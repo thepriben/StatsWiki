@@ -4,7 +4,7 @@
   "title": "Klay_Thompson",
   "description": "American basketball player (born 1990)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Klay_Thompson_%28cropped%29.jpg?width=64",
-  "total": 5764993,
+  "total": 5774367,
   "monthly": [
     {
       "period": "2015-12",
@@ -217,6 +217,10 @@
     {
       "period": "2026-11",
       "views": 12004
+    },
+    {
+      "period": "2026-12",
+      "views": 9374
     }
   ],
   "yearly": [
@@ -266,7 +270,7 @@
     },
     {
       "period": "2026",
-      "views": 315183
+      "views": 324557
     }
   ]
 }

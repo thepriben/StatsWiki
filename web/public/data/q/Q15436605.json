@@ -4,7 +4,7 @@
   "title": "Philippa_Perry",
   "description": "British psychotherapist and author",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/PhilippaPerry1.jpg?width=64",
-  "total": 76925,
+  "total": 88157,
   "monthly": [
     {
       "period": "2021-03",
@@ -21,6 +21,10 @@
     {
       "period": "2026-11",
       "views": 13298
+    },
+    {
+      "period": "2026-12",
+      "views": 11232
     }
   ],
   "yearly": [
@@ -34,7 +38,7 @@
     },
     {
       "period": "2026",
-      "views": 13298
+      "views": 24530
     }
   ]
 }

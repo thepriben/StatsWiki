@@ -4,7 +4,7 @@
   "title": "Michael_Fassbender",
   "description": "German-Irish actor (born 1979)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Michael_Fassbender_Cannes_2009.jpg?width=64",
-  "total": 11940052,
+  "total": 11947249,
   "monthly": [
     {
       "period": "2015-07",
@@ -297,6 +297,10 @@
     {
       "period": "2026-09",
       "views": 33179
+    },
+    {
+      "period": "2026-12",
+      "views": 7197
     }
   ],
   "yearly": [
@@ -346,7 +350,7 @@
     },
     {
       "period": "2026",
-      "views": 138111
+      "views": 145308
     }
   ]
 }

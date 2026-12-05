@@ -4,7 +4,7 @@
   "title": "Christina_Grimmie",
   "description": "singer (1994 - 2016)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Christina_Grimmie_2011.jpg?width=64",
-  "total": 7037689,
+  "total": 7044721,
   "monthly": [
     {
       "period": "2016-06",
@@ -209,6 +209,10 @@
     {
       "period": "2026-06",
       "views": 64674
+    },
+    {
+      "period": "2026-12",
+      "views": 7032
     }
   ],
   "yearly": [
@@ -254,7 +258,7 @@
     },
     {
       "period": "2026",
-      "views": 129102
+      "views": 136134
     }
   ]
 }

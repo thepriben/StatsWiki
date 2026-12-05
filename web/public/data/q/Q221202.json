@@ -4,7 +4,7 @@
   "title": "Home_Alone_2:_Lost_in_New_York",
   "description": "1992 film directed by Chris Columbus",
   "image": "",
-  "total": 3111252,
+  "total": 3118655,
   "monthly": [
     {
       "period": "2015-12",
@@ -81,6 +81,10 @@
     {
       "period": "2026-11",
       "views": 9133
+    },
+    {
+      "period": "2026-12",
+      "views": 7403
     }
   ],
   "yearly": [
@@ -130,7 +134,7 @@
     },
     {
       "period": "2026",
-      "views": 122525
+      "views": 129928
     }
   ]
 }

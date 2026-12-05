@@ -4,7 +4,7 @@
   "title": "Matthew_Rhys",
   "description": "Welsh actor",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Matthew_Rhys.jpg?width=64",
-  "total": 7110779,
+  "total": 7122032,
   "monthly": [
     {
       "period": "2016-01",
@@ -201,6 +201,10 @@
     {
       "period": "2026-11",
       "views": 177141
+    },
+    {
+      "period": "2026-12",
+      "views": 11253
     }
   ],
   "yearly": [
@@ -238,7 +242,7 @@
     },
     {
       "period": "2026",
-      "views": 3477064
+      "views": 3488317
     }
   ]
 }

@@ -3,8 +3,8 @@
   "label": "Toby Fox",
   "title": "Toby_Fox",
   "description": "American video game designer and composer (born 1991)",
-  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Toby_Fox_2016_1_%28alternate_crop%29.png?width=64",
-  "total": 81878,
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Toby_Fox_2017_%28cropped_3%29.jpg?width=64",
+  "total": 99812,
   "monthly": [
     {
       "period": "2019-09",
@@ -21,6 +21,10 @@
     {
       "period": "2026-10",
       "views": 12474
+    },
+    {
+      "period": "2026-12",
+      "views": 17934
     }
   ],
   "yearly": [
@@ -38,7 +42,7 @@
     },
     {
       "period": "2026",
-      "views": 12474
+      "views": 30408
     }
   ]
 }

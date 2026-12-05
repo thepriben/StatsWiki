@@ -4,7 +4,7 @@
   "title": "Tom_Bombadil",
   "description": "Middle-earth character",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tom_Bombadil_frees_the_Hobbits_from_Old_Man_Willow.jpg?width=64",
-  "total": 532671,
+  "total": 540145,
   "monthly": [
     {
       "period": "2021-11",
@@ -25,6 +25,10 @@
     {
       "period": "2026-11",
       "views": 16429
+    },
+    {
+      "period": "2026-12",
+      "views": 7474
     }
   ],
   "yearly": [
@@ -38,7 +42,7 @@
     },
     {
       "period": "2026",
-      "views": 16429
+      "views": 23903
     }
   ]
 }

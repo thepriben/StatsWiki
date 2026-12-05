@@ -4,7 +4,7 @@
   "title": "Law_Roach",
   "description": "American fashion stylist",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Law_Roach_-_2024_%28cropped%29.jpg?width=64",
-  "total": 751233,
+  "total": 758285,
   "monthly": [
     {
       "period": "2023-03",
@@ -37,6 +37,10 @@
     {
       "period": "2026-10",
       "views": 32720
+    },
+    {
+      "period": "2026-12",
+      "views": 7052
     }
   ],
   "yearly": [
@@ -50,7 +54,7 @@
     },
     {
       "period": "2026",
-      "views": 623351
+      "views": 630403
     }
   ]
 }

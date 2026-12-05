@@ -4,7 +4,7 @@
   "title": "Michael_C._Hall",
   "description": "American actor",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Michael_C._Hall_2011.jpg?width=64",
-  "total": 2562301,
+  "total": 2569332,
   "monthly": [
     {
       "period": "2015-12",
@@ -89,6 +89,10 @@
     {
       "period": "2026-10",
       "views": 8703
+    },
+    {
+      "period": "2026-12",
+      "views": 7031
     }
   ],
   "yearly": [
@@ -134,7 +138,7 @@
     },
     {
       "period": "2026",
-      "views": 8703
+      "views": 15734
     }
   ]
 }

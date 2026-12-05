@@ -4,7 +4,7 @@
   "title": "Ron_Perlman",
   "description": "American actor (born 1950)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ron_Perlman_%2853604595844%29.jpg?width=64",
-  "total": 672750,
+  "total": 680762,
   "monthly": [
     {
       "period": "2015-09",
@@ -69,6 +69,10 @@
     {
       "period": "2026-06",
       "views": 13894
+    },
+    {
+      "period": "2026-12",
+      "views": 8012
     }
   ],
   "yearly": [
@@ -114,7 +118,7 @@
     },
     {
       "period": "2026",
-      "views": 24454
+      "views": 32466
     }
   ]
 }

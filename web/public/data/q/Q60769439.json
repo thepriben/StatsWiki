@@ -1,0 +1,52 @@
+{
+  "qid": "Q60769439",
+  "label": "P-Valley",
+  "title": "P-Valley",
+  "description": "American television series",
+  "image": "",
+  "total": 260951,
+  "monthly": [
+    {
+      "period": "2020-07",
+      "views": 12761
+    },
+    {
+      "period": "2020-08",
+      "views": 57034
+    },
+    {
+      "period": "2020-09",
+      "views": 75478
+    },
+    {
+      "period": "2022-06",
+      "views": 38502
+    },
+    {
+      "period": "2022-07",
+      "views": 45039
+    },
+    {
+      "period": "2022-08",
+      "views": 21800
+    },
+    {
+      "period": "2026-12",
+      "views": 10337
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2020",
+      "views": 145273
+    },
+    {
+      "period": "2022",
+      "views": 105341
+    },
+    {
+      "period": "2026",
+      "views": 10337
+    }
+  ]
+}

@@ -4,7 +4,7 @@
   "title": "Blake_Corum",
   "description": "American football player (born 2000)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/UM_UNI_09.18.21_0024_%2851496797800%29_%282%29.jpg?width=64",
-  "total": 463087,
+  "total": 473253,
   "monthly": [
     {
       "period": "2022-09",
@@ -49,6 +49,10 @@
     {
       "period": "2026-11",
       "views": 48911
+    },
+    {
+      "period": "2026-12",
+      "views": 10166
     }
   ],
   "yearly": [
@@ -66,7 +70,7 @@
     },
     {
       "period": "2026",
-      "views": 97219
+      "views": 107385
     }
   ]
 }

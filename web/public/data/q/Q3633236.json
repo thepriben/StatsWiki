@@ -4,7 +4,7 @@
   "title": "Amarinder_Singh",
   "description": "Politician from Punjab, India",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Captain_Amarinder_Singh.jpg?width=64",
-  "total": 522254,
+  "total": 565796,
   "monthly": [
     {
       "period": "2017-03",
@@ -33,6 +33,10 @@
     {
       "period": "2026-08",
       "views": 13366
+    },
+    {
+      "period": "2026-12",
+      "views": 43542
     }
   ],
   "yearly": [
@@ -54,7 +58,7 @@
     },
     {
       "period": "2026",
-      "views": 13366
+      "views": 56908
     }
   ]
 }

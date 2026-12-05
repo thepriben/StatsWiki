@@ -4,7 +4,7 @@
   "title": "Duniya_Vijay",
   "description": "Indian actor (born 1974)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Duniya_Vijay-Kasi-2013.jpg?width=64",
-  "total": 44634,
+  "total": 54341,
   "monthly": [
     {
       "period": "2016-11",
@@ -13,6 +13,10 @@
     {
       "period": "2026-11",
       "views": 8170
+    },
+    {
+      "period": "2026-12",
+      "views": 9707
     }
   ],
   "yearly": [
@@ -22,7 +26,7 @@
     },
     {
       "period": "2026",
-      "views": 8170
+      "views": 17877
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Frank_Zappa",
   "description": "American musician (1940–1993)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Zappa.jpg?width=64",
-  "total": 517487,
+  "total": 531276,
   "monthly": [
     {
       "period": "2015-08",
@@ -101,6 +101,10 @@
     {
       "period": "2026-10",
       "views": 19957
+    },
+    {
+      "period": "2026-12",
+      "views": 13789
     }
   ],
   "yearly": [
@@ -146,7 +150,7 @@
     },
     {
       "period": "2026",
-      "views": 39522
+      "views": 53311
     }
   ]
 }

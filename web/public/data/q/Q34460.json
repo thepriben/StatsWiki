@@ -3,8 +3,8 @@
   "label": "Gwyneth Paltrow",
   "title": "Gwyneth_Paltrow",
   "description": "American actress, entrepreneur, writer and singer (born 1972)",
-  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Gwyneth_Paltrow_-_Marty_Supreme.jpg?width=64",
-  "total": 11934515,
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Gwyneth_Paltrow_avp_Iron_Man_3_Paris.jpg?width=64",
+  "total": 11953854,
   "monthly": [
     {
       "period": "2015-12",
@@ -461,6 +461,10 @@
     {
       "period": "2026-11",
       "views": 13730
+    },
+    {
+      "period": "2026-12",
+      "views": 19339
     }
   ],
   "yearly": [
@@ -510,7 +514,7 @@
     },
     {
       "period": "2026",
-      "views": 768805
+      "views": 788144
     }
   ]
 }

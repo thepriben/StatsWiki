@@ -4,7 +4,7 @@
   "title": "Mary_Celeste",
   "description": "Ship found abandoned in the Atlantic Ocean in 1872",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mary_Celeste_as_Amazon_in_1861.jpg?width=64",
-  "total": 440156,
+  "total": 461983,
   "monthly": [
     {
       "period": "2015-12",
@@ -61,6 +61,10 @@
     {
       "period": "2026-07",
       "views": 43892
+    },
+    {
+      "period": "2026-12",
+      "views": 21827
     }
   ],
   "yearly": [
@@ -94,7 +98,7 @@
     },
     {
       "period": "2026",
-      "views": 43892
+      "views": 65719
     }
   ]
 }

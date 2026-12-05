@@ -4,7 +4,7 @@
   "title": "Beanie_Feldstein",
   "description": "American actress",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Beanie_Feldstein_at_SXSW.jpg?width=64",
-  "total": 1481627,
+  "total": 1491442,
   "monthly": [
     {
       "period": "2016-01",
@@ -105,6 +105,10 @@
     {
       "period": "2026-11",
       "views": 55880
+    },
+    {
+      "period": "2026-12",
+      "views": 9815
     }
   ],
   "yearly": [
@@ -146,7 +150,7 @@
     },
     {
       "period": "2026",
-      "views": 117676
+      "views": 127491
     }
   ]
 }
