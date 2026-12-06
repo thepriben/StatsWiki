@@ -4,7 +4,7 @@
   "title": "Kate_Winslet",
   "description": "English actress (born 1975)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/KateWinslet_%28cropped%29.jpg?width=64",
-  "total": 17847311,
+  "total": 17856435,
   "monthly": [
     {
       "period": "2015-07",
@@ -441,6 +441,10 @@
     {
       "period": "2026-10",
       "views": 17011
+    },
+    {
+      "period": "2026-12",
+      "views": 9124
     }
   ],
   "yearly": [
@@ -490,7 +494,7 @@
     },
     {
       "period": "2026",
-      "views": 370100
+      "views": 379224
     }
   ]
 }

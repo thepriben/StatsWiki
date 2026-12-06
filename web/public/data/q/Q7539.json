@@ -4,7 +4,7 @@
   "title": "Peyton_Manning",
   "description": "American football player (born 1976)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Peyton_Manning_%28cropped%29.jpg?width=64",
-  "total": 16481337,
+  "total": 16493013,
   "monthly": [
     {
       "period": "2015-07",
@@ -365,6 +365,10 @@
     {
       "period": "2026-11",
       "views": 36124
+    },
+    {
+      "period": "2026-12",
+      "views": 11676
     }
   ],
   "yearly": [
@@ -414,7 +418,7 @@
     },
     {
       "period": "2026",
-      "views": 510639
+      "views": 522315
     }
   ]
 }

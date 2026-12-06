@@ -4,7 +4,7 @@
   "title": "Wake_Forest_University",
   "description": "university in Winston-Salem, North Carolina, United States",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/UpperQuad_ACB.jpg?width=64",
-  "total": 115950,
+  "total": 164193,
   "monthly": [
     {
       "period": "2017-09",
@@ -37,6 +37,10 @@
     {
       "period": "2026-11",
       "views": 12359
+    },
+    {
+      "period": "2026-12",
+      "views": 48243
     }
   ],
   "yearly": [
@@ -66,7 +70,7 @@
     },
     {
       "period": "2026",
-      "views": 12359
+      "views": 60602
     }
   ]
 }

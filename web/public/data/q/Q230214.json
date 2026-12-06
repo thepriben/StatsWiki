@@ -4,7 +4,7 @@
   "title": "Brenda_Fricker",
   "description": "Irish actress (1945–2026)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Brenda_Fricker_March_1990.jpg?width=64",
-  "total": 1116107,
+  "total": 1125417,
   "monthly": [
     {
       "period": "2015-12",
@@ -57,6 +57,10 @@
     {
       "period": "2026-08",
       "views": 113344
+    },
+    {
+      "period": "2026-12",
+      "views": 9310
     }
   ],
   "yearly": [
@@ -98,7 +102,7 @@
     },
     {
       "period": "2026",
-      "views": 645365
+      "views": 654675
     }
   ]
 }

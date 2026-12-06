@@ -4,7 +4,7 @@
   "title": "JSON-LD",
   "description": "method of encoding Linked Data using JSON",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/JSON-LD.svg?width=64",
-  "total": 8086609,
+  "total": 8109953,
   "monthly": [
     {
       "period": "2019-04",
@@ -128,7 +128,7 @@
     },
     {
       "period": "2026-12",
-      "views": 37328
+      "views": 60672
     }
   ],
   "yearly": [
@@ -154,7 +154,7 @@
     },
     {
       "period": "2026",
-      "views": 4340981
+      "views": 4364325
     }
   ]
 }

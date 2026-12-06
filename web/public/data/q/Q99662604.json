@@ -4,7 +4,7 @@
   "title": "Morgan_Scalley",
   "description": "American football coach",
   "image": "",
-  "total": 20748,
+  "total": 49800,
   "monthly": [
     {
       "period": "2025-12",
@@ -13,6 +13,10 @@
     {
       "period": "2026-10",
       "views": 10366
+    },
+    {
+      "period": "2026-12",
+      "views": 29052
     }
   ],
   "yearly": [
@@ -22,7 +26,7 @@
     },
     {
       "period": "2026",
-      "views": 10366
+      "views": 39418
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Hamilton_(musical)",
   "description": "2015 musical by Lin-Manuel Miranda about Alexander Hamilton",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Lin-Manuel_Miranda_in_Hamilton.jpg?width=64",
-  "total": 32631510,
+  "total": 32643289,
   "monthly": [
     {
       "period": "2015-09",
@@ -357,6 +357,10 @@
     {
       "period": "2025-12",
       "views": 11515
+    },
+    {
+      "period": "2026-12",
+      "views": 11779
     }
   ],
   "yearly": [
@@ -403,6 +407,10 @@
     {
       "period": "2025",
       "views": 378682
+    },
+    {
+      "period": "2026",
+      "views": 11779
     }
   ]
 }

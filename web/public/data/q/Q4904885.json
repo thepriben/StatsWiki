@@ -1,0 +1,56 @@
+{
+  "qid": "Q4904885",
+  "label": "Big 12 Championship Game",
+  "title": "Big_12_Championship_Game",
+  "description": "college football game held by the Big 12 Conference",
+  "image": "",
+  "total": 82529,
+  "monthly": [
+    {
+      "period": "2017-12",
+      "views": 10778
+    },
+    {
+      "period": "2021-11",
+      "views": 11692
+    },
+    {
+      "period": "2021-12",
+      "views": 13871
+    },
+    {
+      "period": "2022-12",
+      "views": 13630
+    },
+    {
+      "period": "2023-12",
+      "views": 21013
+    },
+    {
+      "period": "2026-12",
+      "views": 11545
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2017",
+      "views": 10778
+    },
+    {
+      "period": "2021",
+      "views": 25563
+    },
+    {
+      "period": "2022",
+      "views": 13630
+    },
+    {
+      "period": "2023",
+      "views": 21013
+    },
+    {
+      "period": "2026",
+      "views": 11545
+    }
+  ]
+}

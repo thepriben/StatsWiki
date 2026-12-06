@@ -4,7 +4,7 @@
   "title": "Eli_Manning",
   "description": "American football player (born 1981)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Eli_Manning_US_govt.jpg?width=64",
-  "total": 6365886,
+  "total": 6374327,
   "monthly": [
     {
       "period": "2015-08",
@@ -313,6 +313,10 @@
     {
       "period": "2026-11",
       "views": 16401
+    },
+    {
+      "period": "2026-12",
+      "views": 8441
     }
   ],
   "yearly": [
@@ -362,7 +366,7 @@
     },
     {
       "period": "2026",
-      "views": 190467
+      "views": 198908
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Alexander_Hamilton",
   "description": "American Founding Father and statesman (1755/1757–1804)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Google_Arts_Project_-_Alexander_Hamilton_%281792_portrait%29_by_John_Trumbull.jpg?width=64",
-  "total": 43014702,
+  "total": 43032858,
   "monthly": [
     {
       "period": "2015-07",
@@ -477,6 +477,10 @@
     {
       "period": "2026-09",
       "views": 18980
+    },
+    {
+      "period": "2026-12",
+      "views": 18156
     }
   ],
   "yearly": [
@@ -526,7 +530,7 @@
     },
     {
       "period": "2026",
-      "views": 311415
+      "views": 329571
     }
   ]
 }

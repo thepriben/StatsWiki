@@ -4,7 +4,7 @@
   "title": "Fort_Hood",
   "description": "United States military post located in Killeen, Texas",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/3_Corps_Shoulder_Sleeve_Insignia.svg?width=64",
-  "total": 157269,
+  "total": 191471,
   "monthly": [
     {
       "period": "2016-06",
@@ -21,6 +21,10 @@
     {
       "period": "2026-10",
       "views": 82094
+    },
+    {
+      "period": "2026-12",
+      "views": 34202
     }
   ],
   "yearly": [
@@ -34,7 +38,7 @@
     },
     {
       "period": "2026",
-      "views": 82094
+      "views": 116296
     }
   ]
 }

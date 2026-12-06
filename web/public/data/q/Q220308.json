@@ -4,7 +4,7 @@
   "title": "Seth_Rogen",
   "description": "Canadian actor, comedian, and filmmaker (born 1982)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Seth_Rogen_-_Good_Fortune_LA_Premiere.jpg?width=64",
-  "total": 3684592,
+  "total": 3693565,
   "monthly": [
     {
       "period": "2015-10",
@@ -265,6 +265,10 @@
     {
       "period": "2026-10",
       "views": 18733
+    },
+    {
+      "period": "2026-12",
+      "views": 8973
     }
   ],
   "yearly": [
@@ -314,7 +318,7 @@
     },
     {
       "period": "2026",
-      "views": 255235
+      "views": 264208
     }
   ]
 }

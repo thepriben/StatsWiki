@@ -4,7 +4,7 @@
   "title": "Sarah_Greene",
   "description": "English television presenter",
   "image": "",
-  "total": 618814,
+  "total": 628747,
   "monthly": [
     {
       "period": "2016-12",
@@ -101,6 +101,10 @@
     {
       "period": "2026-11",
       "views": 25301
+    },
+    {
+      "period": "2026-12",
+      "views": 9933
     }
   ],
   "yearly": [
@@ -142,7 +146,7 @@
     },
     {
       "period": "2026",
-      "views": 77960
+      "views": 87893
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "John_Nellis",
   "description": "Northern Irish social media personality (born 1993)",
   "image": "",
-  "total": 136689,
+  "total": 148043,
   "monthly": [
     {
       "period": "2026-09",
@@ -17,12 +17,16 @@
     {
       "period": "2026-11",
       "views": 11017
+    },
+    {
+      "period": "2026-12",
+      "views": 11354
     }
   ],
   "yearly": [
     {
       "period": "2026",
-      "views": 136689
+      "views": 148043
     }
   ]
 }

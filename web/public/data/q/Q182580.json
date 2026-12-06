@@ -4,7 +4,7 @@
   "title": "Shirley_Temple",
   "description": "American actress and diplomat (1928–2014)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Shirleytemple.jpg?width=64",
-  "total": 2850283,
+  "total": 2865768,
   "monthly": [
     {
       "period": "2015-07",
@@ -273,6 +273,10 @@
     {
       "period": "2026-08",
       "views": 24998
+    },
+    {
+      "period": "2026-12",
+      "views": 15485
     }
   ],
   "yearly": [
@@ -322,7 +326,7 @@
     },
     {
       "period": "2026",
-      "views": 85498
+      "views": 100983
     }
   ]
 }

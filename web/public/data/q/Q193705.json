@@ -4,7 +4,7 @@
   "title": "The_Nutcracker",
   "description": "Tchaikovsky ballet",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Nutcracker1892.jpg?width=64",
-  "total": 3672641,
+  "total": 3683246,
   "monthly": [
     {
       "period": "2015-12",
@@ -61,6 +61,10 @@
     {
       "period": "2026-11",
       "views": 11409
+    },
+    {
+      "period": "2026-12",
+      "views": 10605
     }
   ],
   "yearly": [
@@ -110,7 +114,7 @@
     },
     {
       "period": "2026",
-      "views": 11409
+      "views": 22014
     }
   ]
 }

@@ -1,0 +1,52 @@
+{
+  "qid": "Q4650555",
+  "label": "ACC Championship Game",
+  "title": "ACC_Championship_Game",
+  "description": "annual American football game",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/ACC_Championship_Game_logo.webp?width=64",
+  "total": 68916,
+  "monthly": [
+    {
+      "period": "2017-12",
+      "views": 11077
+    },
+    {
+      "period": "2021-12",
+      "views": 14891
+    },
+    {
+      "period": "2023-12",
+      "views": 15185
+    },
+    {
+      "period": "2025-12",
+      "views": 10371
+    },
+    {
+      "period": "2026-12",
+      "views": 17392
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2017",
+      "views": 11077
+    },
+    {
+      "period": "2021",
+      "views": 14891
+    },
+    {
+      "period": "2023",
+      "views": 15185
+    },
+    {
+      "period": "2025",
+      "views": 10371
+    },
+    {
+      "period": "2026",
+      "views": 17392
+    }
+  ]
+}

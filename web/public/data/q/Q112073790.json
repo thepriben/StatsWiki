@@ -4,7 +4,7 @@
   "title": "Kimi_Antonelli",
   "description": "Italian racing driver (born 2006)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Kimi_Antonelli_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_%28028A7923%29_cropped.jpg?width=64",
-  "total": 2253522,
+  "total": 2266993,
   "monthly": [
     {
       "period": "2025-11",
@@ -41,6 +41,10 @@
     {
       "period": "2026-11",
       "views": 607108
+    },
+    {
+      "period": "2026-12",
+      "views": 13471
     }
   ],
   "yearly": [
@@ -50,7 +54,7 @@
     },
     {
       "period": "2026",
-      "views": 2207727
+      "views": 2221198
     }
   ]
 }

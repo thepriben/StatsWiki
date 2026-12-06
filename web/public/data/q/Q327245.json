@@ -4,7 +4,7 @@
   "title": "Team",
   "description": "group linked in a common purpose",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Team_work.jpg?width=64",
-  "total": 22720,
+  "total": 30598,
   "monthly": [
     {
       "period": "2018-09",
@@ -13,6 +13,10 @@
     {
       "period": "2026-11",
       "views": 12273
+    },
+    {
+      "period": "2026-12",
+      "views": 7878
     }
   ],
   "yearly": [
@@ -22,7 +26,7 @@
     },
     {
       "period": "2026",
-      "views": 12273
+      "views": 20151
     }
   ]
 }

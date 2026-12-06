@@ -4,7 +4,7 @@
   "title": "Chris_Hansen",
   "description": "American television journalist (born 1959)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Chris_Hansen.jpg?width=64",
-  "total": 3156269,
+  "total": 3164112,
   "monthly": [
     {
       "period": "2018-01",
@@ -53,6 +53,10 @@
     {
       "period": "2026-11",
       "views": 427980
+    },
+    {
+      "period": "2026-12",
+      "views": 7843
     }
   ],
   "yearly": [
@@ -78,7 +82,7 @@
     },
     {
       "period": "2026",
-      "views": 2605381
+      "views": 2613224
     }
   ]
 }

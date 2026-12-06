@@ -4,17 +4,21 @@
   "title": "Possible_Love",
   "description": "2026 film directed by Lee Chang-dong",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Press_Conference_for_%27Possible_Love%27.jpg?width=64",
-  "total": 74891,
+  "total": 83630,
   "monthly": [
     {
       "period": "2026-11",
       "views": 74891
+    },
+    {
+      "period": "2026-12",
+      "views": 8739
     }
   ],
   "yearly": [
     {
       "period": "2026",
-      "views": 74891
+      "views": 83630
     }
   ]
 }

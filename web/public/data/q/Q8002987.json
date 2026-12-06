@@ -4,7 +4,7 @@
   "title": "Will_Muschamp",
   "description": "American football player, coach",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Will_Muschamp%2C_UF_Spring_Game%2C_2011.jpg?width=64",
-  "total": 427178,
+  "total": 435131,
   "monthly": [
     {
       "period": "2015-09",
@@ -57,6 +57,10 @@
     {
       "period": "2026-11",
       "views": 19858
+    },
+    {
+      "period": "2026-12",
+      "views": 7953
     }
   ],
   "yearly": [
@@ -86,7 +90,7 @@
     },
     {
       "period": "2026",
-      "views": 93214
+      "views": 101167
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Pluribus_(TV_series)",
   "description": "2025 television series created by Vince Gilligan",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Pluribus_Logo.svg?width=64",
-  "total": 10006831,
+  "total": 10015611,
   "monthly": [
     {
       "period": "2025-07",
@@ -61,6 +61,10 @@
     {
       "period": "2026-09",
       "views": 242915
+    },
+    {
+      "period": "2026-12",
+      "views": 8780
     }
   ],
   "yearly": [
@@ -70,7 +74,7 @@
     },
     {
       "period": "2026",
-      "views": 2714230
+      "views": 2723010
     }
   ]
 }

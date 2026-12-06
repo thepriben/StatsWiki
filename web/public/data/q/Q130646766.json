@@ -4,7 +4,7 @@
   "title": "I_Want_Your_Sex_(film)",
   "description": "2026 film directed by Gregg Araki",
   "image": "",
-  "total": 342501,
+  "total": 351775,
   "monthly": [
     {
       "period": "2026-01",
@@ -21,12 +21,16 @@
     {
       "period": "2026-09",
       "views": 65833
+    },
+    {
+      "period": "2026-12",
+      "views": 9274
     }
   ],
   "yearly": [
     {
       "period": "2026",
-      "views": 342501
+      "views": 351775
     }
   ]
 }

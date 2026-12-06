@@ -4,7 +4,7 @@
   "title": "Frank_Lampard",
   "description": "English association football player and manager",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Frank_Lampard_2019.jpg?width=64",
-  "total": 3144870,
+  "total": 3155404,
   "monthly": [
     {
       "period": "2015-10",
@@ -221,6 +221,10 @@
     {
       "period": "2026-09",
       "views": 32134
+    },
+    {
+      "period": "2026-12",
+      "views": 10534
     }
   ],
   "yearly": [
@@ -270,7 +274,7 @@
     },
     {
       "period": "2026",
-      "views": 249474
+      "views": 260008
     }
   ]
 }

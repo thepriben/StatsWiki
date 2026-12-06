@@ -4,7 +4,7 @@
   "title": "Remember_the_Titans",
   "description": "2000 American sports film directed by Boaz Yakin",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Remember_the_titans.svg?width=64",
-  "total": 637172,
+  "total": 646906,
   "monthly": [
     {
       "period": "2015-11",
@@ -89,6 +89,10 @@
     {
       "period": "2026-08",
       "views": 166044
+    },
+    {
+      "period": "2026-12",
+      "views": 9734
     }
   ],
   "yearly": [
@@ -118,7 +122,7 @@
     },
     {
       "period": "2026",
-      "views": 197539
+      "views": 207273
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Ian_Botham",
   "description": "former England Test cricketer and Test team captain, and current cricket commentator (born 1955)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ian_Botham_headshot.jpg?width=64",
-  "total": 150826,
+  "total": 158750,
   "monthly": [
     {
       "period": "2019-07",
@@ -37,6 +37,10 @@
     {
       "period": "2026-11",
       "views": 19856
+    },
+    {
+      "period": "2026-12",
+      "views": 7924
     }
   ],
   "yearly": [
@@ -54,7 +58,7 @@
     },
     {
       "period": "2026",
-      "views": 30988
+      "views": 38912
     }
   ]
 }

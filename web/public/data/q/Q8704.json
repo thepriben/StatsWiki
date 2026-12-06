@@ -4,7 +4,7 @@
   "title": "Walt_Disney",
   "description": "American animator, producer, director, screenwriter, voice actor and entrepreneur, founder of The Walt Disney Company (1901–1966)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Walt_Disney_1946.JPG?width=64",
-  "total": 13596991,
+  "total": 13608630,
   "monthly": [
     {
       "period": "2015-07",
@@ -409,6 +409,10 @@
     {
       "period": "2026-02",
       "views": 63856
+    },
+    {
+      "period": "2026-12",
+      "views": 11639
     }
   ],
   "yearly": [
@@ -458,7 +462,7 @@
     },
     {
       "period": "2026",
-      "views": 75356
+      "views": 86995
     }
   ]
 }

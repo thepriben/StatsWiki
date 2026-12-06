@@ -4,7 +4,7 @@
   "title": "Verity_(film)",
   "description": "2026 film directed by Michael Showalter",
   "image": "",
-  "total": 2622066,
+  "total": 2630055,
   "monthly": [
     {
       "period": "2026-04",
@@ -29,12 +29,16 @@
     {
       "period": "2026-11",
       "views": 474089
+    },
+    {
+      "period": "2026-12",
+      "views": 7989
     }
   ],
   "yearly": [
     {
       "period": "2026",
-      "views": 2622066
+      "views": 2630055
     }
   ]
 }

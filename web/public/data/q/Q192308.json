@@ -4,7 +4,7 @@
   "title": "Kaiser_Chiefs",
   "description": "English indie rock band",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Jaguar_XE_-_Arrival_in_London_%2814999312137%29.jpg?width=64",
-  "total": 57539,
+  "total": 66248,
   "monthly": [
     {
       "period": "2017-06",
@@ -17,6 +17,10 @@
     {
       "period": "2026-11",
       "views": 38220
+    },
+    {
+      "period": "2026-12",
+      "views": 8709
     }
   ],
   "yearly": [
@@ -30,7 +34,7 @@
     },
     {
       "period": "2026",
-      "views": 38220
+      "views": 46929
     }
   ]
 }

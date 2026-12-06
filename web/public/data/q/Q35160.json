@@ -4,7 +4,7 @@
   "title": "Odyssey",
   "description": "epic poem attributed to Homer",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Fragment_Odyssee_2245_2.jpg?width=64",
-  "total": 8451939,
+  "total": 8459957,
   "monthly": [
     {
       "period": "2024-12",
@@ -65,6 +65,10 @@
     {
       "period": "2026-11",
       "views": 248286
+    },
+    {
+      "period": "2026-12",
+      "views": 8018
     }
   ],
   "yearly": [
@@ -78,7 +82,7 @@
     },
     {
       "period": "2026",
-      "views": 7203610
+      "views": 7211628
     }
   ]
 }

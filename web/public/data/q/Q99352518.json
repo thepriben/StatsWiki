@@ -4,7 +4,7 @@
   "title": "Emmanuel_Emegha",
   "description": "Dutch footballer",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/FC_Liefering_gegen_SK_Sturm_Graz_II_%282022-08-26%29_16_%28cropped%29.jpg?width=64",
-  "total": 97462,
+  "total": 126268,
   "monthly": [
     {
       "period": "2026-10",
@@ -13,12 +13,16 @@
     {
       "period": "2026-11",
       "views": 70277
+    },
+    {
+      "period": "2026-12",
+      "views": 28806
     }
   ],
   "yearly": [
     {
       "period": "2026",
-      "views": 97462
+      "views": 126268
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Brian_Cox_(actor)",
   "description": "Scottish actor",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Brian_Cox_Edinburgh_2025.jpg?width=64",
-  "total": 2658868,
+  "total": 2666631,
   "monthly": [
     {
       "period": "2016-01",
@@ -177,6 +177,10 @@
     {
       "period": "2026-07",
       "views": 31354
+    },
+    {
+      "period": "2026-12",
+      "views": 7763
     }
   ],
   "yearly": [
@@ -218,7 +222,7 @@
     },
     {
       "period": "2026",
-      "views": 69159
+      "views": 76922
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Wonders_of_the_World",
   "description": "cultural list compiled to catalogue the most spectacular natural wonders and manmade structures on Earth; for Wonders of the Ancient World see Q489772",
   "image": "",
-  "total": 15203317,
+  "total": 15211202,
   "monthly": [
     {
       "period": "2015-07",
@@ -245,6 +245,10 @@
     {
       "period": "2026-11",
       "views": 9226
+    },
+    {
+      "period": "2026-12",
+      "views": 7885
     }
   ],
   "yearly": [
@@ -290,7 +294,7 @@
     },
     {
       "period": "2026",
-      "views": 9226
+      "views": 17111
     }
   ]
 }

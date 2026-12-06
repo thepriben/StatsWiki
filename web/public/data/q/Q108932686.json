@@ -4,7 +4,7 @@
   "title": "Jake_Dickert",
   "description": "American football coach",
   "image": "",
-  "total": 61733,
+  "total": 130037,
   "monthly": [
     {
       "period": "2023-09",
@@ -17,6 +17,10 @@
     {
       "period": "2026-11",
       "views": 31445
+    },
+    {
+      "period": "2026-12",
+      "views": 68304
     }
   ],
   "yearly": [
@@ -30,7 +34,7 @@
     },
     {
       "period": "2026",
-      "views": 31445
+      "views": 99749
     }
   ]
 }

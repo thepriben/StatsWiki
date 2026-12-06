@@ -4,7 +4,7 @@
   "title": "Vera-Ellen",
   "description": "actress, singer, dancer (1921-1981)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Vera-Ellen.JPG?width=64",
-  "total": 4279440,
+  "total": 4287246,
   "monthly": [
     {
       "period": "2015-11",
@@ -85,6 +85,10 @@
     {
       "period": "2026-11",
       "views": 29017
+    },
+    {
+      "period": "2026-12",
+      "views": 7806
     }
   ],
   "yearly": [
@@ -134,7 +138,7 @@
     },
     {
       "period": "2026",
-      "views": 29017
+      "views": 36823
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Rent_(musical)",
   "description": "rock musical, loosely based on La Bohème, set in New York during the AIDS Crisis",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Nederlander-theatre-rent.jpg?width=64",
-  "total": 1173225,
+  "total": 1193312,
   "monthly": [
     {
       "period": "2017-10",
@@ -45,6 +45,10 @@
     {
       "period": "2026-10",
       "views": 66006
+    },
+    {
+      "period": "2026-12",
+      "views": 20087
     }
   ],
   "yearly": [
@@ -70,7 +74,7 @@
     },
     {
       "period": "2026",
-      "views": 66006
+      "views": 86093
     }
   ]
 }
