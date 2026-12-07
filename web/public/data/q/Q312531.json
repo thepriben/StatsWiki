@@ -4,7 +4,7 @@
   "title": "Thomas_Brodie-Sangster",
   "description": "English actor",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Thomas_Brodie-Sangster_by_Gage_Skidmore_2.jpg?width=64",
-  "total": 5480904,
+  "total": 5489292,
   "monthly": [
     {
       "period": "2015-07",
@@ -181,6 +181,10 @@
     {
       "period": "2026-08",
       "views": 8267
+    },
+    {
+      "period": "2026-12",
+      "views": 8388
     }
   ],
   "yearly": [
@@ -230,7 +234,7 @@
     },
     {
       "period": "2026",
-      "views": 101101
+      "views": 109489
     }
   ]
 }

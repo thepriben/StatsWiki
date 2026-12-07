@@ -4,7 +4,7 @@
   "title": "Dennis_Quaid",
   "description": "American actor",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Dennis_Quaid_2020_by_Glenn_Francis.jpg?width=64",
-  "total": 6547077,
+  "total": 6555683,
   "monthly": [
     {
       "period": "2015-10",
@@ -317,6 +317,10 @@
     {
       "period": "2026-11",
       "views": 87286
+    },
+    {
+      "period": "2026-12",
+      "views": 8606
     }
   ],
   "yearly": [
@@ -366,7 +370,7 @@
     },
     {
       "period": "2026",
-      "views": 449422
+      "views": 458028
     }
   ]
 }

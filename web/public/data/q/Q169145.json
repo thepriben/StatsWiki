@@ -1,0 +1,48 @@
+{
+  "qid": "Q169145",
+  "label": "10cc",
+  "title": "10cc",
+  "description": "English musical group; art rock band",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/10cc2010.jpg?width=64",
+  "total": 103843,
+  "monthly": [
+    {
+      "period": "2015-12",
+      "views": 27008
+    },
+    {
+      "period": "2016-07",
+      "views": 11385
+    },
+    {
+      "period": "2017-02",
+      "views": 28448
+    },
+    {
+      "period": "2017-05",
+      "views": 24076
+    },
+    {
+      "period": "2026-12",
+      "views": 12926
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2015",
+      "views": 27008
+    },
+    {
+      "period": "2016",
+      "views": 11385
+    },
+    {
+      "period": "2017",
+      "views": 52524
+    },
+    {
+      "period": "2026",
+      "views": 12926
+    }
+  ]
+}

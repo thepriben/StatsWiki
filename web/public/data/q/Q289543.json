@@ -1,0 +1,28 @@
+{
+  "qid": "Q289543",
+  "label": "UK Championship",
+  "title": "UK_Championship",
+  "description": "snooker tournament",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Snooker_trophies_at_the_Crucible_%28geograph_7153445%29.jpg?width=64",
+  "total": 41274,
+  "monthly": [
+    {
+      "period": "2023-12",
+      "views": 32406
+    },
+    {
+      "period": "2026-12",
+      "views": 8868
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2023",
+      "views": 32406
+    },
+    {
+      "period": "2026",
+      "views": 8868
+    }
+  ]
+}

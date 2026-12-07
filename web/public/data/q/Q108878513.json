@@ -4,7 +4,7 @@
   "title": "Caleb_Williams",
   "description": "American football player (born 2002)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Caleb_Williams_%2854858668366%29_%28cropped%29.jpg?width=64",
-  "total": 2137337,
+  "total": 2146119,
   "monthly": [
     {
       "period": "2023-09",
@@ -93,6 +93,10 @@
     {
       "period": "2026-11",
       "views": 146786
+    },
+    {
+      "period": "2026-12",
+      "views": 8782
     }
   ],
   "yearly": [
@@ -110,7 +114,7 @@
     },
     {
       "period": "2026",
-      "views": 823066
+      "views": 831848
     }
   ]
 }

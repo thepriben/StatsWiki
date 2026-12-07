@@ -4,7 +4,7 @@
   "title": "Callum_Turner",
   "description": "English actor (born 1990)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Callum_Turner-68473.jpg?width=64",
-  "total": 7486217,
+  "total": 7496335,
   "monthly": [
     {
       "period": "2018-11",
@@ -153,6 +153,10 @@
     {
       "period": "2026-11",
       "views": 538460
+    },
+    {
+      "period": "2026-12",
+      "views": 10118
     }
   ],
   "yearly": [
@@ -186,7 +190,7 @@
     },
     {
       "period": "2026",
-      "views": 4155342
+      "views": 4165460
     }
   ]
 }

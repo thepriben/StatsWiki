@@ -4,7 +4,7 @@
   "title": "Will_Ferrell",
   "description": "American actor, comedian, screenwriter and producer (born 1967)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Will_Ferrell_2012.jpg?width=64",
-  "total": 7291876,
+  "total": 7300434,
   "monthly": [
     {
       "period": "2015-07",
@@ -313,6 +313,10 @@
     {
       "period": "2026-11",
       "views": 16920
+    },
+    {
+      "period": "2026-12",
+      "views": 8558
     }
   ],
   "yearly": [
@@ -362,7 +366,7 @@
     },
     {
       "period": "2026",
-      "views": 435067
+      "views": 443625
     }
   ]
 }

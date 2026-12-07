@@ -4,7 +4,7 @@
   "title": "James_Maddison",
   "description": "English association football player (born 1996)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/James_Maddison_pre-match_training_%28cropped%29.jpg?width=64",
-  "total": 958895,
+  "total": 968064,
   "monthly": [
     {
       "period": "2018-01",
@@ -113,6 +113,10 @@
     {
       "period": "2026-10",
       "views": 78382
+    },
+    {
+      "period": "2026-12",
+      "views": 9169
     }
   ],
   "yearly": [
@@ -146,7 +150,7 @@
     },
     {
       "period": "2026",
-      "views": 126465
+      "views": 135634
     }
   ]
 }

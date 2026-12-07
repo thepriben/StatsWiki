@@ -4,7 +4,7 @@
   "title": "Rachel_Weisz",
   "description": "British actress (born 1970)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Rachel_Weisz_2018.jpg?width=64",
-  "total": 12488197,
+  "total": 12496510,
   "monthly": [
     {
       "period": "2015-08",
@@ -461,6 +461,10 @@
     {
       "period": "2026-11",
       "views": 155983
+    },
+    {
+      "period": "2026-12",
+      "views": 8313
     }
   ],
   "yearly": [
@@ -510,7 +514,7 @@
     },
     {
       "period": "2026",
-      "views": 1052602
+      "views": 1060915
     }
   ]
 }

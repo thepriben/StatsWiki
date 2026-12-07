@@ -4,7 +4,7 @@
   "title": "Trevor_Lawrence",
   "description": "American football player (born 1999)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Trevor_Lawrence_SEP2022_%28cropped%29.jpg?width=64",
-  "total": 2318025,
+  "total": 2328699,
   "monthly": [
     {
       "period": "2021-08",
@@ -105,6 +105,10 @@
     {
       "period": "2026-11",
       "views": 69781
+    },
+    {
+      "period": "2026-12",
+      "views": 10674
     }
   ],
   "yearly": [
@@ -130,7 +134,7 @@
     },
     {
       "period": "2026",
-      "views": 311056
+      "views": 321730
     }
   ]
 }

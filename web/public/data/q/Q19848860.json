@@ -1,0 +1,96 @@
+{
+  "qid": "Q19848860",
+  "label": "Chicago Med",
+  "title": "Chicago_Med",
+  "description": "American television series",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Chicago-Med_Logo.svg?width=64",
+  "total": 420802,
+  "monthly": [
+    {
+      "period": "2015-11",
+      "views": 63793
+    },
+    {
+      "period": "2015-12",
+      "views": 30712
+    },
+    {
+      "period": "2016-01",
+      "views": 88761
+    },
+    {
+      "period": "2016-02",
+      "views": 46588
+    },
+    {
+      "period": "2016-03",
+      "views": 19512
+    },
+    {
+      "period": "2016-04",
+      "views": 39240
+    },
+    {
+      "period": "2016-05",
+      "views": 38244
+    },
+    {
+      "period": "2016-09",
+      "views": 15957
+    },
+    {
+      "period": "2017-03",
+      "views": 10383
+    },
+    {
+      "period": "2017-05",
+      "views": 10754
+    },
+    {
+      "period": "2020-01",
+      "views": 9488
+    },
+    {
+      "period": "2021-09",
+      "views": 23879
+    },
+    {
+      "period": "2025-08",
+      "views": 8532
+    },
+    {
+      "period": "2026-12",
+      "views": 14959
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2015",
+      "views": 94505
+    },
+    {
+      "period": "2016",
+      "views": 248302
+    },
+    {
+      "period": "2017",
+      "views": 21137
+    },
+    {
+      "period": "2020",
+      "views": 9488
+    },
+    {
+      "period": "2021",
+      "views": 23879
+    },
+    {
+      "period": "2025",
+      "views": 8532
+    },
+    {
+      "period": "2026",
+      "views": 14959
+    }
+  ]
+}

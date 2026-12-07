@@ -4,7 +4,7 @@
   "title": "Benito_Mussolini",
   "description": "dictator of Italy from 1922 to 1945",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mussolini_mezzobusto.jpg?width=64",
-  "total": 5088120,
+  "total": 5098276,
   "monthly": [
     {
       "period": "2015-12",
@@ -349,6 +349,10 @@
     {
       "period": "2026-11",
       "views": 8048
+    },
+    {
+      "period": "2026-12",
+      "views": 10156
     }
   ],
   "yearly": [
@@ -398,7 +402,7 @@
     },
     {
       "period": "2026",
-      "views": 278584
+      "views": 288740
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "George_Kittle",
   "description": "American football player (born 1993)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/George_Kittle_2019_%2848940368597%29.jpg?width=64",
-  "total": 2252477,
+  "total": 2261677,
   "monthly": [
     {
       "period": "2018-11",
@@ -141,6 +141,10 @@
     {
       "period": "2026-11",
       "views": 86678
+    },
+    {
+      "period": "2026-12",
+      "views": 9200
     }
   ],
   "yearly": [
@@ -178,7 +182,7 @@
     },
     {
       "period": "2026",
-      "views": 289708
+      "views": 298908
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "David_Benavidez",
   "description": "American boxer",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/David_Benavidez_2024.png?width=64",
-  "total": 1153567,
+  "total": 1196057,
   "monthly": [
     {
       "period": "2019-03",
@@ -81,6 +81,10 @@
     {
       "period": "2026-09",
       "views": 21549
+    },
+    {
+      "period": "2026-12",
+      "views": 42490
     }
   ],
   "yearly": [
@@ -110,7 +114,7 @@
     },
     {
       "period": "2026",
-      "views": 164638
+      "views": 207128
     }
   ]
 }

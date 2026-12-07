@@ -4,7 +4,7 @@
   "title": "North_Texas_Mean_Green_football",
   "description": "college football organization",
   "image": "",
-  "total": 19827,
+  "total": 28758,
   "monthly": [
     {
       "period": "2025-12",
@@ -13,6 +13,10 @@
     {
       "period": "2026-09",
       "views": 9428
+    },
+    {
+      "period": "2026-12",
+      "views": 8931
     }
   ],
   "yearly": [
@@ -22,7 +26,7 @@
     },
     {
       "period": "2026",
-      "views": 9428
+      "views": 18359
     }
   ]
 }

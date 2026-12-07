@@ -4,7 +4,7 @@
   "title": "Mark_Ingram_II",
   "description": "American football player (born 1989)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mark_Ingram%2C_Jr._at_the_White_House_2010-03-08_3.jpg?width=64",
-  "total": 73101,
+  "total": 83868,
   "monthly": [
     {
       "period": "2023-08",
@@ -25,6 +25,10 @@
     {
       "period": "2026-11",
       "views": 13769
+    },
+    {
+      "period": "2026-12",
+      "views": 10767
     }
   ],
   "yearly": [
@@ -38,7 +42,7 @@
     },
     {
       "period": "2026",
-      "views": 37317
+      "views": 48084
     }
   ]
 }

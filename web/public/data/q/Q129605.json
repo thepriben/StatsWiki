@@ -4,7 +4,7 @@
   "title": "Andy_Dalton",
   "description": "American football player (born 1987)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Andy_Dalton_pass%28CROP%29.jpg?width=64",
-  "total": 1333695,
+  "total": 1349538,
   "monthly": [
     {
       "period": "2015-10",
@@ -125,6 +125,10 @@
     {
       "period": "2026-10",
       "views": 17858
+    },
+    {
+      "period": "2026-12",
+      "views": 15843
     }
   ],
   "yearly": [
@@ -174,7 +178,7 @@
     },
     {
       "period": "2026",
-      "views": 125228
+      "views": 141071
     }
   ]
 }

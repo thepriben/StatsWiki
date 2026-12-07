@@ -4,7 +4,7 @@
   "title": "Roberto_De_Zerbi",
   "description": "Italian association football player and manager",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Roberto_De_Zerbi%2C_2019_%28cropped%29.png?width=64",
-  "total": 1525688,
+  "total": 1535656,
   "monthly": [
     {
       "period": "2022-09",
@@ -77,6 +77,10 @@
     {
       "period": "2026-09",
       "views": 29287
+    },
+    {
+      "period": "2026-12",
+      "views": 9968
     }
   ],
   "yearly": [
@@ -94,7 +98,7 @@
     },
     {
       "period": "2026",
-      "views": 652634
+      "views": 662602
     }
   ]
 }

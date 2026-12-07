@@ -4,7 +4,7 @@
   "title": "Elliot_Page",
   "description": "Canadian actor",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/ElliotPage-byPhilipRomano2.jpg?width=64",
-  "total": 18983984,
+  "total": 18992298,
   "monthly": [
     {
       "period": "2020-12",
@@ -257,6 +257,10 @@
     {
       "period": "2026-11",
       "views": 109598
+    },
+    {
+      "period": "2026-12",
+      "views": 8314
     }
   ],
   "yearly": [
@@ -286,7 +290,7 @@
     },
     {
       "period": "2026",
-      "views": 3067337
+      "views": 3075651
     }
   ]
 }

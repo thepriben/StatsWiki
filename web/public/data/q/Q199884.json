@@ -4,7 +4,7 @@
   "title": "Anna_Paquin",
   "description": "New Zealand actress (born 1982)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/AnnaPaquinToronto2018_%28cropped%29.jpg?width=64",
-  "total": 1039749,
+  "total": 1049524,
   "monthly": [
     {
       "period": "2016-05",
@@ -101,6 +101,10 @@
     {
       "period": "2026-08",
       "views": 64516
+    },
+    {
+      "period": "2026-12",
+      "views": 9775
     }
   ],
   "yearly": [
@@ -142,7 +146,7 @@
     },
     {
       "period": "2026",
-      "views": 98297
+      "views": 108072
     }
   ]
 }

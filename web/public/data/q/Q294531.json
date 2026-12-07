@@ -4,7 +4,7 @@
   "title": "Neil_Diamond",
   "description": "American recording artist; singer-songwriter",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Neil_Diamond_2.jpg?width=64",
-  "total": 3411961,
+  "total": 3422318,
   "monthly": [
     {
       "period": "2016-09",
@@ -189,6 +189,10 @@
     {
       "period": "2026-08",
       "views": 32853
+    },
+    {
+      "period": "2026-12",
+      "views": 10357
     }
   ],
   "yearly": [
@@ -234,7 +238,7 @@
     },
     {
       "period": "2026",
-      "views": 945227
+      "views": 955584
     }
   ]
 }

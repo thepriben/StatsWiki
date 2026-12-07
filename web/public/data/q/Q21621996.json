@@ -4,7 +4,7 @@
   "title": "Christian_McCaffrey",
   "description": "American football player (born 1996)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Christian_McCaffrey_2019.jpg?width=64",
-  "total": 6496450,
+  "total": 6510626,
   "monthly": [
     {
       "period": "2015-11",
@@ -225,6 +225,10 @@
     {
       "period": "2026-11",
       "views": 112085
+    },
+    {
+      "period": "2026-12",
+      "views": 14176
     }
   ],
   "yearly": [
@@ -274,7 +278,7 @@
     },
     {
       "period": "2026",
-      "views": 512559
+      "views": 526735
     }
   ]
 }
