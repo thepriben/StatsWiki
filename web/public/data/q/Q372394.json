@@ -4,7 +4,7 @@
   "title": "Martin_McDonagh",
   "description": "British-Irish filmmaker and playwright",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Martin_McDonagh_2012.jpg?width=64",
-  "total": 1419343,
+  "total": 1427328,
   "monthly": [
     {
       "period": "2018-01",
@@ -85,6 +85,10 @@
     {
       "period": "2026-11",
       "views": 264408
+    },
+    {
+      "period": "2026-12",
+      "views": 7985
     }
   ],
   "yearly": [
@@ -110,7 +114,7 @@
     },
     {
       "period": "2026",
-      "views": 322268
+      "views": 330253
     }
   ]
 }

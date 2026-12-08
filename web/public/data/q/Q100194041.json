@@ -4,17 +4,21 @@
   "title": "Jordan_Firstman",
   "description": "American writer and comedian (born 1991)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Jordan_Firstman_at_the_2026_New_York_Film_Festival_02_%28cropped%29.jpg?width=64",
-  "total": 88487,
+  "total": 102014,
   "monthly": [
     {
       "period": "2026-11",
       "views": 88487
+    },
+    {
+      "period": "2026-12",
+      "views": 13527
     }
   ],
   "yearly": [
     {
       "period": "2026",
-      "views": 88487
+      "views": 102014
     }
   ]
 }

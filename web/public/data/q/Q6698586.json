@@ -4,7 +4,7 @@
   "title": "Lucy_Worsley",
   "description": "British historian, author, curator, and television presenter",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/HayFestival-3068.jpg?width=64",
-  "total": 260605,
+  "total": 274532,
   "monthly": [
     {
       "period": "2016-12",
@@ -49,6 +49,10 @@
     {
       "period": "2026-11",
       "views": 31798
+    },
+    {
+      "period": "2026-12",
+      "views": 13927
     }
   ],
   "yearly": [
@@ -78,7 +82,7 @@
     },
     {
       "period": "2026",
-      "views": 69805
+      "views": 83732
     }
   ]
 }

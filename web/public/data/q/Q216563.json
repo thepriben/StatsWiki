@@ -4,7 +4,7 @@
   "title": "Paul_Anka",
   "description": "Canadian singer and actor",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Paul_Anka_1995.jpg?width=64",
-  "total": 1444600,
+  "total": 1452795,
   "monthly": [
     {
       "period": "2017-01",
@@ -81,6 +81,10 @@
     {
       "period": "2026-06",
       "views": 11760
+    },
+    {
+      "period": "2026-12",
+      "views": 8195
     }
   ],
   "yearly": [
@@ -114,7 +118,7 @@
     },
     {
       "period": "2026",
-      "views": 264146
+      "views": 272341
     }
   ]
 }

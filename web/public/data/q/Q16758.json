@@ -4,7 +4,7 @@
   "title": "Ed_O'Neill",
   "description": "American actor (born 1946)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ed_O%27Neill_at_2015_PaleyFest.jpg?width=64",
-  "total": 829864,
+  "total": 851919,
   "monthly": [
     {
       "period": "2016-06",
@@ -85,6 +85,10 @@
     {
       "period": "2026-08",
       "views": 14081
+    },
+    {
+      "period": "2026-12",
+      "views": 22055
     }
   ],
   "yearly": [
@@ -130,7 +134,7 @@
     },
     {
       "period": "2026",
-      "views": 25186
+      "views": 47241
     }
   ]
 }

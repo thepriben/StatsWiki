@@ -4,7 +4,7 @@
   "title": "Papua_New_Guinea",
   "description": "country in Oceania",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Papua_New_Guinea_map.png?width=64",
-  "total": 989747,
+  "total": 999329,
   "monthly": [
     {
       "period": "2015-07",
@@ -109,6 +109,10 @@
     {
       "period": "2026-09",
       "views": 17766
+    },
+    {
+      "period": "2026-12",
+      "views": 9582
     }
   ],
   "yearly": [
@@ -154,7 +158,7 @@
     },
     {
       "period": "2026",
-      "views": 26551
+      "views": 36133
     }
   ]
 }

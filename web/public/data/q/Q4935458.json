@@ -4,7 +4,7 @@
   "title": "Bobby_Petrino",
   "description": "American football player and coach (born 1961)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Arkansas_Coach_Bobby_Petrino.jpg?width=64",
-  "total": 820894,
+  "total": 837756,
   "monthly": [
     {
       "period": "2015-09",
@@ -85,6 +85,10 @@
     {
       "period": "2026-08",
       "views": 12782
+    },
+    {
+      "period": "2026-12",
+      "views": 16862
     }
   ],
   "yearly": [
@@ -134,7 +138,7 @@
     },
     {
       "period": "2026",
-      "views": 12782
+      "views": 29644
     }
   ]
 }

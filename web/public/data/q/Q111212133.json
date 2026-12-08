@@ -4,7 +4,7 @@
   "title": "Bamboula's_Village",
   "description": "Human zoo in France",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Planete_Sauvage_20180608_087.jpg?width=64",
-  "total": 24531,
+  "total": 52800,
   "monthly": [
     {
       "period": "2026-02",
@@ -13,12 +13,16 @@
     {
       "period": "2026-07",
       "views": 12087
+    },
+    {
+      "period": "2026-12",
+      "views": 28269
     }
   ],
   "yearly": [
     {
       "period": "2026",
-      "views": 24531
+      "views": 52800
     }
   ]
 }

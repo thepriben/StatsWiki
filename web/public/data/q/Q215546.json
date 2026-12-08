@@ -4,7 +4,7 @@
   "title": "Carrie_Underwood",
   "description": "American singer and actor (born 1983)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Carrie_Underwood_in_2012.jpg?width=64",
-  "total": 4299962,
+  "total": 4308155,
   "monthly": [
     {
       "period": "2015-08",
@@ -337,6 +337,10 @@
     {
       "period": "2026-11",
       "views": 31265
+    },
+    {
+      "period": "2026-12",
+      "views": 8193
     }
   ],
   "yearly": [
@@ -386,7 +390,7 @@
     },
     {
       "period": "2026",
-      "views": 211157
+      "views": 219350
     }
   ]
 }

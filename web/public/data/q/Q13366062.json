@@ -4,7 +4,7 @@
   "title": "Jadeveon_Clowney",
   "description": "American football player (born 1993)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Jadeveon_Clowney_%2851372079098%29.jpg?width=64",
-  "total": 715028,
+  "total": 723640,
   "monthly": [
     {
       "period": "2015-08",
@@ -109,6 +109,10 @@
     {
       "period": "2026-08",
       "views": 27748
+    },
+    {
+      "period": "2026-12",
+      "views": 8612
     }
   ],
   "yearly": [
@@ -158,7 +162,7 @@
     },
     {
       "period": "2026",
-      "views": 40999
+      "views": 49611
     }
   ]
 }

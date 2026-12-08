@@ -4,7 +4,7 @@
   "title": "Kaia_Gerber",
   "description": "American model and actress (born 2001)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Kaia_Gerber_at_the_2024_Toronto_International_Film_Festival_01_%28Cropped%29.jpg?width=64",
-  "total": 3063248,
+  "total": 3073136,
   "monthly": [
     {
       "period": "2019-10",
@@ -141,6 +141,10 @@
     {
       "period": "2026-10",
       "views": 71282
+    },
+    {
+      "period": "2026-12",
+      "views": 9888
     }
   ],
   "yearly": [
@@ -174,7 +178,7 @@
     },
     {
       "period": "2026",
-      "views": 1284508
+      "views": 1294396
     }
   ]
 }

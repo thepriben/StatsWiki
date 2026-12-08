@@ -4,7 +4,7 @@
   "title": "Sex_position",
   "description": "position of the body used for sexual activity",
   "image": "",
-  "total": 4660440,
+  "total": 4668654,
   "monthly": [
     {
       "period": "2015-09",
@@ -209,6 +209,10 @@
     {
       "period": "2026-08",
       "views": 15998
+    },
+    {
+      "period": "2026-12",
+      "views": 8214
     }
   ],
   "yearly": [
@@ -250,7 +254,7 @@
     },
     {
       "period": "2026",
-      "views": 212511
+      "views": 220725
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Darnell_Washington",
   "description": "American football player (born 2001)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/DarnellWashington.jpg?width=64",
-  "total": 150199,
+  "total": 167206,
   "monthly": [
     {
       "period": "2023-04",
@@ -25,6 +25,10 @@
     {
       "period": "2026-10",
       "views": 18304
+    },
+    {
+      "period": "2026-12",
+      "views": 17007
     }
   ],
   "yearly": [
@@ -38,7 +42,7 @@
     },
     {
       "period": "2026",
-      "views": 18304
+      "views": 35311
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Storm_Shadow",
   "description": "air-launched cruise missile",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Storm_Shadow_p1220865.jpg?width=64",
-  "total": 1058265,
+  "total": 1071181,
   "monthly": [
     {
       "period": "2018-04",
@@ -57,6 +57,10 @@
     {
       "period": "2026-08",
       "views": 25366
+    },
+    {
+      "period": "2026-12",
+      "views": 12916
     }
   ],
   "yearly": [
@@ -82,7 +86,7 @@
     },
     {
       "period": "2026",
-      "views": 25366
+      "views": 38282
     }
   ]
 }

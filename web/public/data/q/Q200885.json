@@ -4,7 +4,7 @@
   "title": "Yazidis",
   "description": "religious group",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Yezidis_of_Mount_Sinjar.jpg?width=64",
-  "total": 490105,
+  "total": 506572,
   "monthly": [
     {
       "period": "2015-07",
@@ -73,6 +73,10 @@
     {
       "period": "2026-06",
       "views": 52727
+    },
+    {
+      "period": "2026-12",
+      "views": 16467
     }
   ],
   "yearly": [
@@ -106,7 +110,7 @@
     },
     {
       "period": "2026",
-      "views": 52727
+      "views": 69194
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Amit_Bhatia",
   "description": "English businessman and philanthropist",
   "image": "",
-  "total": 56350,
+  "total": 64911,
   "monthly": [
     {
       "period": "2026-07",
@@ -13,12 +13,16 @@
     {
       "period": "2026-08",
       "views": 30622
+    },
+    {
+      "period": "2026-12",
+      "views": 8561
     }
   ],
   "yearly": [
     {
       "period": "2026",
-      "views": 56350
+      "views": 64911
     }
   ]
 }

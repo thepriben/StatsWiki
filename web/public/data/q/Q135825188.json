@@ -4,7 +4,7 @@
   "title": "Fatherland_(2026_film)",
   "description": "2026 film by Paweł Pawlikowski",
   "image": "",
-  "total": 39251,
+  "total": 46759,
   "monthly": [
     {
       "period": "2026-05",
@@ -13,12 +13,16 @@
     {
       "period": "2026-10",
       "views": 17958
+    },
+    {
+      "period": "2026-12",
+      "views": 7508
     }
   ],
   "yearly": [
     {
       "period": "2026",
-      "views": 39251
+      "views": 46759
     }
   ]
 }

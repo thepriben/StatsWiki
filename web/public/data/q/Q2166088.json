@@ -4,7 +4,7 @@
   "title": "Betting_exchange",
   "description": "a marketplace for customers to bet on the outcome of discrete events",
   "image": "",
-  "total": 211984,
+  "total": 223611,
   "monthly": [
     {
       "period": "2025-05",
@@ -17,6 +17,10 @@
     {
       "period": "2026-06",
       "views": 25897
+    },
+    {
+      "period": "2026-12",
+      "views": 11627
     }
   ],
   "yearly": [
@@ -26,7 +30,7 @@
     },
     {
       "period": "2026",
-      "views": 25897
+      "views": 37524
     }
   ]
 }

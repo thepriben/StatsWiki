@@ -4,7 +4,7 @@
   "title": "Shameik_Moore",
   "description": "American actor (born 1995)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Shameik_Moore_Photo_Op_GalaxyCon_Raleigh_2023.jpg?width=64",
-  "total": 733525,
+  "total": 744859,
   "monthly": [
     {
       "period": "2016-08",
@@ -53,6 +53,10 @@
     {
       "period": "2026-08",
       "views": 29563
+    },
+    {
+      "period": "2026-12",
+      "views": 11334
     }
   ],
   "yearly": [
@@ -86,7 +90,7 @@
     },
     {
       "period": "2026",
-      "views": 29563
+      "views": 40897
     }
   ]
 }

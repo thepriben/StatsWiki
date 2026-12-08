@@ -4,7 +4,7 @@
   "title": "Cameron_Heyward",
   "description": "American football player (born 1989)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Cameron_Heyward.JPG?width=64",
-  "total": 261648,
+  "total": 274077,
   "monthly": [
     {
       "period": "2021-11",
@@ -49,6 +49,10 @@
     {
       "period": "2026-11",
       "views": 11050
+    },
+    {
+      "period": "2026-12",
+      "views": 12429
     }
   ],
   "yearly": [
@@ -70,7 +74,7 @@
     },
     {
       "period": "2026",
-      "views": 104254
+      "views": 116683
     }
   ]
 }

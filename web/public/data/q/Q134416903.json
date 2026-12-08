@@ -4,7 +4,7 @@
   "title": "Marshals_(TV_series)",
   "description": "American television series",
   "image": "",
-  "total": 1830277,
+  "total": 1841690,
   "monthly": [
     {
       "period": "2026-01",
@@ -37,12 +37,16 @@
     {
       "period": "2026-11",
       "views": 40761
+    },
+    {
+      "period": "2026-12",
+      "views": 11413
     }
   ],
   "yearly": [
     {
       "period": "2026",
-      "views": 1830277
+      "views": 1841690
     }
   ]
 }

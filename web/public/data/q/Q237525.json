@@ -4,7 +4,7 @@
   "title": "Technological_singularity",
   "description": "hypothetic future event in which artificial intelligence iteratively redesigns itself to rapidly become more intelligent, causing technological and social change beyond prediction",
   "image": "",
-  "total": 62443,
+  "total": 70291,
   "monthly": [
     {
       "period": "2015-12",
@@ -21,6 +21,10 @@
     {
       "period": "2026-09",
       "views": 7870
+    },
+    {
+      "period": "2026-12",
+      "views": 7848
     }
   ],
   "yearly": [
@@ -34,7 +38,7 @@
     },
     {
       "period": "2026",
-      "views": 7870
+      "views": 15718
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "The_Drama_(film)",
   "description": "2026 film directed by Kristoffer Borgli",
   "image": "",
-  "total": 5095990,
+  "total": 5103700,
   "monthly": [
     {
       "period": "2025-12",
@@ -45,6 +45,10 @@
     {
       "period": "2026-11",
       "views": 169662
+    },
+    {
+      "period": "2026-12",
+      "views": 7710
     }
   ],
   "yearly": [
@@ -54,7 +58,7 @@
     },
     {
       "period": "2026",
-      "views": 4930150
+      "views": 4937860
     }
   ]
 }

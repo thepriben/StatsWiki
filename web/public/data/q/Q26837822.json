@@ -4,7 +4,7 @@
   "title": "Harry_McKirdy",
   "description": "English footballer",
   "image": "",
-  "total": 39936,
+  "total": 48484,
   "monthly": [
     {
       "period": "2022-01",
@@ -13,6 +13,10 @@
     {
       "period": "2026-10",
       "views": 23255
+    },
+    {
+      "period": "2026-12",
+      "views": 8548
     }
   ],
   "yearly": [
@@ -22,7 +26,7 @@
     },
     {
       "period": "2026",
-      "views": 23255
+      "views": 31803
     }
   ]
 }

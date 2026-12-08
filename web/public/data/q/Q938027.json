@@ -4,7 +4,7 @@
   "title": "Oleksandr_Usyk",
   "description": "Ukrainian boxer",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Oleksandr_Usyk_at_TIFF_2025.jpg?width=64",
-  "total": 8412425,
+  "total": 8419961,
   "monthly": [
     {
       "period": "2018-07",
@@ -197,6 +197,10 @@
     {
       "period": "2026-10",
       "views": 15840
+    },
+    {
+      "period": "2026-12",
+      "views": 7536
     }
   ],
   "yearly": [
@@ -234,7 +238,7 @@
     },
     {
       "period": "2026",
-      "views": 607266
+      "views": 614802
     }
   ]
 }

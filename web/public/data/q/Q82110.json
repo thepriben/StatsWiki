@@ -4,7 +4,7 @@
   "title": "Steven_Seagal",
   "description": "American actor, martial artist, and film producer",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Steven_Seagal_November_2016.jpg?width=64",
-  "total": 4651501,
+  "total": 4663423,
   "monthly": [
     {
       "period": "2015-07",
@@ -309,6 +309,10 @@
     {
       "period": "2026-08",
       "views": 7699
+    },
+    {
+      "period": "2026-12",
+      "views": 11922
     }
   ],
   "yearly": [
@@ -358,7 +362,7 @@
     },
     {
       "period": "2026",
-      "views": 57913
+      "views": 69835
     }
   ]
 }
