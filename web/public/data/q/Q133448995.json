@@ -4,7 +4,7 @@
   "title": "Shelter_(2026_film)",
   "description": "2026 film directed by Ric Roman Waugh",
   "image": "",
-  "total": 599427,
+  "total": 613312,
   "monthly": [
     {
       "period": "2025-12",
@@ -29,6 +29,10 @@
     {
       "period": "2026-08",
       "views": 60009
+    },
+    {
+      "period": "2026-12",
+      "views": 13885
     }
   ],
   "yearly": [
@@ -38,7 +42,7 @@
     },
     {
       "period": "2026",
-      "views": 578998
+      "views": 592883
     }
   ]
 }

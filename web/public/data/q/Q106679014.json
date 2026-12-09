@@ -4,7 +4,7 @@
   "title": "The_White_Lotus",
   "description": "2021 American television series",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/The-white-lotus-s2-1888x300.png?width=64",
-  "total": 23134195,
+  "total": 23141472,
   "monthly": [
     {
       "period": "2021-07",
@@ -181,6 +181,10 @@
     {
       "period": "2026-09",
       "views": 25128
+    },
+    {
+      "period": "2026-12",
+      "views": 7277
     }
   ],
   "yearly": [
@@ -206,7 +210,7 @@
     },
     {
       "period": "2026",
-      "views": 677057
+      "views": 684334
     }
   ]
 }

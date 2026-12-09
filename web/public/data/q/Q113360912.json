@@ -4,7 +4,7 @@
   "title": "Godzilla_x_Kong:_The_New_Empire",
   "description": "2024 film by Adam Wingard",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Godzilla_x_Kong_%E2%80%93_The_New_Empire_logo.png?width=64",
-  "total": 6253776,
+  "total": 6269310,
   "monthly": [
     {
       "period": "2023-04",
@@ -53,6 +53,10 @@
     {
       "period": "2026-07",
       "views": 67197
+    },
+    {
+      "period": "2026-12",
+      "views": 15534
     }
   ],
   "yearly": [
@@ -66,7 +70,7 @@
     },
     {
       "period": "2026",
-      "views": 67197
+      "views": 82731
     }
   ]
 }

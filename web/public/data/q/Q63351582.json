@@ -4,7 +4,7 @@
   "title": "Andrew_Van_Ginkel",
   "description": "American football player (born 1995)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Andrew_Van_Ginkel_Dolphins-Falcons_OCT2021.png?width=64",
-  "total": 156756,
+  "total": 164227,
   "monthly": [
     {
       "period": "2023-09",
@@ -33,6 +33,10 @@
     {
       "period": "2026-11",
       "views": 12694
+    },
+    {
+      "period": "2026-12",
+      "views": 7471
     }
   ],
   "yearly": [
@@ -50,7 +54,7 @@
     },
     {
       "period": "2026",
-      "views": 12694
+      "views": 20165
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Jack_O'Connell_(actor)",
   "description": "British actor",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Jack_O%27Connell_2025_%284%29.png?width=64",
-  "total": 4020759,
+  "total": 4030543,
   "monthly": [
     {
       "period": "2016-05",
@@ -101,6 +101,10 @@
     {
       "period": "2026-11",
       "views": 58279
+    },
+    {
+      "period": "2026-12",
+      "views": 9784
     }
   ],
   "yearly": [
@@ -130,7 +134,7 @@
     },
     {
       "period": "2026",
-      "views": 1265221
+      "views": 1275005
     }
   ]
 }

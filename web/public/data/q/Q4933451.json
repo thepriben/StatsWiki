@@ -4,7 +4,7 @@
   "title": "Bob_Mortimer",
   "description": "English comedian and actor",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Bob_Mortimer_in_2017.jpg?width=64",
-  "total": 386456,
+  "total": 395010,
   "monthly": [
     {
       "period": "2019-02",
@@ -69,6 +69,10 @@
     {
       "period": "2026-11",
       "views": 13695
+    },
+    {
+      "period": "2026-12",
+      "views": 8554
     }
   ],
   "yearly": [
@@ -98,7 +102,7 @@
     },
     {
       "period": "2026",
-      "views": 80675
+      "views": 89229
     }
   ]
 }

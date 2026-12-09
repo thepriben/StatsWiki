@@ -4,7 +4,7 @@
   "title": "Chloe_Kim",
   "description": "American snowboarder",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Chloe_Kim_PCSFN_Headshot_2023.jpg?width=64",
-  "total": 2141040,
+  "total": 2149121,
   "monthly": [
     {
       "period": "2018-02",
@@ -49,6 +49,10 @@
     {
       "period": "2026-07",
       "views": 30732
+    },
+    {
+      "period": "2026-12",
+      "views": 8081
     }
   ],
   "yearly": [
@@ -70,7 +74,7 @@
     },
     {
       "period": "2026",
-      "views": 838340
+      "views": 846421
     }
   ]
 }

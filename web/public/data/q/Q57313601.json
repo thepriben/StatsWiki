@@ -4,7 +4,7 @@
   "title": "CeeDee_Lamb",
   "description": "American football player (born 1999)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/CeeDee_Lamb.jpg?width=64",
-  "total": 892021,
+  "total": 901879,
   "monthly": [
     {
       "period": "2019-10",
@@ -101,6 +101,10 @@
     {
       "period": "2026-11",
       "views": 15068
+    },
+    {
+      "period": "2026-12",
+      "views": 9858
     }
   ],
   "yearly": [
@@ -134,7 +138,7 @@
     },
     {
       "period": "2026",
-      "views": 109975
+      "views": 119833
     }
   ]
 }

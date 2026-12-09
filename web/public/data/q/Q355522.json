@@ -4,7 +4,7 @@
   "title": "Mitch_McConnell",
   "description": "American politician and lawyer (born 1942)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mitch_McConnell_2016_official_photo_%281%29.jpg?width=64",
-  "total": 14901600,
+  "total": 14908897,
   "monthly": [
     {
       "period": "2016-02",
@@ -321,6 +321,10 @@
     {
       "period": "2026-11",
       "views": 315527
+    },
+    {
+      "period": "2026-12",
+      "views": 7297
     }
   ],
   "yearly": [
@@ -366,7 +370,7 @@
     },
     {
       "period": "2026",
-      "views": 4003853
+      "views": 4011150
     }
   ]
 }

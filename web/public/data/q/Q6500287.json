@@ -4,7 +4,7 @@
   "title": "Lauren_Laverne",
   "description": "English radio DJ, model, television presenter",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Lauren_Laverne_at_the_AIM_independent_music_awards_2019.jpg?width=64",
-  "total": 208331,
+  "total": 222196,
   "monthly": [
     {
       "period": "2019-11",
@@ -37,6 +37,10 @@
     {
       "period": "2026-07",
       "views": 10699
+    },
+    {
+      "period": "2026-12",
+      "views": 13865
     }
   ],
   "yearly": [
@@ -62,7 +66,7 @@
     },
     {
       "period": "2026",
-      "views": 10699
+      "views": 24564
     }
   ]
 }

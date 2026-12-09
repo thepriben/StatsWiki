@@ -4,7 +4,7 @@
   "title": "International_Phonetic_Alphabet",
   "description": "alphabetic system of phonetic notation",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/IPA_in_IPA.svg?width=64",
-  "total": 20074,
+  "total": 27882,
   "monthly": [
     {
       "period": "2024-12",
@@ -13,6 +13,10 @@
     {
       "period": "2026-11",
       "views": 7474
+    },
+    {
+      "period": "2026-12",
+      "views": 7808
     }
   ],
   "yearly": [
@@ -22,7 +26,7 @@
     },
     {
       "period": "2026",
-      "views": 7474
+      "views": 15282
     }
   ]
 }

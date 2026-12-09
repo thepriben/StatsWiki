@@ -4,7 +4,7 @@
   "title": "Cody_Rhodes",
   "description": "American professional wrestler",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Cody_Rhodes%2C_April_2024_%28cropped%29.jpg?width=64",
-  "total": 4737121,
+  "total": 4744460,
   "monthly": [
     {
       "period": "2015-07",
@@ -233,6 +233,10 @@
     {
       "period": "2026-10",
       "views": 63114
+    },
+    {
+      "period": "2026-12",
+      "views": 7339
     }
   ],
   "yearly": [
@@ -282,7 +286,7 @@
     },
     {
       "period": "2026",
-      "views": 323423
+      "views": 330762
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Alan_Jackson",
   "description": "American country singer and songwriter",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Alan_Jackson_1.jpg?width=64",
-  "total": 1329466,
+  "total": 1338121,
   "monthly": [
     {
       "period": "2015-07",
@@ -89,6 +89,10 @@
     {
       "period": "2026-07",
       "views": 49738
+    },
+    {
+      "period": "2026-12",
+      "views": 8655
     }
   ],
   "yearly": [
@@ -130,7 +134,7 @@
     },
     {
       "period": "2026",
-      "views": 235652
+      "views": 244307
     }
   ]
 }

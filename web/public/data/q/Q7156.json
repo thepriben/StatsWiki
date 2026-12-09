@@ -4,7 +4,7 @@
   "title": "FC_Barcelona",
   "description": "football club in Barcelona, Catalonia, Spain",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/FCBarcelona_Camp_Nou_541DSC_0418_%2849954815131%29.jpg?width=64",
-  "total": 39476981,
+  "total": 39488082,
   "monthly": [
     {
       "period": "2015-07",
@@ -545,6 +545,10 @@
     {
       "period": "2026-11",
       "views": 27898
+    },
+    {
+      "period": "2026-12",
+      "views": 11101
     }
   ],
   "yearly": [
@@ -594,7 +598,7 @@
     },
     {
       "period": "2026",
-      "views": 2714693
+      "views": 2725794
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Jimmy_Kimmel",
   "description": "American talk show host and comedian (born 1967)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Jimmy_Kimmel_June_2022.jpg?width=64",
-  "total": 4451886,
+  "total": 4460489,
   "monthly": [
     {
       "period": "2015-07",
@@ -237,6 +237,10 @@
     {
       "period": "2026-11",
       "views": 7930
+    },
+    {
+      "period": "2026-12",
+      "views": 8603
     }
   ],
   "yearly": [
@@ -286,7 +290,7 @@
     },
     {
       "period": "2026",
-      "views": 210069
+      "views": 218672
     }
   ]
 }

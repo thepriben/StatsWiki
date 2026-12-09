@@ -4,7 +4,7 @@
   "title": "Dak_Prescott",
   "description": "American football player (born 1993)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Dak_Prescott_20151105.png?width=64",
-  "total": 6215923,
+  "total": 6235554,
   "monthly": [
     {
       "period": "2016-04",
@@ -229,6 +229,10 @@
     {
       "period": "2026-11",
       "views": 48433
+    },
+    {
+      "period": "2026-12",
+      "views": 19631
     }
   ],
   "yearly": [
@@ -274,7 +278,7 @@
     },
     {
       "period": "2026",
-      "views": 247905
+      "views": 267536
     }
   ]
 }

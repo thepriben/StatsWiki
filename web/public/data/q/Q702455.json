@@ -4,7 +4,7 @@
   "title": "RB_Leipzig",
   "description": "association football club in Leipzig, Saxony, Germany",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/2019-07-12_Fu%C3%9Fball%3B_Freundschaftsspiel_RB_Leipzig_-_FC_Z%C3%BCrich_1DX_0881_by_Stepro_2.png?width=64",
-  "total": 1843199,
+  "total": 1854601,
   "monthly": [
     {
       "period": "2016-08",
@@ -177,6 +177,10 @@
     {
       "period": "2026-06",
       "views": 12194
+    },
+    {
+      "period": "2026-12",
+      "views": 11402
     }
   ],
   "yearly": [
@@ -218,7 +222,7 @@
     },
     {
       "period": "2026",
-      "views": 12194
+      "views": 23596
     }
   ]
 }

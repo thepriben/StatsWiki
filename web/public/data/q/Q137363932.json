@@ -4,17 +4,21 @@
   "title": "The_Game_Awards_2026",
   "description": "annual video game award ceremony",
   "image": "",
-  "total": 40016,
+  "total": 48275,
   "monthly": [
     {
       "period": "2026-11",
       "views": 40016
+    },
+    {
+      "period": "2026-12",
+      "views": 8259
     }
   ],
   "yearly": [
     {
       "period": "2026",
-      "views": 40016
+      "views": 48275
     }
   ]
 }

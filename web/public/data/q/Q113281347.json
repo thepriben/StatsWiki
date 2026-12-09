@@ -1,10 +1,10 @@
 {
   "qid": "Q113281347",
   "label": "Marvel Cinematic Universe Phase Six",
-  "title": "Avengers:_Secret_Wars",
+  "title": "Marvel_Cinematic_Universe:_Phase_Six",
   "description": "group of superhero films and television series",
   "image": "",
-  "total": 4570294,
+  "total": 4001802,
   "monthly": [
     {
       "period": "2022-07",
@@ -40,7 +40,7 @@
     },
     {
       "period": "2024-07",
-      "views": 313293
+      "views": 271963
     },
     {
       "period": "2024-08",
@@ -64,7 +64,7 @@
     },
     {
       "period": "2025-03",
-      "views": 233731
+      "views": 200423
     },
     {
       "period": "2025-04",
@@ -80,7 +80,7 @@
     },
     {
       "period": "2025-07",
-      "views": 480195
+      "views": 467750
     },
     {
       "period": "2025-08",
@@ -108,11 +108,11 @@
     },
     {
       "period": "2026-07",
-      "views": 412148
+      "views": 271668
     },
     {
       "period": "2026-08",
-      "views": 736987
+      "views": 464298
     },
     {
       "period": "2026-10",
@@ -120,11 +120,11 @@
     },
     {
       "period": "2026-11",
-      "views": 171129
+      "views": 163612
     },
     {
       "period": "2026-12",
-      "views": 130309
+      "views": 69586
     }
   ],
   "yearly": [
@@ -138,15 +138,15 @@
     },
     {
       "period": "2024",
-      "views": 479021
+      "views": 437691
     },
     {
       "period": "2025",
-      "views": 2112435
+      "views": 2066682
     },
     {
       "period": "2026",
-      "views": 1642602
+      "views": 1161193
     }
   ]
 }

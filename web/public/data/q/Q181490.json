@@ -4,7 +4,7 @@
   "title": "Teri_Hatcher",
   "description": "American actress",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Teri_Hatcher-_World_of_Color_Premiere_21.jpg?width=64",
-  "total": 883955,
+  "total": 891794,
   "monthly": [
     {
       "period": "2015-12",
@@ -89,6 +89,10 @@
     {
       "period": "2026-11",
       "views": 9242
+    },
+    {
+      "period": "2026-12",
+      "views": 7839
     }
   ],
   "yearly": [
@@ -130,7 +134,7 @@
     },
     {
       "period": "2026",
-      "views": 73114
+      "views": 80953
     }
   ]
 }

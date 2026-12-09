@@ -4,7 +4,7 @@
   "title": "Mike_Macdonald",
   "description": "American football coach",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Seattle_Seahawks_Super_Bowl_LX_parade_-_08_%28Mike_Macdonald_crop%29.jpg?width=64",
-  "total": 1573456,
+  "total": 1581473,
   "monthly": [
     {
       "period": "2024-09",
@@ -57,6 +57,10 @@
     {
       "period": "2026-11",
       "views": 10173
+    },
+    {
+      "period": "2026-12",
+      "views": 8017
     }
   ],
   "yearly": [
@@ -70,7 +74,7 @@
     },
     {
       "period": "2026",
-      "views": 1399221
+      "views": 1407238
     }
   ]
 }

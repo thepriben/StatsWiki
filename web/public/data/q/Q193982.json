@@ -2,9 +2,9 @@
   "qid": "Q193982",
   "label": "Sinéad O'Connor",
   "title": "Sinéad_O'Connor",
-  "description": "Irish singer-songwriter and activist (1966–2023)",
+  "description": "Irish singer-songwriter (1966–2023)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Sinead_O%27Connor_%2814828633401%29_%28cropped%29.jpg?width=64",
-  "total": 15427356,
+  "total": 15467472,
   "monthly": [
     {
       "period": "2015-07",
@@ -241,6 +241,10 @@
     {
       "period": "2026-11",
       "views": 19442
+    },
+    {
+      "period": "2026-12",
+      "views": 40116
     }
   ],
   "yearly": [
@@ -290,7 +294,7 @@
     },
     {
       "period": "2026",
-      "views": 142518
+      "views": 182634
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Jerry_Jones",
   "description": "American businessman and owner of the Dallas Cowboys",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Jerry_Jones_owner_dallas_cowboys_2008.jpg?width=64",
-  "total": 2928499,
+  "total": 2955731,
   "monthly": [
     {
       "period": "2015-09",
@@ -213,6 +213,10 @@
     {
       "period": "2026-11",
       "views": 54301
+    },
+    {
+      "period": "2026-12",
+      "views": 27232
     }
   ],
   "yearly": [
@@ -262,7 +266,7 @@
     },
     {
       "period": "2026",
-      "views": 135213
+      "views": 162445
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Paul_Whitehouse",
   "description": "Welsh comedian, presenter, actor (born 1958)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Paul_Whitehouse_in_2017.jpg?width=64",
-  "total": 410305,
+  "total": 419943,
   "monthly": [
     {
       "period": "2018-06",
@@ -77,6 +77,10 @@
     {
       "period": "2026-11",
       "views": 12615
+    },
+    {
+      "period": "2026-12",
+      "views": 9638
     }
   ],
   "yearly": [
@@ -110,7 +114,7 @@
     },
     {
       "period": "2026",
-      "views": 60361
+      "views": 69999
     }
   ]
 }

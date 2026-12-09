@@ -4,7 +4,7 @@
   "title": "Moon",
   "description": "Earth's only natural satellite",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/FullMoon2010.jpg?width=64",
-  "total": 3663296,
+  "total": 3673070,
   "monthly": [
     {
       "period": "2015-07",
@@ -265,6 +265,10 @@
     {
       "period": "2026-11",
       "views": 201684
+    },
+    {
+      "period": "2026-12",
+      "views": 9774
     }
   ],
   "yearly": [
@@ -314,7 +318,7 @@
     },
     {
       "period": "2026",
-      "views": 587036
+      "views": 596810
     }
   ]
 }

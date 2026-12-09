@@ -4,7 +4,7 @@
   "title": "AEK_Athens_F.C.",
   "description": "Association football team in Greece",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/AEK_FC_1939_Greek_Champions.jpg?width=64",
-  "total": 66733,
+  "total": 76024,
   "monthly": [
     {
       "period": "2018-07",
@@ -25,6 +25,10 @@
     {
       "period": "2026-11",
       "views": 15352
+    },
+    {
+      "period": "2026-12",
+      "views": 9291
     }
   ],
   "yearly": [
@@ -42,7 +46,7 @@
     },
     {
       "period": "2026",
-      "views": 15352
+      "views": 24643
     }
   ]
 }

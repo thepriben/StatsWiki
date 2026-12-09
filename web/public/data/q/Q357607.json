@@ -2,9 +2,9 @@
   "qid": "Q357607",
   "label": "Kit Harington",
   "title": "Kit_Harington",
-  "description": "British actor",
+  "description": "English actor (born 1986)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Kit_harrington_by_sachyn_mital_%28cropped_2%29.jpg?width=64",
-  "total": 10450988,
+  "total": 10468665,
   "monthly": [
     {
       "period": "2015-07",
@@ -237,6 +237,10 @@
     {
       "period": "2026-09",
       "views": 107081
+    },
+    {
+      "period": "2026-12",
+      "views": 17677
     }
   ],
   "yearly": [
@@ -286,7 +290,7 @@
     },
     {
       "period": "2026",
-      "views": 319400
+      "views": 337077
     }
   ]
 }

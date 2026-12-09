@@ -4,7 +4,7 @@
   "title": "Leon_Goretzka",
   "description": "German association football player",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Leon_Goretzka_Ecuador_v_Germany_25_June_2026-159.jpg?width=64",
-  "total": 604967,
+  "total": 616684,
   "monthly": [
     {
       "period": "2017-06",
@@ -61,6 +61,10 @@
     {
       "period": "2026-11",
       "views": 28789
+    },
+    {
+      "period": "2026-12",
+      "views": 11717
     }
   ],
   "yearly": [
@@ -90,7 +94,7 @@
     },
     {
       "period": "2026",
-      "views": 166557
+      "views": 178274
     }
   ]
 }

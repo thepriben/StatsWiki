@@ -4,7 +4,7 @@
   "title": "Murder_of_James_Bulger",
   "description": "murder of James Bulger on 12 February 1993 in England",
   "image": "",
-  "total": 4819035,
+  "total": 4826763,
   "monthly": [
     {
       "period": "2015-08",
@@ -253,6 +253,10 @@
     {
       "period": "2026-11",
       "views": 35928
+    },
+    {
+      "period": "2026-12",
+      "views": 7728
     }
   ],
   "yearly": [
@@ -302,7 +306,7 @@
     },
     {
       "period": "2026",
-      "views": 260296
+      "views": 268024
     }
   ]
 }

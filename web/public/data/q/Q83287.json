@@ -4,7 +4,7 @@
   "title": "Selena_Gomez",
   "description": "American singer and actress (born 1992)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Selena_Gomez_at_the_2024_Toronto_International_Film_Festival_10_%28cropped%29.jpg?width=64",
-  "total": 53418667,
+  "total": 53430154,
   "monthly": [
     {
       "period": "2015-07",
@@ -549,6 +549,10 @@
     {
       "period": "2026-11",
       "views": 61873
+    },
+    {
+      "period": "2026-12",
+      "views": 11487
     }
   ],
   "yearly": [
@@ -598,7 +602,7 @@
     },
     {
       "period": "2026",
-      "views": 618238
+      "views": 629725
     }
   ]
 }

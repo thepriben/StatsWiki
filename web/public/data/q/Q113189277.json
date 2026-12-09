@@ -1,10 +1,10 @@
 {
   "qid": "Q113189277",
-  "label": "New Jeans",
+  "label": "NewJeans",
   "title": "NewJeans",
   "description": "South Korean girl group",
-  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/NewJeans_X_OLENS_1_%28cropped%29.jpg?width=64",
-  "total": 572320,
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/260611_NewJeans.png?width=64",
+  "total": 601206,
   "monthly": [
     {
       "period": "2023-07",
@@ -61,6 +61,10 @@
     {
       "period": "2026-07",
       "views": 17111
+    },
+    {
+      "period": "2026-12",
+      "views": 28886
     }
   ],
   "yearly": [
@@ -78,7 +82,7 @@
     },
     {
       "period": "2026",
-      "views": 17111
+      "views": 45997
     }
   ]
 }

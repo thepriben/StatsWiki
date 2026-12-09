@@ -4,17 +4,29 @@
   "title": "Arteriosclerotic_cardiovascular_disease",
   "description": "animalian disease",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Endothelial_dysfunction_Atherosclerosis.png?width=64",
-  "total": 22692,
+  "total": 57927,
   "monthly": [
+    {
+      "period": "2024-02",
+      "views": 14044
+    },
     {
       "period": "2026-07",
       "views": 22692
+    },
+    {
+      "period": "2026-12",
+      "views": 21191
     }
   ],
   "yearly": [
     {
+      "period": "2024",
+      "views": 14044
+    },
+    {
       "period": "2026",
-      "views": 22692
+      "views": 43883
     }
   ]
 }

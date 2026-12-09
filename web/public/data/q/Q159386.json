@@ -4,7 +4,7 @@
   "title": "Rothschild_family",
   "description": "family descending from Mayer Amschel Rothschild",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Das_Welthaus_Rothschild_OeNB_9819070.png?width=64",
-  "total": 15729832,
+  "total": 15740518,
   "monthly": [
     {
       "period": "2015-07",
@@ -377,6 +377,10 @@
     {
       "period": "2026-06",
       "views": 9651
+    },
+    {
+      "period": "2026-12",
+      "views": 10686
     }
   ],
   "yearly": [
@@ -426,7 +430,7 @@
     },
     {
       "period": "2026",
-      "views": 1193989
+      "views": 1204675
     }
   ]
 }

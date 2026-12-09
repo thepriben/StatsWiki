@@ -4,7 +4,7 @@
   "title": "Atomic_bombings_of_Hiroshima_and_Nagasaki",
   "description": "1945 use of nuclear weapons against Japan in World War II",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Atomic_bombing_of_Japan.jpg?width=64",
-  "total": 26160813,
+  "total": 26168243,
   "monthly": [
     {
       "period": "2015-07",
@@ -489,6 +489,10 @@
     {
       "period": "2026-08",
       "views": 126582
+    },
+    {
+      "period": "2026-12",
+      "views": 7430
     }
   ],
   "yearly": [
@@ -538,7 +542,7 @@
     },
     {
       "period": "2026",
-      "views": 751179
+      "views": 758609
     }
   ]
 }

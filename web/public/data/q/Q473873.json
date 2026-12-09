@@ -1,0 +1,28 @@
+{
+  "qid": "Q473873",
+  "label": "Vevo",
+  "title": "Vevo",
+  "description": "American video hosting service",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Vevo_2016_Logo.svg?width=64",
+  "total": 38333,
+  "monthly": [
+    {
+      "period": "2017-08",
+      "views": 28182
+    },
+    {
+      "period": "2026-12",
+      "views": 10151
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2017",
+      "views": 28182
+    },
+    {
+      "period": "2026",
+      "views": 10151
+    }
+  ]
+}

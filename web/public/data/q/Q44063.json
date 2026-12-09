@@ -4,7 +4,7 @@
   "title": "Reese_Witherspoon",
   "description": "American actress (born 1976)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Reese_Witherspoon_at_TIFF_2014.jpg?width=64",
-  "total": 21908552,
+  "total": 21916593,
   "monthly": [
     {
       "period": "2015-07",
@@ -509,6 +509,10 @@
     {
       "period": "2026-11",
       "views": 8252
+    },
+    {
+      "period": "2026-12",
+      "views": 8041
     }
   ],
   "yearly": [
@@ -558,7 +562,7 @@
     },
     {
       "period": "2026",
-      "views": 501198
+      "views": 509239
     }
   ]
 }

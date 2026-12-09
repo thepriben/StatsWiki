@@ -4,7 +4,7 @@
   "title": "Nazi_Germany",
   "description": "Germany from 1933 to 1945 while under control of the Nazi Party",
   "image": "",
-  "total": 8802767,
+  "total": 8810152,
   "monthly": [
     {
       "period": "2015-10",
@@ -409,6 +409,10 @@
     {
       "period": "2026-09",
       "views": 15523
+    },
+    {
+      "period": "2026-12",
+      "views": 7385
     }
   ],
   "yearly": [
@@ -458,7 +462,7 @@
     },
     {
       "period": "2026",
-      "views": 294620
+      "views": 302005
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Sonic_the_Hedgehog_3_(film)",
   "description": "2024 film directed by Jeff Fowler",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Sonic_the_Hedgehog_3_%28film%29_logo.png?width=64",
-  "total": 6629639,
+  "total": 6637315,
   "monthly": [
     {
       "period": "2023-11",
@@ -61,6 +61,10 @@
     {
       "period": "2026-03",
       "views": 8623
+    },
+    {
+      "period": "2026-12",
+      "views": 7676
     }
   ],
   "yearly": [
@@ -78,7 +82,7 @@
     },
     {
       "period": "2026",
-      "views": 8623
+      "views": 16299
     }
   ]
 }

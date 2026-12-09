@@ -4,7 +4,7 @@
   "title": "Magdeburg",
   "description": "capital city of the German state of Saxony-Anhalt",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Aerial_view_of_Magdeburg.jpg?width=64",
-  "total": 201434,
+  "total": 209018,
   "monthly": [
     {
       "period": "2024-12",
@@ -13,6 +13,10 @@
     {
       "period": "2026-09",
       "views": 22298
+    },
+    {
+      "period": "2026-12",
+      "views": 7584
     }
   ],
   "yearly": [
@@ -22,7 +26,7 @@
     },
     {
       "period": "2026",
-      "views": 22298
+      "views": 29882
     }
   ]
 }

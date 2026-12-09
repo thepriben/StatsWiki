@@ -4,7 +4,7 @@
   "title": "Dimple_Yadav",
   "description": "Indian politician",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Dimple_Yadav.jpg?width=64",
-  "total": 326796,
+  "total": 336688,
   "monthly": [
     {
       "period": "2016-10",
@@ -49,6 +49,10 @@
     {
       "period": "2026-07",
       "views": 20586
+    },
+    {
+      "period": "2026-12",
+      "views": 9892
     }
   ],
   "yearly": [
@@ -74,7 +78,7 @@
     },
     {
       "period": "2026",
-      "views": 34833
+      "views": 44725
     }
   ]
 }

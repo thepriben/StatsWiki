@@ -4,7 +4,7 @@
   "title": "Rob_Ezell",
   "description": "American football player and coach (born 1988)",
   "image": "",
-  "total": 17305,
+  "total": 30920,
   "monthly": [
     {
       "period": "2024-09",
@@ -13,6 +13,10 @@
     {
       "period": "2026-10",
       "views": 8133
+    },
+    {
+      "period": "2026-12",
+      "views": 13615
     }
   ],
   "yearly": [
@@ -22,7 +26,7 @@
     },
     {
       "period": "2026",
-      "views": 8133
+      "views": 21748
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Illuminati",
   "description": "Enlightenment-era secret society founded on 1st May 1776",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Minerval_insignia.png?width=64",
-  "total": 18908056,
+  "total": 18915477,
   "monthly": [
     {
       "period": "2015-07",
@@ -353,6 +353,10 @@
     {
       "period": "2026-10",
       "views": 7734
+    },
+    {
+      "period": "2026-12",
+      "views": 7421
     }
   ],
   "yearly": [
@@ -402,7 +406,7 @@
     },
     {
       "period": "2026",
-      "views": 191181
+      "views": 198602
     }
   ]
 }

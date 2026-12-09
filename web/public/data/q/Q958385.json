@@ -4,7 +4,7 @@
   "title": "Dan_Stevens",
   "description": "British actor",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Dan_Stevens_%2846801499514%29.jpg?width=64",
-  "total": 3481228,
+  "total": 3488487,
   "monthly": [
     {
       "period": "2016-05",
@@ -129,6 +129,10 @@
     {
       "period": "2026-08",
       "views": 7479
+    },
+    {
+      "period": "2026-12",
+      "views": 7259
     }
   ],
   "yearly": [
@@ -170,7 +174,7 @@
     },
     {
       "period": "2026",
-      "views": 21315
+      "views": 28574
     }
   ]
 }
