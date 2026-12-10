@@ -4,7 +4,7 @@
   "title": "Chad_Smith",
   "description": "American drummer",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Red_Hot_Chili_Peppers_-_Rock_am_Ring_2016_-2016156230620_2016-06-04_Rock_am_Ring_-_Sven_-_1D_X_-_0118_-_DV3P9777_mod.jpg?width=64",
-  "total": 1313738,
+  "total": 1321695,
   "monthly": [
     {
       "period": "2016-06",
@@ -89,6 +89,10 @@
     {
       "period": "2026-11",
       "views": 85199
+    },
+    {
+      "period": "2026-12",
+      "views": 7957
     }
   ],
   "yearly": [
@@ -122,7 +126,7 @@
     },
     {
       "period": "2026",
-      "views": 271417
+      "views": 279374
     }
   ]
 }

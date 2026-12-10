@@ -4,7 +4,7 @@
   "title": "Ghana",
   "description": "country in West Africa",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Beach_with_palms_Ghana.jpg?width=64",
-  "total": 1132903,
+  "total": 1140076,
   "monthly": [
     {
       "period": "2017-01",
@@ -117,6 +117,10 @@
     {
       "period": "2026-07",
       "views": 76169
+    },
+    {
+      "period": "2026-12",
+      "views": 7173
     }
   ],
   "yearly": [
@@ -158,7 +162,7 @@
     },
     {
       "period": "2026",
-      "views": 313543
+      "views": 320716
     }
   ]
 }

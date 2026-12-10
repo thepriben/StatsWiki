@@ -4,7 +4,7 @@
   "title": "Rooftop_Koreans",
   "description": "Korean Americans who took up arms to defend businesses during the 1992 Los Angeles riots",
   "image": "",
-  "total": 105965,
+  "total": 115802,
   "monthly": [
     {
       "period": "2025-06",
@@ -13,6 +13,10 @@
     {
       "period": "2026-10",
       "views": 8705
+    },
+    {
+      "period": "2026-12",
+      "views": 9837
     }
   ],
   "yearly": [
@@ -22,7 +26,7 @@
     },
     {
       "period": "2026",
-      "views": 8705
+      "views": 18542
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Canidae",
   "description": "family of mammals",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Familia_Canidae.jpg?width=64",
-  "total": 479173,
+  "total": 499656,
   "monthly": [
     {
       "period": "2017-04",
@@ -41,6 +41,10 @@
     {
       "period": "2026-06",
       "views": 23545
+    },
+    {
+      "period": "2026-12",
+      "views": 20483
     }
   ],
   "yearly": [
@@ -50,7 +54,7 @@
     },
     {
       "period": "2026",
-      "views": 23545
+      "views": 44028
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Joely_Collins",
   "description": "Canadian actress",
   "image": "",
-  "total": 60399,
+  "total": 71482,
   "monthly": [
     {
       "period": "2020-10",
@@ -13,6 +13,10 @@
     {
       "period": "2026-11",
       "views": 22549
+    },
+    {
+      "period": "2026-12",
+      "views": 11083
     }
   ],
   "yearly": [
@@ -22,7 +26,7 @@
     },
     {
       "period": "2026",
-      "views": 22549
+      "views": 33632
     }
   ]
 }

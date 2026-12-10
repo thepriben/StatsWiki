@@ -4,7 +4,7 @@
   "title": "United_Torah_Judaism",
   "description": "Alliance of Agudat Israel and Degel HaTorah, two Israeli Haredi parties, formed in 1992",
   "image": "",
-  "total": 112953,
+  "total": 120249,
   "monthly": [
     {
       "period": "2019-04",
@@ -17,6 +17,10 @@
     {
       "period": "2026-10",
       "views": 84395
+    },
+    {
+      "period": "2026-12",
+      "views": 7296
     }
   ],
   "yearly": [
@@ -26,7 +30,7 @@
     },
     {
       "period": "2026",
-      "views": 84395
+      "views": 91691
     }
   ]
 }

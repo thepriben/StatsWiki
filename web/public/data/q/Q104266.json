@@ -4,7 +4,7 @@
   "title": "Mel_Brooks",
   "description": "American comedian, filmmaker, and actor (born 1926)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/MelBrooksApr10.jpg?width=64",
-  "total": 4498862,
+  "total": 4529590,
   "monthly": [
     {
       "period": "2015-09",
@@ -241,6 +241,10 @@
     {
       "period": "2026-11",
       "views": 8759
+    },
+    {
+      "period": "2026-12",
+      "views": 30728
     }
   ],
   "yearly": [
@@ -290,7 +294,7 @@
     },
     {
       "period": "2026",
-      "views": 1094560
+      "views": 1125288
     }
   ]
 }

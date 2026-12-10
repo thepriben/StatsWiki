@@ -1,0 +1,52 @@
+{
+  "qid": "Q324956",
+  "label": "Conrad Hilton",
+  "title": "Conrad_Hilton",
+  "description": "American hotelier and member of the Hilton family",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Conrad_Hilton.png?width=64",
+  "total": 429061,
+  "monthly": [
+    {
+      "period": "2016-12",
+      "views": 359171
+    },
+    {
+      "period": "2017-05",
+      "views": 15918
+    },
+    {
+      "period": "2019-09",
+      "views": 35847
+    },
+    {
+      "period": "2021-11",
+      "views": 10677
+    },
+    {
+      "period": "2026-12",
+      "views": 7448
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2016",
+      "views": 359171
+    },
+    {
+      "period": "2017",
+      "views": 15918
+    },
+    {
+      "period": "2019",
+      "views": 35847
+    },
+    {
+      "period": "2021",
+      "views": 10677
+    },
+    {
+      "period": "2026",
+      "views": 7448
+    }
+  ]
+}

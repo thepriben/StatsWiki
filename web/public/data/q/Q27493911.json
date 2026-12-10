@@ -4,7 +4,7 @@
   "title": "Amber_Midthunder",
   "description": "American actress",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Amber_Midthunder_at_the_2024_Toronto_International_Film_Festival_%28cropped%29.jpg?width=64",
-  "total": 1733466,
+  "total": 1743622,
   "monthly": [
     {
       "period": "2021-06",
@@ -45,6 +45,10 @@
     {
       "period": "2026-10",
       "views": 257235
+    },
+    {
+      "period": "2026-12",
+      "views": 10156
     }
   ],
   "yearly": [
@@ -66,7 +70,7 @@
     },
     {
       "period": "2026",
-      "views": 266943
+      "views": 277099
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Red_Hot_Chili_Peppers",
   "description": "American rock band",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/RHCP_Live_in_London_26_June_2022.jpg?width=64",
-  "total": 5570731,
+  "total": 5586764,
   "monthly": [
     {
       "period": "2015-12",
@@ -193,6 +193,10 @@
     {
       "period": "2026-11",
       "views": 10955
+    },
+    {
+      "period": "2026-12",
+      "views": 16033
     }
   ],
   "yearly": [
@@ -238,7 +242,7 @@
     },
     {
       "period": "2026",
-      "views": 623166
+      "views": 639199
     }
   ]
 }

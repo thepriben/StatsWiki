@@ -4,7 +4,7 @@
   "title": "Yoko_Ono",
   "description": "Japanese artist and activist based in the United States (born 1933)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Yokoono2.jpg?width=64",
-  "total": 2976177,
+  "total": 2983341,
   "monthly": [
     {
       "period": "2015-07",
@@ -281,6 +281,10 @@
     {
       "period": "2026-09",
       "views": 31134
+    },
+    {
+      "period": "2026-12",
+      "views": 7164
     }
   ],
   "yearly": [
@@ -330,7 +334,7 @@
     },
     {
       "period": "2026",
-      "views": 79361
+      "views": 86525
     }
   ]
 }

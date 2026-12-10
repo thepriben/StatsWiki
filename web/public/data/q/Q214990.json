@@ -4,7 +4,7 @@
   "title": "New_Order_(band)",
   "description": "British band",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/New_Order%2C_Chile_2019_%2839751785423%29.jpg?width=64",
-  "total": 56592,
+  "total": 72761,
   "monthly": [
     {
       "period": "2016-06",
@@ -17,6 +17,10 @@
     {
       "period": "2026-07",
       "views": 15728
+    },
+    {
+      "period": "2026-12",
+      "views": 16169
     }
   ],
   "yearly": [
@@ -26,7 +30,7 @@
     },
     {
       "period": "2026",
-      "views": 27798
+      "views": 43967
     }
   ]
 }

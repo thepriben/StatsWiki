@@ -4,7 +4,7 @@
   "title": "Jeddah_Tower",
   "description": "unfinished skyscraper construction project in Jeddah, Saudi Arabia",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Jeddah_Tower_August_2019_S.Nitzold.jpg?width=64",
-  "total": 343042,
+  "total": 352034,
   "monthly": [
     {
       "period": "2015-12",
@@ -29,6 +29,10 @@
     {
       "period": "2026-10",
       "views": 7936
+    },
+    {
+      "period": "2026-12",
+      "views": 8992
     }
   ],
   "yearly": [
@@ -54,7 +58,7 @@
     },
     {
       "period": "2026",
-      "views": 7936
+      "views": 16928
     }
   ]
 }

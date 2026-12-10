@@ -4,7 +4,7 @@
   "title": "Nancy_Pelosi",
   "description": "American politician (born 1940)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Official_photo_of_Speaker_Nancy_Pelosi_in_2019.jpg?width=64",
-  "total": 23184971,
+  "total": 23222544,
   "monthly": [
     {
       "period": "2015-09",
@@ -369,6 +369,10 @@
     {
       "period": "2026-11",
       "views": 203448
+    },
+    {
+      "period": "2026-12",
+      "views": 37573
     }
   ],
   "yearly": [
@@ -418,7 +422,7 @@
     },
     {
       "period": "2026",
-      "views": 251435
+      "views": 289008
     }
   ]
 }

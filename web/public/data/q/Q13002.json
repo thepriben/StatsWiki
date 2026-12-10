@@ -4,7 +4,7 @@
   "title": "Paul_Gascoigne",
   "description": "English association football player and manager (born 1967)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Paul_Gascoigne_2021.png?width=64",
-  "total": 1169817,
+  "total": 1178461,
   "monthly": [
     {
       "period": "2015-08",
@@ -137,6 +137,10 @@
     {
       "period": "2026-06",
       "views": 8790
+    },
+    {
+      "period": "2026-12",
+      "views": 8644
     }
   ],
   "yearly": [
@@ -186,7 +190,7 @@
     },
     {
       "period": "2026",
-      "views": 8790
+      "views": 17434
     }
   ]
 }

@@ -3,8 +3,8 @@
   "label": "Stephen Wilson Jr.",
   "title": "Stephen_Wilson_Jr.",
   "description": "American rock and country musician",
-  "image": "",
-  "total": 777947,
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/SWJr_15MAR25.jpg?width=64",
+  "total": 797422,
   "monthly": [
     {
       "period": "2025-04",
@@ -29,6 +29,10 @@
     {
       "period": "2026-11",
       "views": 501293
+    },
+    {
+      "period": "2026-12",
+      "views": 19475
     }
   ],
   "yearly": [
@@ -38,7 +42,7 @@
     },
     {
       "period": "2026",
-      "views": 584337
+      "views": 603812
     }
   ]
 }

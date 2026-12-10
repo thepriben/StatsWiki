@@ -4,7 +4,7 @@
   "title": "Joe_Mixon",
   "description": "American football player",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Joe_Mixon_2019.jpg?width=64",
-  "total": 711734,
+  "total": 721767,
   "monthly": [
     {
       "period": "2016-12",
@@ -85,6 +85,10 @@
     {
       "period": "2026-10",
       "views": 38613
+    },
+    {
+      "period": "2026-12",
+      "views": 10033
     }
   ],
   "yearly": [
@@ -126,7 +130,7 @@
     },
     {
       "period": "2026",
-      "views": 38613
+      "views": 48646
     }
   ]
 }

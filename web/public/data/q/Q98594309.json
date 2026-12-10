@@ -2,9 +2,9 @@
   "qid": "Q98594309",
   "label": "Natalie Harp",
   "title": "Natalie_Harp",
-  "description": "American conservative activist",
+  "description": "American political aide to Donald Trump",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Natalie_Harp_WH_2025.jpg?width=64",
-  "total": 2512797,
+  "total": 2540333,
   "monthly": [
     {
       "period": "2024-11",
@@ -41,6 +41,10 @@
     {
       "period": "2026-10",
       "views": 58605
+    },
+    {
+      "period": "2026-12",
+      "views": 27536
     }
   ],
   "yearly": [
@@ -50,7 +54,7 @@
     },
     {
       "period": "2026",
-      "views": 2441782
+      "views": 2469318
     }
   ]
 }
