@@ -4,17 +4,21 @@
   "title": "Devin_Way",
   "description": "American actor",
   "image": "",
-  "total": 8110,
+  "total": 18537,
   "monthly": [
     {
       "period": "2026-09",
       "views": 8110
+    },
+    {
+      "period": "2026-12",
+      "views": 10427
     }
   ],
   "yearly": [
     {
       "period": "2026",
-      "views": 8110
+      "views": 18537
     }
   ]
 }

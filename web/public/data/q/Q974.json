@@ -4,7 +4,7 @@
   "title": "Democratic_Republic_of_the_Congo",
   "description": "country in Central Africa",
   "image": "",
-  "total": 2494283,
+  "total": 2502136,
   "monthly": [
     {
       "period": "2016-08",
@@ -173,6 +173,10 @@
     {
       "period": "2026-08",
       "views": 8582
+    },
+    {
+      "period": "2026-12",
+      "views": 7853
     }
   ],
   "yearly": [
@@ -218,7 +222,7 @@
     },
     {
       "period": "2026",
-      "views": 1296031
+      "views": 1303884
     }
   ]
 }

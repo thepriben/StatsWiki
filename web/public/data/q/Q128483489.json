@@ -4,17 +4,21 @@
   "title": "Cornell_University_pumpkin_prank",
   "description": "1997 prank at Cornell University",
   "image": "",
-  "total": 17461,
+  "total": 31072,
   "monthly": [
     {
       "period": "2026-10",
       "views": 17461
+    },
+    {
+      "period": "2026-12",
+      "views": 13611
     }
   ],
   "yearly": [
     {
       "period": "2026",
-      "views": 17461
+      "views": 31072
     }
   ]
 }

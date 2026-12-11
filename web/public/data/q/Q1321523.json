@@ -1,0 +1,32 @@
+{
+  "qid": "Q1321523",
+  "label": "criticality accident",
+  "title": "Criticality_accident",
+  "description": "uncontrolled nuclear fission chain reaction",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tickling_the_Dragons_Tail.jpg?width=64",
+  "total": 28275,
+  "monthly": [
+    {
+      "period": "2015-08",
+      "views": 11242
+    },
+    {
+      "period": "2026-05",
+      "views": 7665
+    },
+    {
+      "period": "2026-12",
+      "views": 9368
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2015",
+      "views": 11242
+    },
+    {
+      "period": "2026",
+      "views": 17033
+    }
+  ]
+}

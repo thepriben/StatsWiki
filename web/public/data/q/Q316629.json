@@ -4,7 +4,7 @@
   "title": "Alan_Cumming",
   "description": "British actor (born 1965)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/AlanCummingSept2013TIFF.jpg?width=64",
-  "total": 3603238,
+  "total": 3611701,
   "monthly": [
     {
       "period": "2016-07",
@@ -193,6 +193,10 @@
     {
       "period": "2026-11",
       "views": 188252
+    },
+    {
+      "period": "2026-12",
+      "views": 8463
     }
   ],
   "yearly": [
@@ -238,7 +242,7 @@
     },
     {
       "period": "2026",
-      "views": 1574006
+      "views": 1582469
     }
   ]
 }

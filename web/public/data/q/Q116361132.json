@@ -4,7 +4,7 @@
   "title": "Nosferatu_(2024_film)",
   "description": "2024 film directed by Robert Eggers",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Nosferatu_2024_logo.svg?width=64",
-  "total": 10484861,
+  "total": 10494349,
   "monthly": [
     {
       "period": "2024-03",
@@ -97,6 +97,10 @@
     {
       "period": "2026-11",
       "views": 10591
+    },
+    {
+      "period": "2026-12",
+      "views": 9488
     }
   ],
   "yearly": [
@@ -110,7 +114,7 @@
     },
     {
       "period": "2026",
-      "views": 100984
+      "views": 110472
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Garrote",
   "description": "wire loop used for strangulation",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Fomfr_garrote.jpg?width=64",
-  "total": 366564,
+  "total": 374220,
   "monthly": [
     {
       "period": "2016-09",
@@ -53,6 +53,10 @@
     {
       "period": "2026-11",
       "views": 7243
+    },
+    {
+      "period": "2026-12",
+      "views": 7656
     }
   ],
   "yearly": [
@@ -82,7 +86,7 @@
     },
     {
       "period": "2026",
-      "views": 19286
+      "views": 26942
     }
   ]
 }

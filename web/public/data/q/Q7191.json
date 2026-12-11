@@ -4,7 +4,7 @@
   "title": "Nobel_Prize",
   "description": "set of annual international awards, primarily 5 established in 1895 by Alfred Nobel",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Marie_Sk%C5%82odowska-Curie%27s_Nobel_Prize_in_Chemistry_1911.jpg?width=64",
-  "total": 2167077,
+  "total": 2175688,
   "monthly": [
     {
       "period": "2015-10",
@@ -117,6 +117,10 @@
     {
       "period": "2026-10",
       "views": 58234
+    },
+    {
+      "period": "2026-12",
+      "views": 8611
     }
   ],
   "yearly": [
@@ -166,7 +170,7 @@
     },
     {
       "period": "2026",
-      "views": 134320
+      "views": 142931
     }
   ]
 }

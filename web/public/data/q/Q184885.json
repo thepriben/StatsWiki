@@ -4,7 +4,7 @@
   "title": "Kareena_Kapoor",
   "description": "Indian actress (born 1980)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Kareena_Kapoor_Khan_in_2023_%281%29_%28cropped%29.jpg?width=64",
-  "total": 2712530,
+  "total": 2721061,
   "monthly": [
     {
       "period": "2015-07",
@@ -185,6 +185,10 @@
     {
       "period": "2026-11",
       "views": 8543
+    },
+    {
+      "period": "2026-12",
+      "views": 8531
     }
   ],
   "yearly": [
@@ -226,7 +230,7 @@
     },
     {
       "period": "2026",
-      "views": 30046
+      "views": 38577
     }
   ]
 }

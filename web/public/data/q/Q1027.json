@@ -4,7 +4,7 @@
   "title": "Mauritius",
   "description": "island sovereign state off of East Africa in the Indian Ocean",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mauritius_23.08.2009_11-42-31.jpg?width=64",
-  "total": 4313216,
+  "total": 4320764,
   "monthly": [
     {
       "period": "2015-07",
@@ -381,6 +381,10 @@
     {
       "period": "2026-09",
       "views": 10701
+    },
+    {
+      "period": "2026-12",
+      "views": 7548
     }
   ],
   "yearly": [
@@ -430,7 +434,7 @@
     },
     {
       "period": "2026",
-      "views": 326942
+      "views": 334490
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "John_F._Kennedy_Jr.",
   "description": "American attorney and magazine publisher (1960–1999)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/John_Kennedy_Jr_1999.jpg?width=64",
-  "total": 10653093,
+  "total": 10662002,
   "monthly": [
     {
       "period": "2016-07",
@@ -285,6 +285,10 @@
     {
       "period": "2026-11",
       "views": 78513
+    },
+    {
+      "period": "2026-12",
+      "views": 8909
     }
   ],
   "yearly": [
@@ -330,7 +334,7 @@
     },
     {
       "period": "2026",
-      "views": 5786546
+      "views": 5795455
     }
   ]
 }

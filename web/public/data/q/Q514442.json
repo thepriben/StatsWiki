@@ -4,7 +4,7 @@
   "title": "Yisrael_Beiteinu",
   "description": "political party in Israel",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Israel-beytenu-logo.svg?width=64",
-  "total": 168562,
+  "total": 178457,
   "monthly": [
     {
       "period": "2019-04",
@@ -17,6 +17,10 @@
     {
       "period": "2026-10",
       "views": 110132
+    },
+    {
+      "period": "2026-12",
+      "views": 9895
     }
   ],
   "yearly": [
@@ -26,7 +30,7 @@
     },
     {
       "period": "2026",
-      "views": 110132
+      "views": 120027
     }
   ]
 }

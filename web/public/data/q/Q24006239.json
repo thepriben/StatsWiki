@@ -2,9 +2,9 @@
   "qid": "Q24006239",
   "label": "Malik Beasley",
   "title": "Malik_Beasley",
-  "description": "Basketball player at Milwaukee Bucks",
+  "description": "American basketball player (born 1996)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Malik_Beasley_FSU.jpg?width=64",
-  "total": 379360,
+  "total": 400307,
   "monthly": [
     {
       "period": "2016-06",
@@ -57,6 +57,10 @@
     {
       "period": "2026-11",
       "views": 9576
+    },
+    {
+      "period": "2026-12",
+      "views": 20947
     }
   ],
   "yearly": [
@@ -82,7 +86,7 @@
     },
     {
       "period": "2026",
-      "views": 89799
+      "views": 110746
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Saif_Ali_Khan",
   "description": "Indian film actor and producer",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Prime_Minister_of_Bharat_Shri_Narendra_Damodardas_Modi_with_Kareena_Kapoor_%26_Saif_Ali_Khan_%28cropped%29.jpg?width=64",
-  "total": 4488848,
+  "total": 4512029,
   "monthly": [
     {
       "period": "2015-08",
@@ -233,6 +233,10 @@
     {
       "period": "2026-11",
       "views": 20477
+    },
+    {
+      "period": "2026-12",
+      "views": 23181
     }
   ],
   "yearly": [
@@ -282,7 +286,7 @@
     },
     {
       "period": "2026",
-      "views": 73607
+      "views": 96788
     }
   ]
 }

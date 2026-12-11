@@ -4,7 +4,7 @@
   "title": "Kaitlan_Collins",
   "description": "American journalist",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Kaitlan_Collins_2022.png?width=64",
-  "total": 2521165,
+  "total": 2531276,
   "monthly": [
     {
       "period": "2018-07",
@@ -157,6 +157,10 @@
     {
       "period": "2026-11",
       "views": 93982
+    },
+    {
+      "period": "2026-12",
+      "views": 10111
     }
   ],
   "yearly": [
@@ -186,7 +190,7 @@
     },
     {
       "period": "2026",
-      "views": 774807
+      "views": 784918
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Azealia_Banks",
   "description": "American rapper, singer, songwriter, and actress",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/AzealiaBanksBrixt140924_%2874_of_77%29_%2853997797453%29_%28cropped%29.jpg?width=64",
-  "total": 1209757,
+  "total": 1219899,
   "monthly": [
     {
       "period": "2015-09",
@@ -97,6 +97,10 @@
     {
       "period": "2026-09",
       "views": 9989
+    },
+    {
+      "period": "2026-12",
+      "views": 10142
     }
   ],
   "yearly": [
@@ -146,7 +150,7 @@
     },
     {
       "period": "2026",
-      "views": 19934
+      "views": 30076
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Ryan_O'Neal",
   "description": "American actor (1941–2023)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ryan_Oneal_-_1968.jpg?width=64",
-  "total": 1377750,
+  "total": 1384941,
   "monthly": [
     {
       "period": "2018-03",
@@ -101,6 +101,10 @@
     {
       "period": "2026-06",
       "views": 15890
+    },
+    {
+      "period": "2026-12",
+      "views": 7191
     }
   ],
   "yearly": [
@@ -138,7 +142,7 @@
     },
     {
       "period": "2026",
-      "views": 37222
+      "views": 44413
     }
   ]
 }

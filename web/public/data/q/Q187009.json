@@ -4,7 +4,7 @@
   "title": "Likud",
   "description": "Israeli centre-right to right-wing political party",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Likud_Logo.svg?width=64",
-  "total": 440852,
+  "total": 458232,
   "monthly": [
     {
       "period": "2019-04",
@@ -33,6 +33,10 @@
     {
       "period": "2026-10",
       "views": 168979
+    },
+    {
+      "period": "2026-12",
+      "views": 17380
     }
   ],
   "yearly": [
@@ -54,7 +58,7 @@
     },
     {
       "period": "2026",
-      "views": 168979
+      "views": 186359
     }
   ]
 }

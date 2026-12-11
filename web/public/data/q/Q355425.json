@@ -4,7 +4,7 @@
   "title": "Cesar_Chavez",
   "description": "Mexican-American farm worker, labor leader, and civil rights activist (1927–1993)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Cesar_chavez_crop2.jpg?width=64",
-  "total": 2237241,
+  "total": 2250050,
   "monthly": [
     {
       "period": "2016-03",
@@ -85,6 +85,10 @@
     {
       "period": "2026-10",
       "views": 32536
+    },
+    {
+      "period": "2026-12",
+      "views": 12809
     }
   ],
   "yearly": [
@@ -126,7 +130,7 @@
     },
     {
       "period": "2026",
-      "views": 1345557
+      "views": 1358366
     }
   ]
 }

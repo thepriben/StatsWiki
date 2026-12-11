@@ -4,7 +4,7 @@
   "title": "\"Weird_Al\"_Yankovic",
   "description": "American comedy musician (born 1959)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/AlYankovicByKristineSlipson.jpg?width=64",
-  "total": 4030122,
+  "total": 4038864,
   "monthly": [
     {
       "period": "2015-07",
@@ -181,6 +181,10 @@
     {
       "period": "2026-10",
       "views": 7843
+    },
+    {
+      "period": "2026-12",
+      "views": 8742
     }
   ],
   "yearly": [
@@ -230,7 +234,7 @@
     },
     {
       "period": "2026",
-      "views": 76568
+      "views": 85310
     }
   ]
 }

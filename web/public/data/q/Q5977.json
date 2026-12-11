@@ -4,7 +4,7 @@
   "title": "Buddy_Holly",
   "description": "American rock and roll singer (1936–1959)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Buddy_Holly_cropped.JPG?width=64",
-  "total": 1478561,
+  "total": 1486752,
   "monthly": [
     {
       "period": "2015-10",
@@ -169,6 +169,10 @@
     {
       "period": "2026-09",
       "views": 17324
+    },
+    {
+      "period": "2026-12",
+      "views": 8191
     }
   ],
   "yearly": [
@@ -218,7 +222,7 @@
     },
     {
       "period": "2026",
-      "views": 73398
+      "views": 81589
     }
   ]
 }

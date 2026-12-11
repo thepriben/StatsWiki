@@ -4,7 +4,7 @@
   "title": "Oba_Femi",
   "description": "Nigerian professional wrestler",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Oba_Femi_2024_%28cropped%29.jpg?width=64",
-  "total": 893929,
+  "total": 901562,
   "monthly": [
     {
       "period": "2024-01",
@@ -61,6 +61,10 @@
     {
       "period": "2026-11",
       "views": 30699
+    },
+    {
+      "period": "2026-12",
+      "views": 7633
     }
   ],
   "yearly": [
@@ -74,7 +78,7 @@
     },
     {
       "period": "2026",
-      "views": 705126
+      "views": 712759
     }
   ]
 }

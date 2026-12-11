@@ -4,7 +4,7 @@
   "title": "Star_Wars:_Knights_of_the_Old_Republic",
   "description": "video game series",
   "image": "",
-  "total": 128981,
+  "total": 143770,
   "monthly": [
     {
       "period": "2015-12",
@@ -21,6 +21,10 @@
     {
       "period": "2026-10",
       "views": 8994
+    },
+    {
+      "period": "2026-12",
+      "views": 14789
     }
   ],
   "yearly": [
@@ -38,7 +42,7 @@
     },
     {
       "period": "2026",
-      "views": 8994
+      "views": 23783
     }
   ]
 }

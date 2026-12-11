@@ -4,7 +4,7 @@
   "title": "Joint_List",
   "description": "joint list of Hadash, Ta'al and Balad for Knesset elections",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Joint_List_logo_2019.svg?width=64",
-  "total": 287555,
+  "total": 297577,
   "monthly": [
     {
       "period": "2019-09",
@@ -21,6 +21,10 @@
     {
       "period": "2026-10",
       "views": 231298
+    },
+    {
+      "period": "2026-12",
+      "views": 10022
     }
   ],
   "yearly": [
@@ -34,7 +38,7 @@
     },
     {
       "period": "2026",
-      "views": 231298
+      "views": 241320
     }
   ]
 }

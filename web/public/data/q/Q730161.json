@@ -4,7 +4,7 @@
   "title": "Chesney_Hawkes",
   "description": "British singer",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Chesney-Hawkes-200806240230.jpg?width=64",
-  "total": 762788,
+  "total": 772038,
   "monthly": [
     {
       "period": "2015-07",
@@ -77,6 +77,10 @@
     {
       "period": "2026-08",
       "views": 66304
+    },
+    {
+      "period": "2026-12",
+      "views": 9250
     }
   ],
   "yearly": [
@@ -118,7 +122,7 @@
     },
     {
       "period": "2026",
-      "views": 77840
+      "views": 87090
     }
   ]
 }

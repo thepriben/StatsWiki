@@ -4,7 +4,7 @@
   "title": "Mason_Thames",
   "description": "American actor",
   "image": "",
-  "total": 1113552,
+  "total": 1121620,
   "monthly": [
     {
       "period": "2024-11",
@@ -37,6 +37,10 @@
     {
       "period": "2026-11",
       "views": 128714
+    },
+    {
+      "period": "2026-12",
+      "views": 8068
     }
   ],
   "yearly": [
@@ -50,7 +54,7 @@
     },
     {
       "period": "2026",
-      "views": 197396
+      "views": 205464
     }
   ]
 }

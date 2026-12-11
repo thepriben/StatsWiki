@@ -4,7 +4,7 @@
   "title": "Denise_Richards",
   "description": "American actress",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Denise_Richards_%2847364897421%29.jpg?width=64",
-  "total": 4013750,
+  "total": 4023321,
   "monthly": [
     {
       "period": "2015-11",
@@ -245,6 +245,10 @@
     {
       "period": "2026-11",
       "views": 11188
+    },
+    {
+      "period": "2026-12",
+      "views": 9571
     }
   ],
   "yearly": [
@@ -294,7 +298,7 @@
     },
     {
       "period": "2026",
-      "views": 139201
+      "views": 148772
     }
   ]
 }

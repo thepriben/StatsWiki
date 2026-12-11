@@ -4,7 +4,7 @@
   "title": "Saber_Interactive",
   "description": "American video game developer",
   "image": "",
-  "total": 82837,
+  "total": 91415,
   "monthly": [
     {
       "period": "2021-12",
@@ -21,6 +21,10 @@
     {
       "period": "2026-08",
       "views": 24242
+    },
+    {
+      "period": "2026-12",
+      "views": 8578
     }
   ],
   "yearly": [
@@ -34,7 +38,7 @@
     },
     {
       "period": "2026",
-      "views": 57224
+      "views": 65802
     }
   ]
 }

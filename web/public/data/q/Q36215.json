@@ -2,9 +2,9 @@
   "qid": "Q36215",
   "label": "Mark Zuckerberg",
   "title": "Mark_Zuckerberg",
-  "description": "American Internet entrepreneur",
-  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mark_Zuckerberg_F8_2019_Keynote_%2832830578717%29_%28cropped%29.jpg?width=64",
-  "total": 37264560,
+  "description": "American Internet entrepreneur (born 1984)",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mark_Zuckerberg_%282025%29_%28cropped%29.jpg?width=64",
+  "total": 37287539,
   "monthly": [
     {
       "period": "2015-07",
@@ -513,6 +513,10 @@
     {
       "period": "2026-11",
       "views": 39806
+    },
+    {
+      "period": "2026-12",
+      "views": 22979
     }
   ],
   "yearly": [
@@ -562,7 +566,7 @@
     },
     {
       "period": "2026",
-      "views": 431625
+      "views": 454604
     }
   ]
 }

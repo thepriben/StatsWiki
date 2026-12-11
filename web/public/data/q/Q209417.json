@@ -4,7 +4,7 @@
   "title": "Wallis_Simpson",
   "description": "American socialite and wife of the Duke of Windsor (1896-1986)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Duchess_of_Windsor_%281970%29.jpg?width=64",
-  "total": 9157567,
+  "total": 9168184,
   "monthly": [
     {
       "period": "2015-07",
@@ -205,6 +205,10 @@
     {
       "period": "2026-11",
       "views": 16306
+    },
+    {
+      "period": "2026-12",
+      "views": 10617
     }
   ],
   "yearly": [
@@ -250,7 +254,7 @@
     },
     {
       "period": "2026",
-      "views": 30427
+      "views": 41044
     }
   ]
 }

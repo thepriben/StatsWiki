@@ -4,7 +4,7 @@
   "title": "Jessica_Alba",
   "description": "American actress (born 1981)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Jessica_Alba_-_Los_Angeles_Comic_Con_2025.jpg?width=64",
-  "total": 9323126,
+  "total": 9332494,
   "monthly": [
     {
       "period": "2015-07",
@@ -397,6 +397,10 @@
     {
       "period": "2026-11",
       "views": 22476
+    },
+    {
+      "period": "2026-12",
+      "views": 9368
     }
   ],
   "yearly": [
@@ -446,7 +450,7 @@
     },
     {
       "period": "2026",
-      "views": 1083335
+      "views": 1092703
     }
   ]
 }

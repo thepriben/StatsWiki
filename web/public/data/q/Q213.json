@@ -4,7 +4,7 @@
   "title": "Czech_Republic",
   "description": "country in Central Europe",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Czechia_Montage.jpg?width=64",
-  "total": 6758595,
+  "total": 6767127,
   "monthly": [
     {
       "period": "2016-04",
@@ -349,6 +349,10 @@
     {
       "period": "2026-10",
       "views": 20678
+    },
+    {
+      "period": "2026-12",
+      "views": 8532
     }
   ],
   "yearly": [
@@ -394,7 +398,7 @@
     },
     {
       "period": "2026",
-      "views": 1243267
+      "views": 1251799
     }
   ]
 }

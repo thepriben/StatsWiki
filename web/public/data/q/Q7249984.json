@@ -4,7 +4,7 @@
   "title": "Proof_of_work",
   "description": "a system that regulates the formation of blocks on a blockchain",
   "image": "",
-  "total": 18644,
+  "total": 26082,
   "monthly": [
     {
       "period": "2026-10",
@@ -13,12 +13,16 @@
     {
       "period": "2026-11",
       "views": 8073
+    },
+    {
+      "period": "2026-12",
+      "views": 7438
     }
   ],
   "yearly": [
     {
       "period": "2026",
-      "views": 18644
+      "views": 26082
     }
   ]
 }

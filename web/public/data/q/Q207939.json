@@ -4,7 +4,7 @@
   "title": "Alexander_McQueen",
   "description": "British fashion designer (1969–2010)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Alexander_McQueen_by_FashionWirePress.jpg?width=64",
-  "total": 804828,
+  "total": 822725,
   "monthly": [
     {
       "period": "2015-11",
@@ -113,6 +113,10 @@
     {
       "period": "2026-06",
       "views": 17306
+    },
+    {
+      "period": "2026-12",
+      "views": 17897
     }
   ],
   "yearly": [
@@ -150,7 +154,7 @@
     },
     {
       "period": "2026",
-      "views": 17306
+      "views": 35203
     }
   ]
 }
