@@ -4,7 +4,7 @@
   "title": "The_Witcher_3:_Wild_Hunt",
   "description": "2015 action role-playing video game",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Witcher_3_-_Standard_Edition_Unboxing_%28Official_Trailer%29_cover.jpg?width=64",
-  "total": 1104363,
+  "total": 1117706,
   "monthly": [
     {
       "period": "2015-12",
@@ -61,6 +61,10 @@
     {
       "period": "2026-08",
       "views": 10986
+    },
+    {
+      "period": "2026-12",
+      "views": 13343
     }
   ],
   "yearly": [
@@ -98,7 +102,7 @@
     },
     {
       "period": "2026",
-      "views": 23090
+      "views": 36433
     }
   ]
 }

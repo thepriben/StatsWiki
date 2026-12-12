@@ -4,7 +4,7 @@
   "title": "Kate_Hudson",
   "description": "American actress and singer (born 1979)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Kate_Hudson_-_Song_Sung_Blue.jpg?width=64",
-  "total": 18847565,
+  "total": 18860089,
   "monthly": [
     {
       "period": "2015-07",
@@ -473,6 +473,10 @@
     {
       "period": "2026-11",
       "views": 27189
+    },
+    {
+      "period": "2026-12",
+      "views": 12524
     }
   ],
   "yearly": [
@@ -522,7 +526,7 @@
     },
     {
       "period": "2026",
-      "views": 3179739
+      "views": 3192263
     }
   ]
 }

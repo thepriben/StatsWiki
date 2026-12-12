@@ -4,7 +4,7 @@
   "title": "New_England_Patriots",
   "description": "National Football League franchise in Foxborough, Massachusetts",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Patriots-Steelers_2005.jpg?width=64",
-  "total": 8476302,
+  "total": 8485538,
   "monthly": [
     {
       "period": "2015-09",
@@ -249,6 +249,10 @@
     {
       "period": "2026-09",
       "views": 12798
+    },
+    {
+      "period": "2026-12",
+      "views": 9236
     }
   ],
   "yearly": [
@@ -298,7 +302,7 @@
     },
     {
       "period": "2026",
-      "views": 881417
+      "views": 890653
     }
   ]
 }

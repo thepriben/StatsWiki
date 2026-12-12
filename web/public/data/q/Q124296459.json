@@ -4,7 +4,7 @@
   "title": "The_Blood_of_Dawnwalker",
   "description": "2026 video game developed by Rebel Wolves",
   "image": "",
-  "total": 461025,
+  "total": 479968,
   "monthly": [
     {
       "period": "2025-01",
@@ -21,6 +21,10 @@
     {
       "period": "2026-09",
       "views": 356230
+    },
+    {
+      "period": "2026-12",
+      "views": 18943
     }
   ],
   "yearly": [
@@ -30,7 +34,7 @@
     },
     {
       "period": "2026",
-      "views": 385392
+      "views": 404335
     }
   ]
 }

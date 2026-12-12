@@ -4,7 +4,7 @@
   "title": "BioWare",
   "description": "Canadian video game developer",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/BioWare_2018.svg?width=64",
-  "total": 401061,
+  "total": 409457,
   "monthly": [
     {
       "period": "2017-06",
@@ -13,6 +13,10 @@
     {
       "period": "2026-10",
       "views": 388267
+    },
+    {
+      "period": "2026-12",
+      "views": 8396
     }
   ],
   "yearly": [
@@ -22,7 +26,7 @@
     },
     {
       "period": "2026",
-      "views": 388267
+      "views": 396663
     }
   ]
 }

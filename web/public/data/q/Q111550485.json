@@ -4,7 +4,7 @@
   "title": "Kingdom_Hearts_IV",
   "description": "video game developed by Square Enix",
   "image": "",
-  "total": 84351,
+  "total": 97030,
   "monthly": [
     {
       "period": "2026-06",
@@ -13,12 +13,16 @@
     {
       "period": "2026-08",
       "views": 22474
+    },
+    {
+      "period": "2026-12",
+      "views": 12679
     }
   ],
   "yearly": [
     {
       "period": "2026",
-      "views": 84351
+      "views": 97030
     }
   ]
 }

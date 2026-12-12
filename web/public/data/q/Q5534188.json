@@ -4,7 +4,7 @@
   "title": "Geoff_Keighley",
   "description": "Canadian journalist and TV presenter (born 1978)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Geoff_Keighley_Gameslab_2018_%28cropped%29.jpeg?width=64",
-  "total": 181139,
+  "total": 217850,
   "monthly": [
     {
       "period": "2017-12",
@@ -41,6 +41,10 @@
     {
       "period": "2026-06",
       "views": 8105
+    },
+    {
+      "period": "2026-12",
+      "views": 36711
     }
   ],
   "yearly": [
@@ -78,7 +82,7 @@
     },
     {
       "period": "2026",
-      "views": 8105
+      "views": 44816
     }
   ]
 }

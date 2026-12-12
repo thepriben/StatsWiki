@@ -4,7 +4,7 @@
   "title": "Big_Walk",
   "description": "2026 video game",
   "image": "",
-  "total": 100645,
+  "total": 154345,
   "monthly": [
     {
       "period": "2026-08",
@@ -13,12 +13,16 @@
     {
       "period": "2026-11",
       "views": 13364
+    },
+    {
+      "period": "2026-12",
+      "views": 53700
     }
   ],
   "yearly": [
     {
       "period": "2026",
-      "views": 100645
+      "views": 154345
     }
   ]
 }

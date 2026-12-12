@@ -4,7 +4,7 @@
   "title": "Resident_Evil",
   "description": "media franchise",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Resident_Evil_logo.svg?width=64",
-  "total": 3743230,
+  "total": 3753700,
   "monthly": [
     {
       "period": "2015-07",
@@ -129,6 +129,10 @@
     {
       "period": "2026-11",
       "views": 55327
+    },
+    {
+      "period": "2026-12",
+      "views": 10470
     }
   ],
   "yearly": [
@@ -174,7 +178,7 @@
     },
     {
       "period": "2026",
-      "views": 1625264
+      "views": 1635734
     }
   ]
 }

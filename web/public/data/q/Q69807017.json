@@ -4,7 +4,7 @@
   "title": "Justin_Jefferson",
   "description": "American football player (born 1999)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Jefferson_2022.jpg?width=64",
-  "total": 630504,
+  "total": 642109,
   "monthly": [
     {
       "period": "2019-12",
@@ -109,6 +109,10 @@
     {
       "period": "2026-11",
       "views": 31772
+    },
+    {
+      "period": "2026-12",
+      "views": 11605
     }
   ],
   "yearly": [
@@ -142,7 +146,7 @@
     },
     {
       "period": "2026",
-      "views": 53381
+      "views": 64986
     }
   ]
 }

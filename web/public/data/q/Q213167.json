@@ -4,7 +4,7 @@
   "title": "Percy_Jackson_&_the_Olympians",
   "description": "children's fantasy adventure series",
   "image": "",
-  "total": 925374,
+  "total": 934172,
   "monthly": [
     {
       "period": "2015-12",
@@ -45,6 +45,10 @@
     {
       "period": "2026-11",
       "views": 17480
+    },
+    {
+      "period": "2026-12",
+      "views": 8798
     }
   ],
   "yearly": [
@@ -74,7 +78,7 @@
     },
     {
       "period": "2026",
-      "views": 37796
+      "views": 46594
     }
   ]
 }

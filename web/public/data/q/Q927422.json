@@ -4,7 +4,7 @@
   "title": "Spyro",
   "description": "video game series",
   "image": "",
-  "total": 61354,
+  "total": 70068,
   "monthly": [
     {
       "period": "2018-11",
@@ -13,6 +13,10 @@
     {
       "period": "2026-06",
       "views": 29786
+    },
+    {
+      "period": "2026-12",
+      "views": 8714
     }
   ],
   "yearly": [
@@ -22,7 +26,7 @@
     },
     {
       "period": "2026",
-      "views": 29786
+      "views": 38500
     }
   ]
 }

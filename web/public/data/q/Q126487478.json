@@ -4,7 +4,7 @@
   "title": "Weapons_(2025_film)",
   "description": "2025 film directed by Zach Cregger",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Weapons_logo.svg?width=64",
-  "total": 15630414,
+  "total": 15651831,
   "monthly": [
     {
       "period": "2025-04",
@@ -85,6 +85,10 @@
     {
       "period": "2026-11",
       "views": 105902
+    },
+    {
+      "period": "2026-12",
+      "views": 21417
     }
   ],
   "yearly": [
@@ -94,7 +98,7 @@
     },
     {
       "period": "2026",
-      "views": 3885589
+      "views": 3907006
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Idina_Menzel",
   "description": "American actress and singer",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/IdinaMenzel-TodayShow.jpg?width=64",
-  "total": 5304429,
+  "total": 5313009,
   "monthly": [
     {
       "period": "2015-11",
@@ -213,6 +213,10 @@
     {
       "period": "2026-10",
       "views": 11451
+    },
+    {
+      "period": "2026-12",
+      "views": 8580
     }
   ],
   "yearly": [
@@ -262,7 +266,7 @@
     },
     {
       "period": "2026",
-      "views": 24016
+      "views": 32596
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Mariska_Hargitay",
   "description": "American actress (born 1964)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mariska_Hargitay_Woodstock_Film_Festival.jpg?width=64",
-  "total": 9325928,
+  "total": 9334307,
   "monthly": [
     {
       "period": "2015-08",
@@ -433,6 +433,10 @@
     {
       "period": "2026-11",
       "views": 27487
+    },
+    {
+      "period": "2026-12",
+      "views": 8379
     }
   ],
   "yearly": [
@@ -482,7 +486,7 @@
     },
     {
       "period": "2026",
-      "views": 1557927
+      "views": 1566306
     }
   ]
 }

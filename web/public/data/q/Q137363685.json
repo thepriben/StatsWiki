@@ -4,7 +4,7 @@
   "title": "Tomb_Raider:_Legacy_of_Atlantis",
   "description": "2027 video game remake developed by Crystal Dynamics and Flying Wild Hog",
   "image": "",
-  "total": 83302,
+  "total": 93455,
   "monthly": [
     {
       "period": "2025-12",
@@ -13,6 +13,10 @@
     {
       "period": "2026-06",
       "views": 50888
+    },
+    {
+      "period": "2026-12",
+      "views": 10153
     }
   ],
   "yearly": [
@@ -22,7 +26,7 @@
     },
     {
       "period": "2026",
-      "views": 50888
+      "views": 61041
     }
   ]
 }

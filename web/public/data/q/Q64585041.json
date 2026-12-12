@@ -4,7 +4,7 @@
   "title": "Tommy_Fury",
   "description": "British professional boxer and reality television personality",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tommy_Fury_at_the_National_Television_Awards_%28cropped%29.jpg?width=64",
-  "total": 5980864,
+  "total": 5991448,
   "monthly": [
     {
       "period": "2019-12",
@@ -173,6 +173,10 @@
     {
       "period": "2026-06",
       "views": 74523
+    },
+    {
+      "period": "2026-12",
+      "views": 10584
     }
   ],
   "yearly": [
@@ -206,7 +210,7 @@
     },
     {
       "period": "2026",
-      "views": 253517
+      "views": 264101
     }
   ]
 }

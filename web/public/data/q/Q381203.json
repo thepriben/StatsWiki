@@ -4,7 +4,7 @@
   "title": "Ted_Danson",
   "description": "American actor (born 1947)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ted_Danson_2008_number_2.jpg?width=64",
-  "total": 3292255,
+  "total": 3303123,
   "monthly": [
     {
       "period": "2015-10",
@@ -169,6 +169,10 @@
     {
       "period": "2026-08",
       "views": 17835
+    },
+    {
+      "period": "2026-12",
+      "views": 10868
     }
   ],
   "yearly": [
@@ -218,7 +222,7 @@
     },
     {
       "period": "2026",
-      "views": 176978
+      "views": 187846
     }
   ]
 }

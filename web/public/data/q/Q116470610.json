@@ -4,7 +4,7 @@
   "title": "Longlegs",
   "description": "2024 film directed by Oz Perkins",
   "image": "",
-  "total": 6418118,
+  "total": 6427360,
   "monthly": [
     {
       "period": "2024-01",
@@ -69,6 +69,10 @@
     {
       "period": "2026-10",
       "views": 11967
+    },
+    {
+      "period": "2026-12",
+      "views": 9242
     }
   ],
   "yearly": [
@@ -82,7 +86,7 @@
     },
     {
       "period": "2026",
-      "views": 11967
+      "views": 21209
     }
   ]
 }

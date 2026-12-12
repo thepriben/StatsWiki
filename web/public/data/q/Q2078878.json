@@ -4,7 +4,7 @@
   "title": "List_of_oldest_living_people",
   "description": "Wikimedia list of persons by citizenship",
   "image": "",
-  "total": 160683,
+  "total": 173087,
   "monthly": [
     {
       "period": "2016-05",
@@ -37,6 +37,10 @@
     {
       "period": "2026-08",
       "views": 9299
+    },
+    {
+      "period": "2026-12",
+      "views": 12404
     }
   ],
   "yearly": [
@@ -62,7 +66,7 @@
     },
     {
       "period": "2026",
-      "views": 9299
+      "views": 21703
     }
   ]
 }

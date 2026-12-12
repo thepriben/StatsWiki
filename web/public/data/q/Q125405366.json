@@ -4,17 +4,21 @@
   "title": "Persona_6",
   "description": "video game developed by Atlus and P-Studio",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Persona_6.png?width=64",
-  "total": 8651,
+  "total": 17272,
   "monthly": [
     {
       "period": "2026-09",
       "views": 8651
+    },
+    {
+      "period": "2026-12",
+      "views": 8621
     }
   ],
   "yearly": [
     {
       "period": "2026",
-      "views": 8651
+      "views": 17272
     }
   ]
 }

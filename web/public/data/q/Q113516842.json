@@ -4,17 +4,21 @@
   "title": "National_Unity_(Israel)",
   "description": "Israeli centrist list in the elections to the 25th Knesset",
   "image": "",
-  "total": 27830,
+  "total": 36630,
   "monthly": [
     {
       "period": "2026-10",
       "views": 27830
+    },
+    {
+      "period": "2026-12",
+      "views": 8800
     }
   ],
   "yearly": [
     {
       "period": "2026",
-      "views": 27830
+      "views": 36630
     }
   ]
 }

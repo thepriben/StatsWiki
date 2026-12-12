@@ -4,17 +4,21 @@
   "title": "Exodus_(2027_video_game)",
   "description": "2027 video game developed by Archetype Entertainment",
   "image": "",
-  "total": 19767,
+  "total": 39597,
   "monthly": [
     {
       "period": "2026-10",
       "views": 19767
+    },
+    {
+      "period": "2026-12",
+      "views": 19830
     }
   ],
   "yearly": [
     {
       "period": "2026",
-      "views": 19767
+      "views": 39597
     }
   ]
 }

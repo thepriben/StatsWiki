@@ -4,7 +4,7 @@
   "title": "Lady_Gaga",
   "description": "American singer-songwriter and actress (born 1986)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Lady_Gaga_at_Oscars_2016.jpg?width=64",
-  "total": 63951209,
+  "total": 63980691,
   "monthly": [
     {
       "period": "2015-07",
@@ -549,6 +549,10 @@
     {
       "period": "2026-11",
       "views": 8317
+    },
+    {
+      "period": "2026-12",
+      "views": 29482
     }
   ],
   "yearly": [
@@ -598,7 +602,7 @@
     },
     {
       "period": "2026",
-      "views": 2287069
+      "views": 2316551
     }
   ]
 }

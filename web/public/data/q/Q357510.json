@@ -4,7 +4,7 @@
   "title": "Mark_Kelly",
   "description": "American politician, astronaut, and naval officer (born 1964)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mark_E._Kelly_2001.jpg?width=64",
-  "total": 3618815,
+  "total": 3626851,
   "monthly": [
     {
       "period": "2016-03",
@@ -113,6 +113,10 @@
     {
       "period": "2026-11",
       "views": 35917
+    },
+    {
+      "period": "2026-12",
+      "views": 8036
     }
   ],
   "yearly": [
@@ -154,7 +158,7 @@
     },
     {
       "period": "2026",
-      "views": 361071
+      "views": 369107
     }
   ]
 }

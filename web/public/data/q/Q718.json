@@ -1,0 +1,76 @@
+{
+  "qid": "Q718",
+  "label": "chess",
+  "title": "Chess",
+  "description": "strategy board game",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Opening_chess_position_from_black_side.jpg?width=64",
+  "total": 808533,
+  "monthly": [
+    {
+      "period": "2018-07",
+      "views": 9758
+    },
+    {
+      "period": "2020-08",
+      "views": 15328
+    },
+    {
+      "period": "2020-10",
+      "views": 60271
+    },
+    {
+      "period": "2020-11",
+      "views": 363875
+    },
+    {
+      "period": "2020-12",
+      "views": 104110
+    },
+    {
+      "period": "2023-08",
+      "views": 24206
+    },
+    {
+      "period": "2024-04",
+      "views": 49529
+    },
+    {
+      "period": "2024-05",
+      "views": 29345
+    },
+    {
+      "period": "2024-11",
+      "views": 92126
+    },
+    {
+      "period": "2024-12",
+      "views": 52222
+    },
+    {
+      "period": "2026-12",
+      "views": 7763
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2018",
+      "views": 9758
+    },
+    {
+      "period": "2020",
+      "views": 543584
+    },
+    {
+      "period": "2023",
+      "views": 24206
+    },
+    {
+      "period": "2024",
+      "views": 223222
+    },
+    {
+      "period": "2026",
+      "views": 7763
+    }
+  ]
+}

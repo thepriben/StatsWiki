@@ -1,0 +1,48 @@
+{
+  "qid": "Q184785",
+  "label": "Anne Rice",
+  "title": "Anne_Rice",
+  "description": "American author (1941–2021)",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Anne_Rice.jpg?width=64",
+  "total": 497858,
+  "monthly": [
+    {
+      "period": "2021-12",
+      "views": 437632
+    },
+    {
+      "period": "2022-10",
+      "views": 11675
+    },
+    {
+      "period": "2025-05",
+      "views": 20157
+    },
+    {
+      "period": "2025-10",
+      "views": 19903
+    },
+    {
+      "period": "2026-12",
+      "views": 8491
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2021",
+      "views": 437632
+    },
+    {
+      "period": "2022",
+      "views": 11675
+    },
+    {
+      "period": "2025",
+      "views": 40060
+    },
+    {
+      "period": "2026",
+      "views": 8491
+    }
+  ]
+}

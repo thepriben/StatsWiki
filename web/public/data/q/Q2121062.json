@@ -4,7 +4,7 @@
   "title": "The_Weeknd",
   "description": "Canadian singer and songwriter (born 1990)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Weeknd_Portrait_by_Brian_Ziff.jpg?width=64",
-  "total": 28975123,
+  "total": 28986570,
   "monthly": [
     {
       "period": "2015-07",
@@ -417,6 +417,10 @@
     {
       "period": "2026-11",
       "views": 35793
+    },
+    {
+      "period": "2026-12",
+      "views": 11447
     }
   ],
   "yearly": [
@@ -466,7 +470,7 @@
     },
     {
       "period": "2026",
-      "views": 127950
+      "views": 139397
     }
   ]
 }

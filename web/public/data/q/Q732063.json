@@ -4,7 +4,7 @@
   "title": "Cheers",
   "description": "American television sitcom (1982–1993)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Bar_sign_for_Cheers_%28Boston%2C_MA_-_2005%29.jpg?width=64",
-  "total": 321241,
+  "total": 331265,
   "monthly": [
     {
       "period": "2015-07",
@@ -29,6 +29,10 @@
     {
       "period": "2026-09",
       "views": 11520
+    },
+    {
+      "period": "2026-12",
+      "views": 10024
     }
   ],
   "yearly": [
@@ -54,7 +58,7 @@
     },
     {
       "period": "2026",
-      "views": 11520
+      "views": 21544
     }
   ]
 }

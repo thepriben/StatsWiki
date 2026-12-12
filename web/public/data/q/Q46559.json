@@ -4,7 +4,7 @@
   "title": "Otzma_Yehudit",
   "description": "Right-wing religious Zionist party in Israel",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Otzma_Yehudit_2021_logo.svg?width=64",
-  "total": 144822,
+  "total": 154661,
   "monthly": [
     {
       "period": "2022-11",
@@ -17,6 +17,10 @@
     {
       "period": "2026-10",
       "views": 122185
+    },
+    {
+      "period": "2026-12",
+      "views": 9839
     }
   ],
   "yearly": [
@@ -30,7 +34,7 @@
     },
     {
       "period": "2026",
-      "views": 122185
+      "views": 132024
     }
   ]
 }

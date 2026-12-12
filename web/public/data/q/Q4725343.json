@@ -4,7 +4,7 @@
   "title": "Alia_Bhatt",
   "description": "British actress",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Alia_Bhatt_attends_at_the_2026_Cannes_Film_Festival_%28cropped%29_%28cropped%29.jpg?width=64",
-  "total": 38000356,
+  "total": 38008053,
   "monthly": [
     {
       "period": "2015-07",
@@ -413,6 +413,10 @@
     {
       "period": "2026-07",
       "views": 32343
+    },
+    {
+      "period": "2026-12",
+      "views": 7697
     }
   ],
   "yearly": [
@@ -462,7 +466,7 @@
     },
     {
       "period": "2026",
-      "views": 43345
+      "views": 51042
     }
   ]
 }

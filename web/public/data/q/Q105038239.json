@@ -4,7 +4,7 @@
   "title": "It_Takes_Two_(video_game)",
   "description": "2021 action-adventure video game developed by Hazelight Studios",
   "image": "",
-  "total": 402117,
+  "total": 426949,
   "monthly": [
     {
       "period": "2021-03",
@@ -33,6 +33,10 @@
     {
       "period": "2026-06",
       "views": 8901
+    },
+    {
+      "period": "2026-12",
+      "views": 24832
     }
   ],
   "yearly": [
@@ -54,7 +58,7 @@
     },
     {
       "period": "2026",
-      "views": 8901
+      "views": 33733
     }
   ]
 }

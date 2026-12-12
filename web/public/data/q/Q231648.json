@@ -4,7 +4,7 @@
   "title": "Gabrielle_Union",
   "description": "American actress, singer and model",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/GabrielleUnionMay10.jpg?width=64",
-  "total": 4567118,
+  "total": 4581006,
   "monthly": [
     {
       "period": "2015-10",
@@ -205,6 +205,10 @@
     {
       "period": "2026-10",
       "views": 11926
+    },
+    {
+      "period": "2026-12",
+      "views": 13888
     }
   ],
   "yearly": [
@@ -250,7 +254,7 @@
     },
     {
       "period": "2026",
-      "views": 11926
+      "views": 25814
     }
   ]
 }

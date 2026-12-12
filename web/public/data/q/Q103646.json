@@ -4,7 +4,7 @@
   "title": "Ron_Howard",
   "description": "American film director, producer, and actor",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ron_Howard_at_the_2024_Toronto_International_Film_Festival_05_%28cropped%29.jpg?width=64",
-  "total": 5033397,
+  "total": 5041273,
   "monthly": [
     {
       "period": "2015-07",
@@ -341,6 +341,10 @@
     {
       "period": "2026-11",
       "views": 8286
+    },
+    {
+      "period": "2026-12",
+      "views": 7876
     }
   ],
   "yearly": [
@@ -390,7 +394,7 @@
     },
     {
       "period": "2026",
-      "views": 53590
+      "views": 61466
     }
   ]
 }

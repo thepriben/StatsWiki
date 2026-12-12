@@ -4,7 +4,7 @@
   "title": "Kevin_O'Connell",
   "description": "American football player and coach (born 1985)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Kevin_O%27Connell_2019_%28cropped%29.jpg?width=64",
-  "total": 1039428,
+  "total": 1055667,
   "monthly": [
     {
       "period": "2022-02",
@@ -89,6 +89,10 @@
     {
       "period": "2026-11",
       "views": 42100
+    },
+    {
+      "period": "2026-12",
+      "views": 16239
     }
   ],
   "yearly": [
@@ -110,7 +114,7 @@
     },
     {
       "period": "2026",
-      "views": 42100
+      "views": 58339
     }
   ]
 }

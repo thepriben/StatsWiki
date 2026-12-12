@@ -4,7 +4,7 @@
   "title": "Yesh_Atid",
   "description": "Israeli political party",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/YeshAtidLogo.svg?width=64",
-  "total": 188021,
+  "total": 197041,
   "monthly": [
     {
       "period": "2021-03",
@@ -25,6 +25,10 @@
     {
       "period": "2026-10",
       "views": 52700
+    },
+    {
+      "period": "2026-12",
+      "views": 9020
     }
   ],
   "yearly": [
@@ -38,7 +42,7 @@
     },
     {
       "period": "2026",
-      "views": 52700
+      "views": 61720
     }
   ]
 }

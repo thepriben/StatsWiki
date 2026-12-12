@@ -4,7 +4,7 @@
   "title": "Charlotte_Church",
   "description": "Welsh singer, songwriter, actress and presenter (born 1986)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Charlotte_Church_by_Law_Keven.jpg?width=64",
-  "total": 1006557,
+  "total": 1016142,
   "monthly": [
     {
       "period": "2015-10",
@@ -97,6 +97,10 @@
     {
       "period": "2026-11",
       "views": 8527
+    },
+    {
+      "period": "2026-12",
+      "views": 9585
     }
   ],
   "yearly": [
@@ -142,7 +146,7 @@
     },
     {
       "period": "2026",
-      "views": 19165
+      "views": 28750
     }
   ]
 }

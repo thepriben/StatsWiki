@@ -4,7 +4,7 @@
   "title": "Brenda_Lee",
   "description": "American singer and recording artist (born 1944)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Brenda_Lee_1977.JPG?width=64",
-  "total": 1103545,
+  "total": 1111957,
   "monthly": [
     {
       "period": "2015-12",
@@ -45,6 +45,10 @@
     {
       "period": "2026-11",
       "views": 19666
+    },
+    {
+      "period": "2026-12",
+      "views": 8412
     }
   ],
   "yearly": [
@@ -78,7 +82,7 @@
     },
     {
       "period": "2026",
-      "views": 19666
+      "views": 28078
     }
   ]
 }

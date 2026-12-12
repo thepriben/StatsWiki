@@ -4,7 +4,7 @@
   "title": "Hugo_Lloris",
   "description": "French footballer (born 1986)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Lloris_2018_%28cropped%29.jpg?width=64",
-  "total": 1474428,
+  "total": 1484352,
   "monthly": [
     {
       "period": "2016-06",
@@ -89,6 +89,10 @@
     {
       "period": "2026-07",
       "views": 8622
+    },
+    {
+      "period": "2026-12",
+      "views": 9924
     }
   ],
   "yearly": [
@@ -126,7 +130,7 @@
     },
     {
       "period": "2026",
-      "views": 27564
+      "views": 37488
     }
   ]
 }

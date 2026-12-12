@@ -4,7 +4,7 @@
   "title": "Justice_(band)",
   "description": "French electronic music band",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Justice.png?width=64",
-  "total": 73232,
+  "total": 101871,
   "monthly": [
     {
       "period": "2026-10",
@@ -13,12 +13,16 @@
     {
       "period": "2026-11",
       "views": 63588
+    },
+    {
+      "period": "2026-12",
+      "views": 28639
     }
   ],
   "yearly": [
     {
       "period": "2026",
-      "views": 73232
+      "views": 101871
     }
   ]
 }

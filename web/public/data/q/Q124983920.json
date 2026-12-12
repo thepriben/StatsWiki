@@ -4,7 +4,7 @@
   "title": "Resident_Evil_Requiem",
   "description": "2026 video game developed by Capcom",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Resident_Evil_Requiem_gameplay.jpg?width=64",
-  "total": 2175720,
+  "total": 2189238,
   "monthly": [
     {
       "period": "2025-06",
@@ -45,6 +45,10 @@
     {
       "period": "2026-09",
       "views": 34080
+    },
+    {
+      "period": "2026-12",
+      "views": 13518
     }
   ],
   "yearly": [
@@ -54,7 +58,7 @@
     },
     {
       "period": "2026",
-      "views": 1934334
+      "views": 1947852
     }
   ]
 }

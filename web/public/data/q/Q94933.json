@@ -4,7 +4,7 @@
   "title": "Take-Two_Interactive",
   "description": "American publisher, developer and distributor of video games",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/44th_St_6th_Av_td_26_-_1133_Avenue_of_the_Americas.jpg?width=64",
-  "total": 357093,
+  "total": 365180,
   "monthly": [
     {
       "period": "2017-06",
@@ -37,6 +37,10 @@
     {
       "period": "2026-11",
       "views": 224235
+    },
+    {
+      "period": "2026-12",
+      "views": 8087
     }
   ],
   "yearly": [
@@ -66,7 +70,7 @@
     },
     {
       "period": "2026",
-      "views": 232784
+      "views": 240871
     }
   ]
 }

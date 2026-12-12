@@ -4,7 +4,7 @@
   "title": "Tyne_Daly",
   "description": "American actress",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tyne_Daly_at_the_2009_Tribeca_Film_Festival.jpg?width=64",
-  "total": 196125,
+  "total": 213265,
   "monthly": [
     {
       "period": "2016-06",
@@ -57,6 +57,10 @@
     {
       "period": "2026-10",
       "views": 30130
+    },
+    {
+      "period": "2026-12",
+      "views": 17140
     }
   ],
   "yearly": [
@@ -94,7 +98,7 @@
     },
     {
       "period": "2026",
-      "views": 30130
+      "views": 47270
     }
   ]
 }

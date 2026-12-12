@@ -4,7 +4,7 @@
   "title": "Crossed_(comics)",
   "description": "comic",
   "image": "",
-  "total": 138746,
+  "total": 147545,
   "monthly": [
     {
       "period": "2026-04",
@@ -17,12 +17,16 @@
     {
       "period": "2026-10",
       "views": 121216
+    },
+    {
+      "period": "2026-12",
+      "views": 8799
     }
   ],
   "yearly": [
     {
       "period": "2026",
-      "views": 138746
+      "views": 147545
     }
   ]
 }
