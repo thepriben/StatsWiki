@@ -2,9 +2,9 @@
   "qid": "Q4761262",
   "label": "Andy Ruiz Jr.",
   "title": "Andy_Ruiz_Jr.",
-  "description": "Mexican-American boxer",
+  "description": "American boxer",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Andy_Ruiz_Jr.png?width=64",
-  "total": 3383347,
+  "total": 3406138,
   "monthly": [
     {
       "period": "2019-04",
@@ -97,6 +97,10 @@
     {
       "period": "2026-09",
       "views": 98789
+    },
+    {
+      "period": "2026-12",
+      "views": 22791
     }
   ],
   "yearly": [
@@ -130,7 +134,7 @@
     },
     {
       "period": "2026",
-      "views": 98789
+      "views": 121580
     }
   ]
 }

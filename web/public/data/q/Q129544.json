@@ -1,0 +1,52 @@
+{
+  "qid": "Q129544",
+  "label": "dugong",
+  "title": "Dugong",
+  "description": "species of mammal",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Dugong_Marsa_Alam.jpg?width=64",
+  "total": 152059,
+  "monthly": [
+    {
+      "period": "2017-09",
+      "views": 11320
+    },
+    {
+      "period": "2018-02",
+      "views": 16020
+    },
+    {
+      "period": "2019-08",
+      "views": 61089
+    },
+    {
+      "period": "2022-08",
+      "views": 54978
+    },
+    {
+      "period": "2026-12",
+      "views": 8652
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2017",
+      "views": 11320
+    },
+    {
+      "period": "2018",
+      "views": 16020
+    },
+    {
+      "period": "2019",
+      "views": 61089
+    },
+    {
+      "period": "2022",
+      "views": 54978
+    },
+    {
+      "period": "2026",
+      "views": 8652
+    }
+  ]
+}

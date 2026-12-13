@@ -4,7 +4,7 @@
   "title": "Joe_Joyce_(boxer)",
   "description": "English professional boxer",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Joe_Joyce_Rio_2016.jpg?width=64",
-  "total": 1434769,
+  "total": 1448727,
   "monthly": [
     {
       "period": "2016-08",
@@ -105,6 +105,10 @@
     {
       "period": "2026-10",
       "views": 10113
+    },
+    {
+      "period": "2026-12",
+      "views": 13958
     }
   ],
   "yearly": [
@@ -150,7 +154,7 @@
     },
     {
       "period": "2026",
-      "views": 10113
+      "views": 24071
     }
   ]
 }

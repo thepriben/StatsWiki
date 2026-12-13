@@ -4,7 +4,7 @@
   "title": "Stockard_Channing",
   "description": "American actress (born 1944)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Stockard_Channing_1984_crop.JPG?width=64",
-  "total": 1132965,
+  "total": 1142558,
   "monthly": [
     {
       "period": "2015-08",
@@ -113,6 +113,10 @@
     {
       "period": "2026-10",
       "views": 28229
+    },
+    {
+      "period": "2026-12",
+      "views": 9593
     }
   ],
   "yearly": [
@@ -158,7 +162,7 @@
     },
     {
       "period": "2026",
-      "views": 341681
+      "views": 351274
     }
   ]
 }

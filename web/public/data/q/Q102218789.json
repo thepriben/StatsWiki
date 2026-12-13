@@ -4,7 +4,7 @@
   "title": "Fabio_Wardley",
   "description": "British boxer",
   "image": "",
-  "total": 581361,
+  "total": 601484,
   "monthly": [
     {
       "period": "2021-03",
@@ -53,6 +53,10 @@
     {
       "period": "2026-10",
       "views": 38423
+    },
+    {
+      "period": "2026-12",
+      "views": 20123
     }
   ],
   "yearly": [
@@ -74,7 +78,7 @@
     },
     {
       "period": "2026",
-      "views": 230534
+      "views": 250657
     }
   ]
 }

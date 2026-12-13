@@ -4,7 +4,7 @@
   "title": "Lee_Pace",
   "description": "American actor",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Lee_Pace_Paris_Fashion_Week_Spring_Summer_2020.jpg?width=64",
-  "total": 950485,
+  "total": 962134,
   "monthly": [
     {
       "period": "2017-04",
@@ -85,6 +85,10 @@
     {
       "period": "2026-11",
       "views": 8685
+    },
+    {
+      "period": "2026-12",
+      "views": 11649
     }
   ],
   "yearly": [
@@ -114,7 +118,7 @@
     },
     {
       "period": "2026",
-      "views": 379867
+      "views": 391516
     }
   ]
 }

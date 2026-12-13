@@ -4,7 +4,7 @@
   "title": "Dada",
   "description": "avant-garde art movement in the early 20th century",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/DadaGroup-1921.png?width=64",
-  "total": 122194,
+  "total": 132625,
   "monthly": [
     {
       "period": "2016-01",
@@ -29,6 +29,10 @@
     {
       "period": "2026-09",
       "views": 55213
+    },
+    {
+      "period": "2026-12",
+      "views": 10431
     }
   ],
   "yearly": [
@@ -46,7 +50,7 @@
     },
     {
       "period": "2026",
-      "views": 55213
+      "views": 65644
     }
   ]
 }

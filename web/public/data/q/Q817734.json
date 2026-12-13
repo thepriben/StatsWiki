@@ -4,7 +4,7 @@
   "title": "Benjamin_Walker_(actor)",
   "description": "American actor",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Benjamin_Walker_at_San_Diego_Comic_Con_2026-1.jpg?width=64",
-  "total": 549877,
+  "total": 564872,
   "monthly": [
     {
       "period": "2016-02",
@@ -41,6 +41,10 @@
     {
       "period": "2026-09",
       "views": 237311
+    },
+    {
+      "period": "2026-12",
+      "views": 14995
     }
   ],
   "yearly": [
@@ -66,7 +70,7 @@
     },
     {
       "period": "2026",
-      "views": 237311
+      "views": 252306
     }
   ]
 }

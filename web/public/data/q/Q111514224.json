@@ -4,7 +4,7 @@
   "title": "Walker_Scobell",
   "description": "American actor",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Walker_scobell_2022_1.jpg?width=64",
-  "total": 167346,
+  "total": 175573,
   "monthly": [
     {
       "period": "2023-12",
@@ -25,6 +25,10 @@
     {
       "period": "2026-11",
       "views": 27720
+    },
+    {
+      "period": "2026-12",
+      "views": 8227
     }
   ],
   "yearly": [
@@ -42,7 +46,7 @@
     },
     {
       "period": "2026",
-      "views": 27720
+      "views": 35947
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Tabitha_Stoecker",
   "description": "British skeleton racer (born 2000)",
   "image": "",
-  "total": 197211,
+  "total": 220674,
   "monthly": [
     {
       "period": "2026-02",
@@ -21,12 +21,16 @@
     {
       "period": "2026-11",
       "views": 9845
+    },
+    {
+      "period": "2026-12",
+      "views": 23463
     }
   ],
   "yearly": [
     {
       "period": "2026",
-      "views": 197211
+      "views": 220674
     }
   ]
 }

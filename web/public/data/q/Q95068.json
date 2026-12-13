@@ -4,7 +4,7 @@
   "title": "Olivia_de_Havilland",
   "description": "British actress (1916–2020)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Olivia_de_Havilland%2C_1948_%28cropped%29.jpg?width=64",
-  "total": 3546562,
+  "total": 3568247,
   "monthly": [
     {
       "period": "2015-07",
@@ -189,6 +189,10 @@
     {
       "period": "2026-07",
       "views": 12934
+    },
+    {
+      "period": "2026-12",
+      "views": 21685
     }
   ],
   "yearly": [
@@ -230,7 +234,7 @@
     },
     {
       "period": "2026",
-      "views": 12934
+      "views": 34619
     }
   ]
 }

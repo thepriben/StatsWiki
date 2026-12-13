@@ -4,7 +4,7 @@
   "title": "Dani_Dyer",
   "description": "English television personality and actress",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Dani_Dyer_at_BAFTAs_2026_01.jpg?width=64",
-  "total": 387535,
+  "total": 405669,
   "monthly": [
     {
       "period": "2023-01",
@@ -53,6 +53,10 @@
     {
       "period": "2026-11",
       "views": 56365
+    },
+    {
+      "period": "2026-12",
+      "views": 18134
     }
   ],
   "yearly": [
@@ -70,7 +74,7 @@
     },
     {
       "period": "2026",
-      "views": 187311
+      "views": 205445
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Maya_Jama",
   "description": "British television and radio presenter",
   "image": "",
-  "total": 2642742,
+  "total": 2654966,
   "monthly": [
     {
       "period": "2017-11",
@@ -161,6 +161,10 @@
     {
       "period": "2026-11",
       "views": 239675
+    },
+    {
+      "period": "2026-12",
+      "views": 12224
     }
   ],
   "yearly": [
@@ -202,7 +206,7 @@
     },
     {
       "period": "2026",
-      "views": 1197093
+      "views": 1209317
     }
   ]
 }

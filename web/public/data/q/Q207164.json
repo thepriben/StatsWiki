@@ -4,7 +4,7 @@
   "title": "2001_Mars_Odyssey",
   "description": "former NASA orbiter, launched in 2001, that studied the geology and hydrology of Mars",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mars_Odyssey_spacecraft_model.png?width=64",
-  "total": 33541,
+  "total": 44861,
   "monthly": [
     {
       "period": "2025-04",
@@ -16,7 +16,7 @@
     },
     {
       "period": "2026-12",
-      "views": 8698
+      "views": 20018
     }
   ],
   "yearly": [
@@ -26,7 +26,7 @@
     },
     {
       "period": "2026",
-      "views": 21514
+      "views": 32834
     }
   ]
 }

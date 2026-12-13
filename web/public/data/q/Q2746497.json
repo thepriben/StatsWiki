@@ -1,0 +1,36 @@
+{
+  "qid": "Q2746497",
+  "label": "Hurricane Francess",
+  "title": "Hurricane_Frances",
+  "description": "Category 4 Atlantic hurricane in 2004",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Frances_2004-08-31_1755Z.jpg?width=64",
+  "total": 81136,
+  "monthly": [
+    {
+      "period": "2016-10",
+      "views": 31792
+    },
+    {
+      "period": "2017-09",
+      "views": 30129
+    },
+    {
+      "period": "2026-12",
+      "views": 19215
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2016",
+      "views": 31792
+    },
+    {
+      "period": "2017",
+      "views": 30129
+    },
+    {
+      "period": "2026",
+      "views": 19215
+    }
+  ]
+}

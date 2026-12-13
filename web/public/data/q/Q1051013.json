@@ -1,0 +1,40 @@
+{
+  "qid": "Q1051013",
+  "label": "Paris FC",
+  "title": "Paris_FC",
+  "description": "football club in France",
+  "image": "",
+  "total": 197951,
+  "monthly": [
+    {
+      "period": "2025-02",
+      "views": 29407
+    },
+    {
+      "period": "2025-05",
+      "views": 115543
+    },
+    {
+      "period": "2026-01",
+      "views": 24660
+    },
+    {
+      "period": "2026-05",
+      "views": 19181
+    },
+    {
+      "period": "2026-12",
+      "views": 9160
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2025",
+      "views": 144950
+    },
+    {
+      "period": "2026",
+      "views": 53001
+    }
+  ]
+}

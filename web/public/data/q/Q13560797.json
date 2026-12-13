@@ -4,7 +4,7 @@
   "title": "Kendra_Scott",
   "description": "American businesswoman",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Kendra_Scott_Speaking_in_NYC_2012.jpg?width=64",
-  "total": 334907,
+  "total": 343144,
   "monthly": [
     {
       "period": "2020-10",
@@ -53,6 +53,10 @@
     {
       "period": "2026-08",
       "views": 19181
+    },
+    {
+      "period": "2026-12",
+      "views": 8237
     }
   ],
   "yearly": [
@@ -74,7 +78,7 @@
     },
     {
       "period": "2026",
-      "views": 86331
+      "views": 94568
     }
   ]
 }

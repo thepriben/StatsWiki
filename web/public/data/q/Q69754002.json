@@ -4,7 +4,7 @@
   "title": "Beau_Greaves",
   "description": "English darts player",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Beau_Greaves.png?width=64",
-  "total": 237118,
+  "total": 290577,
   "monthly": [
     {
       "period": "2022-12",
@@ -41,6 +41,10 @@
     {
       "period": "2026-11",
       "views": 19074
+    },
+    {
+      "period": "2026-12",
+      "views": 53459
     }
   ],
   "yearly": [
@@ -54,7 +58,7 @@
     },
     {
       "period": "2026",
-      "views": 39995
+      "views": 93454
     }
   ]
 }

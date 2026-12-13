@@ -4,7 +4,7 @@
   "title": "Guy_Ritchie",
   "description": "English filmmaker (born 1968)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/GuyRitchiebyKathyHutchins.jpg?width=64",
-  "total": 5159327,
+  "total": 5185577,
   "monthly": [
     {
       "period": "2015-07",
@@ -185,6 +185,10 @@
     {
       "period": "2026-11",
       "views": 87147
+    },
+    {
+      "period": "2026-12",
+      "views": 26250
     }
   ],
   "yearly": [
@@ -234,7 +238,7 @@
     },
     {
       "period": "2026",
-      "views": 1242797
+      "views": 1269047
     }
   ]
 }

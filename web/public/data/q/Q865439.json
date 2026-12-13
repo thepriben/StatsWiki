@@ -1,0 +1,28 @@
+{
+  "qid": "Q865439",
+  "label": "Wrestlepalooza",
+  "title": "Wrestlepalooza",
+  "description": "extreme Championship Wrestling pay-per-view event series",
+  "image": "",
+  "total": 23081,
+  "monthly": [
+    {
+      "period": "2025-09",
+      "views": 10725
+    },
+    {
+      "period": "2026-12",
+      "views": 12356
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2025",
+      "views": 10725
+    },
+    {
+      "period": "2026",
+      "views": 12356
+    }
+  ]
+}

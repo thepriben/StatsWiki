@@ -4,7 +4,7 @@
   "title": "2020_Beirut_explosion",
   "description": "accidental ammonium nitrate explosion in Beirut, Lebanon",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Damages_after_2020_Beirut_explosions_1.jpg?width=64",
-  "total": 556376,
+  "total": 564512,
   "monthly": [
     {
       "period": "2020-08",
@@ -65,6 +65,10 @@
     {
       "period": "2026-10",
       "views": 28280
+    },
+    {
+      "period": "2026-12",
+      "views": 8136
     }
   ],
   "yearly": [
@@ -94,7 +98,7 @@
     },
     {
       "period": "2026",
-      "views": 39111
+      "views": 47247
     }
   ]
 }

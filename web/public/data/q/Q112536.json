@@ -4,7 +4,7 @@
   "title": "Joey_King",
   "description": "American actress (born 1999)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Joey_King_on_KidsPickFlicks.jpg?width=64",
-  "total": 8948564,
+  "total": 8960316,
   "monthly": [
     {
       "period": "2016-10",
@@ -221,6 +221,10 @@
     {
       "period": "2026-10",
       "views": 16467
+    },
+    {
+      "period": "2026-12",
+      "views": 11752
     }
   ],
   "yearly": [
@@ -266,7 +270,7 @@
     },
     {
       "period": "2026",
-      "views": 409837
+      "views": 421589
     }
   ]
 }

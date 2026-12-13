@@ -4,7 +4,7 @@
   "title": "Mariusz_Wach",
   "description": "Polish boxer",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mariusz_Wach_2014.jpg?width=64",
-  "total": 98655,
+  "total": 107489,
   "monthly": [
     {
       "period": "2019-11",
@@ -21,6 +21,10 @@
     {
       "period": "2026-07",
       "views": 51467
+    },
+    {
+      "period": "2026-12",
+      "views": 8834
     }
   ],
   "yearly": [
@@ -34,7 +38,7 @@
     },
     {
       "period": "2026",
-      "views": 61802
+      "views": 70636
     }
   ]
 }

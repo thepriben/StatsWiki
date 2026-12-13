@@ -1,0 +1,48 @@
+{
+  "qid": "Q3520157",
+  "label": "MTV Roadies",
+  "title": "MTV_Roadies",
+  "description": "Indian youth-based scripted show",
+  "image": "",
+  "total": 211487,
+  "monthly": [
+    {
+      "period": "2020-09",
+      "views": 10085
+    },
+    {
+      "period": "2025-03",
+      "views": 12497
+    },
+    {
+      "period": "2025-04",
+      "views": 55869
+    },
+    {
+      "period": "2025-05",
+      "views": 75795
+    },
+    {
+      "period": "2025-06",
+      "views": 44933
+    },
+    {
+      "period": "2026-12",
+      "views": 12308
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2020",
+      "views": 10085
+    },
+    {
+      "period": "2025",
+      "views": 189094
+    },
+    {
+      "period": "2026",
+      "views": 12308
+    }
+  ]
+}

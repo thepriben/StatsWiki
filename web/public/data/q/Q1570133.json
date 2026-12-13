@@ -4,7 +4,7 @@
   "title": "White_Christmas_(film)",
   "description": "1954 film directed by Michael Curtiz",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/White_Christmas_trailer_%281954%29_title_frame.jpg?width=64",
-  "total": 3489014,
+  "total": 3500260,
   "monthly": [
     {
       "period": "2015-11",
@@ -81,6 +81,10 @@
     {
       "period": "2026-11",
       "views": 16374
+    },
+    {
+      "period": "2026-12",
+      "views": 11246
     }
   ],
   "yearly": [
@@ -130,7 +134,7 @@
     },
     {
       "period": "2026",
-      "views": 16374
+      "views": 27620
     }
   ]
 }

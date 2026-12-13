@@ -4,7 +4,7 @@
   "title": "Wham!",
   "description": "British pop band",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Wham%21_circa_1984-1985_%28cropped%29.jpg?width=64",
-  "total": 1474800,
+  "total": 1487255,
   "monthly": [
     {
       "period": "2016-12",
@@ -57,6 +57,10 @@
     {
       "period": "2026-08",
       "views": 13107
+    },
+    {
+      "period": "2026-12",
+      "views": 12455
     }
   ],
   "yearly": [
@@ -98,7 +102,7 @@
     },
     {
       "period": "2026",
-      "views": 13107
+      "views": 25562
     }
   ]
 }

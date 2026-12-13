@@ -4,7 +4,7 @@
   "title": "Trent_Reznor",
   "description": "American musician, singer, songwriter, record producer and composer",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Trent_Reznor-FEB2008_%28cropped%2C_but_higher_quality%29_%282%29.jpg?width=64",
-  "total": 492894,
+  "total": 504466,
   "monthly": [
     {
       "period": "2017-07",
@@ -61,6 +61,10 @@
     {
       "period": "2026-08",
       "views": 20432
+    },
+    {
+      "period": "2026-12",
+      "views": 11572
     }
   ],
   "yearly": [
@@ -94,7 +98,7 @@
     },
     {
       "period": "2026",
-      "views": 98501
+      "views": 110073
     }
   ]
 }

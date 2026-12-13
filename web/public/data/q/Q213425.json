@@ -4,7 +4,7 @@
   "title": "Danny_Kaye",
   "description": "American actor, singer, dancer, and comedian (1911–1987)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Kaye%2C_Danny.jpg?width=64",
-  "total": 2565542,
+  "total": 2575267,
   "monthly": [
     {
       "period": "2015-09",
@@ -89,6 +89,10 @@
     {
       "period": "2026-11",
       "views": 14817
+    },
+    {
+      "period": "2026-12",
+      "views": 9725
     }
   ],
   "yearly": [
@@ -138,7 +142,7 @@
     },
     {
       "period": "2026",
-      "views": 14817
+      "views": 24542
     }
   ]
 }

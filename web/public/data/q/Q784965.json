@@ -4,7 +4,7 @@
   "title": "Mamelodi_Sundowns_F.C.",
   "description": "association football club in South Africa",
   "image": "",
-  "total": 131517,
+  "total": 140658,
   "monthly": [
     {
       "period": "2025-06",
@@ -17,6 +17,10 @@
     {
       "period": "2026-07",
       "views": 35683
+    },
+    {
+      "period": "2026-12",
+      "views": 9141
     }
   ],
   "yearly": [
@@ -26,7 +30,7 @@
     },
     {
       "period": "2026",
-      "views": 50163
+      "views": 59304
     }
   ]
 }

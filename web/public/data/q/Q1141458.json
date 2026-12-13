@@ -1,0 +1,28 @@
+{
+  "qid": "Q1141458",
+  "label": "Cape Verde-type hurricane",
+  "title": "Cape_Verde_hurricane",
+  "description": "Type of Atlantic hurricane",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ivan_2004-09-13_1900Z_%28square%29.jpg?width=64",
+  "total": 38359,
+  "monthly": [
+    {
+      "period": "2017-09",
+      "views": 30207
+    },
+    {
+      "period": "2026-12",
+      "views": 8152
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2017",
+      "views": 30207
+    },
+    {
+      "period": "2026",
+      "views": 8152
+    }
+  ]
+}

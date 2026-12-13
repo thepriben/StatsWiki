@@ -4,7 +4,7 @@
   "title": "Boston_Celtics",
   "description": "NBA team based in Boston",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/CelticsWordmark.svg?width=64",
-  "total": 2386487,
+  "total": 2395717,
   "monthly": [
     {
       "period": "2016-04",
@@ -141,6 +141,10 @@
     {
       "period": "2026-07",
       "views": 8977
+    },
+    {
+      "period": "2026-12",
+      "views": 9230
     }
   ],
   "yearly": [
@@ -186,7 +190,7 @@
     },
     {
       "period": "2026",
-      "views": 36971
+      "views": 46201
     }
   ]
 }

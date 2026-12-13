@@ -3,8 +3,8 @@
   "label": "Zac Brown",
   "title": "Zac_Brown",
   "description": "American country musician, singer and guitarist of the Zac Brown Band",
-  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Zac_Brown_USO_tour.jpg?width=64",
-  "total": 360696,
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/2026_Zac_Brown_%28cropped%29.jpg?width=64",
+  "total": 380466,
   "monthly": [
     {
       "period": "2023-01",
@@ -53,6 +53,10 @@
     {
       "period": "2026-10",
       "views": 8852
+    },
+    {
+      "period": "2026-12",
+      "views": 19770
     }
   ],
   "yearly": [
@@ -70,7 +74,7 @@
     },
     {
       "period": "2026",
-      "views": 128665
+      "views": 148435
     }
   ]
 }

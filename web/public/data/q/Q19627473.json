@@ -4,7 +4,7 @@
   "title": "Krampus_(film)",
   "description": "2015 film by Michael Dougherty",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Krampus_2015_logo.png?width=64",
-  "total": 2328823,
+  "total": 2337566,
   "monthly": [
     {
       "period": "2015-09",
@@ -69,6 +69,10 @@
     {
       "period": "2024-12",
       "views": 67708
+    },
+    {
+      "period": "2026-12",
+      "views": 8743
     }
   ],
   "yearly": [
@@ -111,6 +115,10 @@
     {
       "period": "2024",
       "views": 67708
+    },
+    {
+      "period": "2026",
+      "views": 8743
     }
   ]
 }
