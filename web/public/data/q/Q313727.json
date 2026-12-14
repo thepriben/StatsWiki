@@ -4,7 +4,7 @@
   "title": "Robert_Shaw",
   "description": "British actor and writer (1927–1978)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Robert_Shaw.jpg?width=64",
-  "total": 80436,
+  "total": 94448,
   "monthly": [
     {
       "period": "2025-12",
@@ -25,6 +25,10 @@
     {
       "period": "2026-10",
       "views": 8549
+    },
+    {
+      "period": "2026-12",
+      "views": 14012
     }
   ],
   "yearly": [
@@ -34,7 +38,7 @@
     },
     {
       "period": "2026",
-      "views": 55211
+      "views": 69223
     }
   ]
 }

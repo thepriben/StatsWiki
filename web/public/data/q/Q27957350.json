@@ -4,7 +4,7 @@
   "title": "Brandon_Moreno",
   "description": "Mexican mixed martial artist",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Brandon_Moreno_February_2021.jpg?width=64",
-  "total": 997693,
+  "total": 1023036,
   "monthly": [
     {
       "period": "2017-04",
@@ -81,6 +81,10 @@
     {
       "period": "2026-09",
       "views": 9215
+    },
+    {
+      "period": "2026-12",
+      "views": 25343
     }
   ],
   "yearly": [
@@ -114,7 +118,7 @@
     },
     {
       "period": "2026",
-      "views": 42547
+      "views": 67890
     }
   ]
 }

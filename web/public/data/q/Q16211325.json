@@ -4,8 +4,16 @@
   "title": "Murder_of_Otávio_Jordão_da_Silva",
   "description": "murder of a Brazilian amateur football referee",
   "image": "",
-  "total": 770800,
+  "total": 808152,
   "monthly": [
+    {
+      "period": "2015-11",
+      "views": 12049
+    },
+    {
+      "period": "2018-02",
+      "views": 16885
+    },
     {
       "period": "2020-08",
       "views": 14640
@@ -61,9 +69,21 @@
     {
       "period": "2026-07",
       "views": 59597
+    },
+    {
+      "period": "2026-12",
+      "views": 8418
     }
   ],
   "yearly": [
+    {
+      "period": "2015",
+      "views": 12049
+    },
+    {
+      "period": "2018",
+      "views": 16885
+    },
     {
       "period": "2020",
       "views": 14640
@@ -90,7 +110,7 @@
     },
     {
       "period": "2026",
-      "views": 312477
+      "views": 320895
     }
   ]
 }

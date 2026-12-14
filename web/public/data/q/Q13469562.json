@@ -4,7 +4,7 @@
   "title": "Thomas_Frank_(football_manager)",
   "description": "Danish association football manager",
   "image": "",
-  "total": 877905,
+  "total": 889682,
   "monthly": [
     {
       "period": "2020-07",
@@ -73,6 +73,10 @@
     {
       "period": "2026-11",
       "views": 28315
+    },
+    {
+      "period": "2026-12",
+      "views": 11777
     }
   ],
   "yearly": [
@@ -102,7 +106,7 @@
     },
     {
       "period": "2026",
-      "views": 108360
+      "views": 120137
     }
   ]
 }

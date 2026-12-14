@@ -4,7 +4,7 @@
   "title": "Peter_Dinklage",
   "description": "American actor (born 1969)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Peter_Dinklage_by_Gage_Skidmore_2.jpg?width=64",
-  "total": 8100967,
+  "total": 8109683,
   "monthly": [
     {
       "period": "2015-07",
@@ -233,6 +233,10 @@
     {
       "period": "2026-11",
       "views": 42673
+    },
+    {
+      "period": "2026-12",
+      "views": 8716
     }
   ],
   "yearly": [
@@ -282,7 +286,7 @@
     },
     {
       "period": "2026",
-      "views": 70262
+      "views": 78978
     }
   ]
 }

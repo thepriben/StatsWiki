@@ -4,7 +4,7 @@
   "title": "John_Major",
   "description": "former prime minister of the United Kingdom (born 1943)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Prime_Minister_John_Major_%28cropped%29.jpg?width=64",
-  "total": 2127140,
+  "total": 2138361,
   "monthly": [
     {
       "period": "2015-11",
@@ -125,6 +125,10 @@
     {
       "period": "2026-06",
       "views": 16917
+    },
+    {
+      "period": "2026-12",
+      "views": 11221
     }
   ],
   "yearly": [
@@ -174,7 +178,7 @@
     },
     {
       "period": "2026",
-      "views": 29657
+      "views": 40878
     }
   ]
 }

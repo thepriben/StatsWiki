@@ -1,0 +1,28 @@
+{
+  "qid": "Q24207815",
+  "label": "Rick Sanchez",
+  "title": "Rick_Sanchez",
+  "description": "main version (C-137) of Rick in Rick and Morty",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Rick_Sanchez_MultiVersus.png?width=64",
+  "total": 66410,
+  "monthly": [
+    {
+      "period": "2023-01",
+      "views": 12783
+    },
+    {
+      "period": "2026-12",
+      "views": 53627
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2023",
+      "views": 12783
+    },
+    {
+      "period": "2026",
+      "views": 53627
+    }
+  ]
+}

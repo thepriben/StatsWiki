@@ -4,7 +4,7 @@
   "title": "La_Roux",
   "description": "English musical group",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/LA_ROUX.jpg?width=64",
-  "total": 97378,
+  "total": 108599,
   "monthly": [
     {
       "period": "2020-01",
@@ -13,6 +13,10 @@
     {
       "period": "2026-09",
       "views": 19731
+    },
+    {
+      "period": "2026-12",
+      "views": 11221
     }
   ],
   "yearly": [
@@ -22,7 +26,7 @@
     },
     {
       "period": "2026",
-      "views": 19731
+      "views": 30952
     }
   ]
 }

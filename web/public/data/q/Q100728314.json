@@ -4,7 +4,7 @@
   "title": "Nithya_Raman",
   "description": "Mayor-elect of Los Angeles (born 1981)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Nithya_Raman%2C_2022.jpg?width=64",
-  "total": 949889,
+  "total": 964378,
   "monthly": [
     {
       "period": "2026-02",
@@ -21,12 +21,16 @@
     {
       "period": "2026-11",
       "views": 537625
+    },
+    {
+      "period": "2026-12",
+      "views": 14489
     }
   ],
   "yearly": [
     {
       "period": "2026",
-      "views": 949889
+      "views": 964378
     }
   ]
 }

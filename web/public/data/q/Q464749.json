@@ -4,7 +4,7 @@
   "title": "Journey_(band)",
   "description": "American rock band",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Journey_band.JPG?width=64",
-  "total": 1362927,
+  "total": 1400660,
   "monthly": [
     {
       "period": "2015-07",
@@ -145,6 +145,10 @@
     {
       "period": "2026-07",
       "views": 10610
+    },
+    {
+      "period": "2026-12",
+      "views": 37733
     }
   ],
   "yearly": [
@@ -190,7 +194,7 @@
     },
     {
       "period": "2026",
-      "views": 10610
+      "views": 48343
     }
   ]
 }

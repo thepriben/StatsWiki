@@ -4,7 +4,7 @@
   "title": "Nauru",
   "description": "country in Oceania",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Coral_reef_on_Nauru.jpg?width=64",
-  "total": 733335,
+  "total": 744629,
   "monthly": [
     {
       "period": "2016-01",
@@ -101,6 +101,10 @@
     {
       "period": "2026-09",
       "views": 24787
+    },
+    {
+      "period": "2026-12",
+      "views": 11294
     }
   ],
   "yearly": [
@@ -142,7 +146,7 @@
     },
     {
       "period": "2026",
-      "views": 225217
+      "views": 236511
     }
   ]
 }

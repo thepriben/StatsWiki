@@ -4,7 +4,7 @@
   "title": "Eden_Lake",
   "description": "2008 film by James Watkins",
   "image": "",
-  "total": 743506,
+  "total": 755802,
   "monthly": [
     {
       "period": "2023-09",
@@ -53,6 +53,10 @@
     {
       "period": "2026-10",
       "views": 11048
+    },
+    {
+      "period": "2026-12",
+      "views": 12296
     }
   ],
   "yearly": [
@@ -66,7 +70,7 @@
     },
     {
       "period": "2026",
-      "views": 557953
+      "views": 570249
     }
   ]
 }

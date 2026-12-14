@@ -1,0 +1,52 @@
+{
+  "qid": "Q128529",
+  "label": "Paul Martin",
+  "title": "Paul_Martin",
+  "description": "prime minister of Canada from 2003 to 2006",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Paul_Martin_in_2006.jpg?width=64",
+  "total": 107990,
+  "monthly": [
+    {
+      "period": "2015-10",
+      "views": 9724
+    },
+    {
+      "period": "2019-10",
+      "views": 11831
+    },
+    {
+      "period": "2025-01",
+      "views": 13051
+    },
+    {
+      "period": "2025-03",
+      "views": 13207
+    },
+    {
+      "period": "2025-04",
+      "views": 12255
+    },
+    {
+      "period": "2026-12",
+      "views": 47922
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2015",
+      "views": 9724
+    },
+    {
+      "period": "2019",
+      "views": 11831
+    },
+    {
+      "period": "2025",
+      "views": 38513
+    },
+    {
+      "period": "2026",
+      "views": 47922
+    }
+  ]
+}

@@ -4,7 +4,7 @@
   "title": "Ben_Chilwell",
   "description": "English association football player (born 1996)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ben_Chilwell_2020.jpg?width=64",
-  "total": 551798,
+  "total": 561789,
   "monthly": [
     {
       "period": "2018-10",
@@ -81,6 +81,10 @@
     {
       "period": "2026-09",
       "views": 67368
+    },
+    {
+      "period": "2026-12",
+      "views": 9991
     }
   ],
   "yearly": [
@@ -114,7 +118,7 @@
     },
     {
       "period": "2026",
-      "views": 67368
+      "views": 77359
     }
   ]
 }

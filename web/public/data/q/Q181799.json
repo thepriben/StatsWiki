@@ -4,7 +4,7 @@
   "title": "Richard_Dreyfuss",
   "description": "American actor (born 1947)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/A80_Richard_Dreyfuss_Cropped.jpg?width=64",
-  "total": 1475887,
+  "total": 1486600,
   "monthly": [
     {
       "period": "2015-07",
@@ -145,6 +145,10 @@
     {
       "period": "2026-07",
       "views": 14065
+    },
+    {
+      "period": "2026-12",
+      "views": 10713
     }
   ],
   "yearly": [
@@ -194,7 +198,7 @@
     },
     {
       "period": "2026",
-      "views": 14065
+      "views": 24778
     }
   ]
 }

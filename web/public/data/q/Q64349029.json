@@ -4,7 +4,7 @@
   "title": "Loki_(TV_series)",
   "description": "American streaming television series",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Loki_TV_Series_Logo_Black.svg?width=64",
-  "total": 9485237,
+  "total": 9493669,
   "monthly": [
     {
       "period": "2020-02",
@@ -81,6 +81,10 @@
     {
       "period": "2023-11",
       "views": 707947
+    },
+    {
+      "period": "2026-12",
+      "views": 8432
     }
   ],
   "yearly": [
@@ -99,6 +103,10 @@
     {
       "period": "2023",
       "views": 1347761
+    },
+    {
+      "period": "2026",
+      "views": 8432
     }
   ]
 }

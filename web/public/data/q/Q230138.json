@@ -4,7 +4,7 @@
   "title": "Tatum_O'Neal",
   "description": "American actress (born 1963)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tatum_O%27Neal_in_2019.jpg?width=64",
-  "total": 1170082,
+  "total": 1179862,
   "monthly": [
     {
       "period": "2015-09",
@@ -157,6 +157,10 @@
     {
       "period": "2026-11",
       "views": 8671
+    },
+    {
+      "period": "2026-12",
+      "views": 9780
     }
   ],
   "yearly": [
@@ -202,7 +206,7 @@
     },
     {
       "period": "2026",
-      "views": 88702
+      "views": 98482
     }
   ]
 }

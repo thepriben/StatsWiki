@@ -4,7 +4,7 @@
   "title": "2008_Mumbai_attacks",
   "description": "Islamist terror attacks in India",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/2008_Mumbai_terror_attacks_Oberoi_Restaurant.jpg?width=64",
-  "total": 4833646,
+  "total": 4842068,
   "monthly": [
     {
       "period": "2015-07",
@@ -177,6 +177,10 @@
     {
       "period": "2026-11",
       "views": 52704
+    },
+    {
+      "period": "2026-12",
+      "views": 8422
     }
   ],
   "yearly": [
@@ -226,7 +230,7 @@
     },
     {
       "period": "2026",
-      "views": 270087
+      "views": 278509
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "John_Legend",
   "description": "American singer-songwriter",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/JohnLegend-byPhilipRomano.jpg?width=64",
-  "total": 5988784,
+  "total": 6002450,
   "monthly": [
     {
       "period": "2015-07",
@@ -313,6 +313,10 @@
     {
       "period": "2026-06",
       "views": 9728
+    },
+    {
+      "period": "2026-12",
+      "views": 13666
     }
   ],
   "yearly": [
@@ -362,7 +366,7 @@
     },
     {
       "period": "2026",
-      "views": 9728
+      "views": 23394
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Sally_Thomsett",
   "description": "British actress",
   "image": "",
-  "total": 282435,
+  "total": 297404,
   "monthly": [
     {
       "period": "2019-12",
@@ -41,6 +41,10 @@
     {
       "period": "2026-09",
       "views": 65066
+    },
+    {
+      "period": "2026-12",
+      "views": 14969
     }
   ],
   "yearly": [
@@ -74,7 +78,7 @@
     },
     {
       "period": "2026",
-      "views": 65066
+      "views": 80035
     }
   ]
 }

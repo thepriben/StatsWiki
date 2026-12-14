@@ -4,7 +4,7 @@
   "title": "Red_One_(film)",
   "description": "2024 film directed by Jake Kasdan",
   "image": "",
-  "total": 4271638,
+  "total": 4280145,
   "monthly": [
     {
       "period": "2022-11",
@@ -53,6 +53,10 @@
     {
       "period": "2025-12",
       "views": 180359
+    },
+    {
+      "period": "2026-12",
+      "views": 8507
     }
   ],
   "yearly": [
@@ -67,6 +71,10 @@
     {
       "period": "2025",
       "views": 426676
+    },
+    {
+      "period": "2026",
+      "views": 8507
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "UFC_rankings",
   "description": "Overview of UFC athletic rankings",
   "image": "",
-  "total": 2118313,
+  "total": 2133156,
   "monthly": [
     {
       "period": "2024-06",
@@ -117,6 +117,10 @@
     {
       "period": "2026-11",
       "views": 13231
+    },
+    {
+      "period": "2026-12",
+      "views": 14843
     }
   ],
   "yearly": [
@@ -130,7 +134,7 @@
     },
     {
       "period": "2026",
-      "views": 526504
+      "views": 541347
     }
   ]
 }

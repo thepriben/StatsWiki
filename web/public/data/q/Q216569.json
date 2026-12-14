@@ -4,7 +4,7 @@
   "title": "Roy_Scheider",
   "description": "American actor (1932–2008)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Roy_Scheider_2007.jpg?width=64",
-  "total": 746359,
+  "total": 757261,
   "monthly": [
     {
       "period": "2015-07",
@@ -101,6 +101,10 @@
     {
       "period": "2026-07",
       "views": 9388
+    },
+    {
+      "period": "2026-12",
+      "views": 10902
     }
   ],
   "yearly": [
@@ -142,7 +146,7 @@
     },
     {
       "period": "2026",
-      "views": 9388
+      "views": 20290
     }
   ]
 }

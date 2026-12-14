@@ -4,7 +4,7 @@
   "title": "Alysson_(footballer,_born_2006)",
   "description": "Brazilian footballer (born 2006)",
   "image": "",
-  "total": 25576,
+  "total": 35492,
   "monthly": [
     {
       "period": "2026-10",
@@ -13,12 +13,16 @@
     {
       "period": "2026-11",
       "views": 16911
+    },
+    {
+      "period": "2026-12",
+      "views": 9916
     }
   ],
   "yearly": [
     {
       "period": "2026",
-      "views": 25576
+      "views": 35492
     }
   ]
 }

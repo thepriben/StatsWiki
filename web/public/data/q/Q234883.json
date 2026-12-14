@@ -4,7 +4,7 @@
   "title": "Jenny_Agutter",
   "description": "British film and television actress (born 1952)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Jenny_Agutter_%282%29.jpg?width=64",
-  "total": 251491,
+  "total": 269751,
   "monthly": [
     {
       "period": "2016-07",
@@ -73,6 +73,10 @@
     {
       "period": "2026-06",
       "views": 8796
+    },
+    {
+      "period": "2026-12",
+      "views": 18260
     }
   ],
   "yearly": [
@@ -114,7 +118,7 @@
     },
     {
       "period": "2026",
-      "views": 18698
+      "views": 36958
     }
   ]
 }

@@ -4,17 +4,21 @@
   "title": "Kimberley_Sustad",
   "description": "Canadian actress",
   "image": "",
-  "total": 9806,
+  "total": 19646,
   "monthly": [
     {
       "period": "2026-08",
       "views": 9806
+    },
+    {
+      "period": "2026-12",
+      "views": 9840
     }
   ],
   "yearly": [
     {
       "period": "2026",
-      "views": 9806
+      "views": 19646
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "The_Fog",
   "description": "1980 film directed by John Carpenter",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Fog_-_Nebel_des_Grauens_Logo.png?width=64",
-  "total": 19460,
+  "total": 37534,
   "monthly": [
     {
       "period": "2022-10",
@@ -13,6 +13,10 @@
     {
       "period": "2026-10",
       "views": 8694
+    },
+    {
+      "period": "2026-12",
+      "views": 18074
     }
   ],
   "yearly": [
@@ -22,7 +26,7 @@
     },
     {
       "period": "2026",
-      "views": 8694
+      "views": 26768
     }
   ]
 }

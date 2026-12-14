@@ -4,7 +4,7 @@
   "title": "Nanjing_Massacre",
   "description": "1937 mass murder by the Japanese army",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Nanking_bodies_1937.jpg?width=64",
-  "total": 3154313,
+  "total": 3166981,
   "monthly": [
     {
       "period": "2018-12",
@@ -157,6 +157,10 @@
     {
       "period": "2026-11",
       "views": 9128
+    },
+    {
+      "period": "2026-12",
+      "views": 12668
     }
   ],
   "yearly": [
@@ -194,7 +198,7 @@
     },
     {
       "period": "2026",
-      "views": 71733
+      "views": 84401
     }
   ]
 }

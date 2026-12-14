@@ -4,7 +4,7 @@
   "title": "Kendal_Grey",
   "description": "American professional wrestler (born 2001)",
   "image": "",
-  "total": 35518,
+  "total": 43981,
   "monthly": [
     {
       "period": "2025-12",
@@ -13,6 +13,10 @@
     {
       "period": "2026-06",
       "views": 16296
+    },
+    {
+      "period": "2026-12",
+      "views": 8463
     }
   ],
   "yearly": [
@@ -22,7 +26,7 @@
     },
     {
       "period": "2026",
-      "views": 16296
+      "views": 24759
     }
   ]
 }

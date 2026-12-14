@@ -4,7 +4,7 @@
   "title": "Mick_Jagger",
   "description": "British singer and songwriter; vocalist of The Rolling Stones",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Rolling_Stones_04.jpg?width=64",
-  "total": 8395919,
+  "total": 8415275,
   "monthly": [
     {
       "period": "2015-07",
@@ -377,6 +377,10 @@
     {
       "period": "2026-11",
       "views": 21892
+    },
+    {
+      "period": "2026-12",
+      "views": 19356
     }
   ],
   "yearly": [
@@ -426,7 +430,7 @@
     },
     {
       "period": "2026",
-      "views": 660655
+      "views": 680011
     }
   ]
 }

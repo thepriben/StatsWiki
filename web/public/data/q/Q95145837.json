@@ -4,7 +4,7 @@
   "title": "Chase_Hooper",
   "description": "American mixed martial artist (born 1999)",
   "image": "",
-  "total": 174291,
+  "total": 186306,
   "monthly": [
     {
       "period": "2021-06",
@@ -37,6 +37,10 @@
     {
       "period": "2026-07",
       "views": 18714
+    },
+    {
+      "period": "2026-12",
+      "views": 12015
     }
   ],
   "yearly": [
@@ -58,7 +62,7 @@
     },
     {
       "period": "2026",
-      "views": 18714
+      "views": 30729
     }
   ]
 }

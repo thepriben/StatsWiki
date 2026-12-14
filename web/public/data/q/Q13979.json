@@ -4,7 +4,7 @@
   "title": "Saturday_Night_Live",
   "description": "American late-night live television sketch comedy show",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Saturday_Night_Live_logo.jpg?width=64",
-  "total": 4422598,
+  "total": 4431414,
   "monthly": [
     {
       "period": "2015-10",
@@ -349,6 +349,10 @@
     {
       "period": "2026-11",
       "views": 31584
+    },
+    {
+      "period": "2026-12",
+      "views": 8816
     }
   ],
   "yearly": [
@@ -398,7 +402,7 @@
     },
     {
       "period": "2026",
-      "views": 185575
+      "views": 194391
     }
   ]
 }

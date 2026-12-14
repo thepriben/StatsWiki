@@ -4,7 +4,7 @@
   "title": "John_Cleese",
   "description": "English comedian and actor (born 1939)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/John_Cleese_2026.jpg?width=64",
-  "total": 875099,
+  "total": 887856,
   "monthly": [
     {
       "period": "2015-07",
@@ -141,6 +141,10 @@
     {
       "period": "2026-08",
       "views": 13274
+    },
+    {
+      "period": "2026-12",
+      "views": 12757
     }
   ],
   "yearly": [
@@ -190,7 +194,7 @@
     },
     {
       "period": "2026",
-      "views": 13274
+      "views": 26031
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Adrienne_Barbeau",
   "description": "American actress",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/AdrienneBarbeauJune2011.jpg?width=64",
-  "total": 97259,
+  "total": 108049,
   "monthly": [
     {
       "period": "2017-01",
@@ -21,6 +21,10 @@
     {
       "period": "2026-07",
       "views": 21078
+    },
+    {
+      "period": "2026-12",
+      "views": 10790
     }
   ],
   "yearly": [
@@ -38,7 +42,7 @@
     },
     {
       "period": "2026",
-      "views": 21078
+      "views": 31868
     }
   ]
 }

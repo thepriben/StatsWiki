@@ -4,7 +4,7 @@
   "title": "Gabriel_Jesus",
   "description": "Brazilian association football player",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/20180610_FIFA_Friendly_Match_Austria_vs._Brazil_Gabriel_Jesus_850_1688.jpg?width=64",
-  "total": 2086838,
+  "total": 2095963,
   "monthly": [
     {
       "period": "2016-07",
@@ -153,6 +153,10 @@
     {
       "period": "2026-11",
       "views": 7149
+    },
+    {
+      "period": "2026-12",
+      "views": 9125
     }
   ],
   "yearly": [
@@ -190,7 +194,7 @@
     },
     {
       "period": "2026",
-      "views": 367178
+      "views": 376303
     }
   ]
 }
