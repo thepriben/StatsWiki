@@ -4,7 +4,7 @@
   "title": "Liga_MX",
   "description": "top tier association football league of Mexico",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/MX_logo.png?width=64",
-  "total": 308888,
+  "total": 318376,
   "monthly": [
     {
       "period": "2016-12",
@@ -73,6 +73,10 @@
     {
       "period": "2026-07",
       "views": 25680
+    },
+    {
+      "period": "2026-12",
+      "views": 9488
     }
   ],
   "yearly": [
@@ -114,7 +118,7 @@
     },
     {
       "period": "2026",
-      "views": 25680
+      "views": 35168
     }
   ]
 }

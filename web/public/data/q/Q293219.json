@@ -4,7 +4,7 @@
   "title": "The_Hunt_for_Gollum",
   "description": "2009 fantasy fan film by Chris Bouchard",
   "image": "",
-  "total": 89799,
+  "total": 101989,
   "monthly": [
     {
       "period": "2024-05",
@@ -21,6 +21,10 @@
     {
       "period": "2026-07",
       "views": 8583
+    },
+    {
+      "period": "2026-12",
+      "views": 12190
     }
   ],
   "yearly": [
@@ -34,7 +38,7 @@
     },
     {
       "period": "2026",
-      "views": 56740
+      "views": 68930
     }
   ]
 }

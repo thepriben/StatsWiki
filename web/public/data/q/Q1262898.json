@@ -4,7 +4,7 @@
   "title": "Mar-a-Lago",
   "description": "resort and National Historic Landmark in Palm Beach, Florida, United States of America",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mar-a-Lago%2C_Palm_Beach._FL%2C_US.jpg?width=64",
-  "total": 4145421,
+  "total": 4153249,
   "monthly": [
     {
       "period": "2016-03",
@@ -185,6 +185,10 @@
     {
       "period": "2026-11",
       "views": 11434
+    },
+    {
+      "period": "2026-12",
+      "views": 7828
     }
   ],
   "yearly": [
@@ -230,7 +234,7 @@
     },
     {
       "period": "2026",
-      "views": 233836
+      "views": 241664
     }
   ]
 }

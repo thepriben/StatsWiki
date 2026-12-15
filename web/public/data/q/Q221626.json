@@ -4,7 +4,7 @@
   "title": "Buffalo_Bills",
   "description": "National Football League franchise in Orchard Park, New York",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Dan_Carpenter_field_goal_vs._Dolphins_2014.jpg?width=64",
-  "total": 2130780,
+  "total": 2140019,
   "monthly": [
     {
       "period": "2015-09",
@@ -197,6 +197,10 @@
     {
       "period": "2026-11",
       "views": 28576
+    },
+    {
+      "period": "2026-12",
+      "views": 9239
     }
   ],
   "yearly": [
@@ -246,7 +250,7 @@
     },
     {
       "period": "2026",
-      "views": 213467
+      "views": 222706
     }
   ]
 }

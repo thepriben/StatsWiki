@@ -4,7 +4,7 @@
   "title": "Dalvin_Cook",
   "description": "American football player (born 1995)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Dalvin_Cook_2014.jpg?width=64",
-  "total": 767653,
+  "total": 778166,
   "monthly": [
     {
       "period": "2016-11",
@@ -125,6 +125,10 @@
     {
       "period": "2026-11",
       "views": 23926
+    },
+    {
+      "period": "2026-12",
+      "views": 10513
     }
   ],
   "yearly": [
@@ -166,7 +170,7 @@
     },
     {
       "period": "2026",
-      "views": 53441
+      "views": 63954
     }
   ]
 }

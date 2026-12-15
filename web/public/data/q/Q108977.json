@@ -4,7 +4,7 @@
   "title": "List_of_countries_by_GDP_(nominal)_per_capita",
   "description": "Wikimedia list article",
   "image": "",
-  "total": 11054265,
+  "total": 11062591,
   "monthly": [
     {
       "period": "2016-06",
@@ -261,6 +261,10 @@
     {
       "period": "2026-10",
       "views": 62972
+    },
+    {
+      "period": "2026-12",
+      "views": 8326
     }
   ],
   "yearly": [
@@ -302,7 +306,7 @@
     },
     {
       "period": "2026",
-      "views": 2219682
+      "views": 2228008
     }
   ]
 }

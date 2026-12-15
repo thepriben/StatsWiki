@@ -1,0 +1,28 @@
+{
+  "qid": "Q180322",
+  "label": "Aragorn",
+  "title": "Aragorn",
+  "description": "fictional character from J.R.R. Tolkien's legendarium",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Frodo_meeting_Strider_in_The_Prancing_Pony_inn_at_Bree.jpg?width=64",
+  "total": 101700,
+  "monthly": [
+    {
+      "period": "2022-09",
+      "views": 87422
+    },
+    {
+      "period": "2026-12",
+      "views": 14278
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2022",
+      "views": 87422
+    },
+    {
+      "period": "2026",
+      "views": 14278
+    }
+  ]
+}

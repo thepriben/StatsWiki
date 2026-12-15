@@ -2,9 +2,9 @@
   "qid": "Q60736806",
   "label": "Jordan Love",
   "title": "Jordan_Love",
-  "description": "American football quarterback",
+  "description": "American football quarterback (born 1998)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Jordan_Love_%282019%29.png?width=64",
-  "total": 2953879,
+  "total": 2975238,
   "monthly": [
     {
       "period": "2020-04",
@@ -117,6 +117,10 @@
     {
       "period": "2026-11",
       "views": 47256
+    },
+    {
+      "period": "2026-12",
+      "views": 21359
     }
   ],
   "yearly": [
@@ -146,7 +150,7 @@
     },
     {
       "period": "2026",
-      "views": 250553
+      "views": 271912
     }
   ]
 }

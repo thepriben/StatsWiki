@@ -4,7 +4,7 @@
   "title": "The_Boy_in_the_Striped_Pyjamas_(film)",
   "description": "2008 US-UK film directed by Mark Herman",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/SarahEwart-069.JPG?width=64",
-  "total": 244514,
+  "total": 253198,
   "monthly": [
     {
       "period": "2017-04",
@@ -53,6 +53,10 @@
     {
       "period": "2026-08",
       "views": 23518
+    },
+    {
+      "period": "2026-12",
+      "views": 8684
     }
   ],
   "yearly": [
@@ -86,7 +90,7 @@
     },
     {
       "period": "2026",
-      "views": 23518
+      "views": 32202
     }
   ]
 }

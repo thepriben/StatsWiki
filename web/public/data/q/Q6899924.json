@@ -2,9 +2,9 @@
   "qid": "Q6899924",
   "label": "Monica Crowley",
   "title": "Monica_Crowley",
-  "description": "American conservative pundit and television personality",
+  "description": "American diplomat and former political commentator (b. 1968)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Monica_Crowley_speaks_on_Foreign_Policy_at_2016_Republican_National_Convention.jpg?width=64",
-  "total": 614743,
+  "total": 638335,
   "monthly": [
     {
       "period": "2016-11",
@@ -57,6 +57,10 @@
     {
       "period": "2026-07",
       "views": 9407
+    },
+    {
+      "period": "2026-12",
+      "views": 23592
     }
   ],
   "yearly": [
@@ -82,7 +86,7 @@
     },
     {
       "period": "2026",
-      "views": 40589
+      "views": 64181
     }
   ]
 }

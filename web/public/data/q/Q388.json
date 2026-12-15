@@ -4,7 +4,7 @@
   "title": "Linux",
   "description": "family of Unix-like operating systems",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tux.svg?width=64",
-  "total": 7501747,
+  "total": 7509146,
   "monthly": [
     {
       "period": "2015-10",
@@ -137,6 +137,10 @@
     {
       "period": "2026-11",
       "views": 185746
+    },
+    {
+      "period": "2026-12",
+      "views": 7399
     }
   ],
   "yearly": [
@@ -174,7 +178,7 @@
     },
     {
       "period": "2026",
-      "views": 185746
+      "views": 193145
     }
   ]
 }

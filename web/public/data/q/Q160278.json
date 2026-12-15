@@ -4,7 +4,7 @@
   "title": "John_D._Rockefeller",
   "description": "American industrialist and philanthropist (1839–1937)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/John-D-Rockefeller-sen.jpg?width=64",
-  "total": 1134960,
+  "total": 1144802,
   "monthly": [
     {
       "period": "2015-08",
@@ -173,6 +173,10 @@
     {
       "period": "2026-11",
       "views": 37795
+    },
+    {
+      "period": "2026-12",
+      "views": 9842
     }
   ],
   "yearly": [
@@ -218,7 +222,7 @@
     },
     {
       "period": "2026",
-      "views": 48211
+      "views": 58053
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Steve_Buscemi",
   "description": "American actor",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Steve_Buscemi_at_the_Sundance_Film_Festival.jpg?width=64",
-  "total": 2117663,
+  "total": 2125386,
   "monthly": [
     {
       "period": "2015-08",
@@ -161,6 +161,10 @@
     {
       "period": "2026-11",
       "views": 17592
+    },
+    {
+      "period": "2026-12",
+      "views": 7723
     }
   ],
   "yearly": [
@@ -210,7 +214,7 @@
     },
     {
       "period": "2026",
-      "views": 166220
+      "views": 173943
     }
   ]
 }

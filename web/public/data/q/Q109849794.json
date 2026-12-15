@@ -4,7 +4,7 @@
   "title": "James_Cook_(running_back)",
   "description": "American football player (born 1999)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/James_Cook_Georgia.jpg?width=64",
-  "total": 609911,
+  "total": 622400,
   "monthly": [
     {
       "period": "2022-04",
@@ -85,6 +85,10 @@
     {
       "period": "2026-11",
       "views": 36066
+    },
+    {
+      "period": "2026-12",
+      "views": 12489
     }
   ],
   "yearly": [
@@ -106,7 +110,7 @@
     },
     {
       "period": "2026",
-      "views": 128093
+      "views": 140582
     }
   ]
 }

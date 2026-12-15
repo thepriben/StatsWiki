@@ -4,7 +4,7 @@
   "title": "Scuderia_Ferrari",
   "description": "Formula One team",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/GESTIONE_SPORTIVA_FERRARI_%2836309430764%29.jpg?width=64",
-  "total": 993643,
+  "total": 1001097,
   "monthly": [
     {
       "period": "2015-12",
@@ -33,6 +33,10 @@
     {
       "period": "2024-03",
       "views": 10883
+    },
+    {
+      "period": "2026-12",
+      "views": 7454
     }
   ],
   "yearly": [
@@ -55,6 +59,10 @@
     {
       "period": "2024",
       "views": 50592
+    },
+    {
+      "period": "2026",
+      "views": 7454
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Virginia_Foxx",
   "description": "United States Representative from North Carolina since 2005",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Virginia_Foxx_official_photo_%28slight_crop%29.jpg?width=64",
-  "total": 624633,
+  "total": 634341,
   "monthly": [
     {
       "period": "2019-02",
@@ -37,6 +37,10 @@
     {
       "period": "2026-11",
       "views": 467480
+    },
+    {
+      "period": "2026-12",
+      "views": 9708
     }
   ],
   "yearly": [
@@ -54,7 +58,7 @@
     },
     {
       "period": "2026",
-      "views": 495429
+      "views": 505137
     }
   ]
 }

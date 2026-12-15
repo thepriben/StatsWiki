@@ -4,7 +4,7 @@
   "title": "Avengers:_Infinity_War",
   "description": "2018 film by Anthony Russo and Joe Russo",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Avengers-infinity-war-logo.svg?width=64",
-  "total": 43190377,
+  "total": 43198271,
   "monthly": [
     {
       "period": "2017-01",
@@ -197,6 +197,10 @@
     {
       "period": "2026-08",
       "views": 246220
+    },
+    {
+      "period": "2026-12",
+      "views": 7894
     }
   ],
   "yearly": [
@@ -226,7 +230,7 @@
     },
     {
       "period": "2026",
-      "views": 263661
+      "views": 271555
     }
   ]
 }

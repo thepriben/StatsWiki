@@ -4,7 +4,7 @@
   "title": "Claire_Danes",
   "description": "American actress",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Claire_Danes_2015_%28facecrop%29.jpg?width=64",
-  "total": 4779060,
+  "total": 4786546,
   "monthly": [
     {
       "period": "2015-09",
@@ -169,6 +169,10 @@
     {
       "period": "2026-09",
       "views": 69925
+    },
+    {
+      "period": "2026-12",
+      "views": 7486
     }
   ],
   "yearly": [
@@ -214,7 +218,7 @@
     },
     {
       "period": "2026",
-      "views": 922307
+      "views": 929793
     }
   ]
 }

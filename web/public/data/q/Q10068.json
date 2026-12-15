@@ -4,7 +4,7 @@
   "title": "Lindsey_Vonn",
   "description": "American alpine skier (born 1984)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/2017_Audi_FIS_Ski_Weltcup_Garmisch-Partenkirchen_Damen_-_Lindsey_Vonn_-_by_2eight_-_8SC8048.jpg?width=64",
-  "total": 6280095,
+  "total": 6287571,
   "monthly": [
     {
       "period": "2015-07",
@@ -145,6 +145,10 @@
     {
       "period": "2026-04",
       "views": 9586
+    },
+    {
+      "period": "2026-12",
+      "views": 7476
     }
   ],
   "yearly": [
@@ -190,7 +194,7 @@
     },
     {
       "period": "2026",
-      "views": 2733810
+      "views": 2741286
     }
   ]
 }

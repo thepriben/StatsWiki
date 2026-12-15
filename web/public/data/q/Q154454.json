@@ -4,7 +4,7 @@
   "title": "NSYNC",
   "description": "American boy band",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/NSYNC.jpg?width=64",
-  "total": 1075155,
+  "total": 1084257,
   "monthly": [
     {
       "period": "2015-08",
@@ -77,6 +77,10 @@
     {
       "period": "2026-08",
       "views": 15953
+    },
+    {
+      "period": "2026-12",
+      "views": 9102
     }
   ],
   "yearly": [
@@ -114,7 +118,7 @@
     },
     {
       "period": "2026",
-      "views": 15953
+      "views": 25055
     }
   ]
 }

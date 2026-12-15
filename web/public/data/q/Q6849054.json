@@ -4,7 +4,7 @@
   "title": "Mike_Tirico",
   "description": "American sportscaster",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mike_Tirico_2017.JPG?width=64",
-  "total": 268439,
+  "total": 277225,
   "monthly": [
     {
       "period": "2016-07",
@@ -37,6 +37,10 @@
     {
       "period": "2026-11",
       "views": 14378
+    },
+    {
+      "period": "2026-12",
+      "views": 8786
     }
   ],
   "yearly": [
@@ -54,7 +58,7 @@
     },
     {
       "period": "2026",
-      "views": 135606
+      "views": 144392
     }
   ]
 }

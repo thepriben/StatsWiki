@@ -4,7 +4,7 @@
   "title": "Los_Angeles",
   "description": "seat of Los Angeles County, and largest city in California, United States",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Los_Angeles_with_Mount_Baldy.jpg?width=64",
-  "total": 23611687,
+  "total": 23619629,
   "monthly": [
     {
       "period": "2015-07",
@@ -469,6 +469,10 @@
     {
       "period": "2026-10",
       "views": 55539
+    },
+    {
+      "period": "2026-12",
+      "views": 7942
     }
   ],
   "yearly": [
@@ -518,7 +522,7 @@
     },
     {
       "period": "2026",
-      "views": 140771
+      "views": 148713
     }
   ]
 }

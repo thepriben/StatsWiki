@@ -4,7 +4,7 @@
   "title": "Jamie_Dornan",
   "description": "Northern Irish actor",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Jamie_Dornan_in_2016.png?width=64",
-  "total": 6425829,
+  "total": 6455664,
   "monthly": [
     {
       "period": "2015-07",
@@ -217,6 +217,10 @@
     {
       "period": "2026-11",
       "views": 63651
+    },
+    {
+      "period": "2026-12",
+      "views": 29835
     }
   ],
   "yearly": [
@@ -258,7 +262,7 @@
     },
     {
       "period": "2026",
-      "views": 145140
+      "views": 174975
     }
   ]
 }

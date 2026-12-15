@@ -1,0 +1,44 @@
+{
+  "qid": "Q1237067",
+  "label": "Geminids",
+  "title": "Geminids",
+  "description": "meteor shower",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Fireball_geminids_2010-12-09_01-10ut.gif?width=64",
+  "total": 205473,
+  "monthly": [
+    {
+      "period": "2017-12",
+      "views": 43682
+    },
+    {
+      "period": "2018-12",
+      "views": 140930
+    },
+    {
+      "period": "2020-12",
+      "views": 12736
+    },
+    {
+      "period": "2026-12",
+      "views": 8125
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2017",
+      "views": 43682
+    },
+    {
+      "period": "2018",
+      "views": 140930
+    },
+    {
+      "period": "2020",
+      "views": 12736
+    },
+    {
+      "period": "2026",
+      "views": 8125
+    }
+  ]
+}

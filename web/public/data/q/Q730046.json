@@ -4,7 +4,7 @@
   "title": "Goo_Goo_Dolls",
   "description": "American rock band",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Goo_goo_dolls_slide.JPG?width=64",
-  "total": 292176,
+  "total": 299652,
   "monthly": [
     {
       "period": "2017-11",
@@ -41,6 +41,10 @@
     {
       "period": "2026-11",
       "views": 57976
+    },
+    {
+      "period": "2026-12",
+      "views": 7476
     }
   ],
   "yearly": [
@@ -66,7 +70,7 @@
     },
     {
       "period": "2026",
-      "views": 105067
+      "views": 112543
     }
   ]
 }
