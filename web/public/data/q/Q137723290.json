@@ -4,7 +4,7 @@
   "title": "Killing_of_Renee_Good",
   "description": "2026 shooting of an American citizen by ICE in Minnesota",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/ICE_Agents_in_Minneapolis_After_Shooting.jpg?width=64",
-  "total": 3279051,
+  "total": 3286736,
   "monthly": [
     {
       "period": "2026-01",
@@ -25,12 +25,16 @@
     {
       "period": "2026-11",
       "views": 10925
+    },
+    {
+      "period": "2026-12",
+      "views": 7685
     }
   ],
   "yearly": [
     {
       "period": "2026",
-      "views": 3279051
+      "views": 3286736
     }
   ]
 }

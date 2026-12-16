@@ -4,7 +4,7 @@
   "title": "South_Korea",
   "description": "country in East Asia",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Seoul_%28175734251%29.jpeg?width=64",
-  "total": 16150556,
+  "total": 16158132,
   "monthly": [
     {
       "period": "2015-07",
@@ -445,6 +445,10 @@
     {
       "period": "2026-10",
       "views": 7570
+    },
+    {
+      "period": "2026-12",
+      "views": 7576
     }
   ],
   "yearly": [
@@ -494,7 +498,7 @@
     },
     {
       "period": "2026",
-      "views": 109485
+      "views": 117061
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Jacksonville_Jaguars",
   "description": "National Football League franchise in Jacksonville, Florida",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Jacksonville_Jaguars_wordmark.svg?width=64",
-  "total": 878346,
+  "total": 892261,
   "monthly": [
     {
       "period": "2015-10",
@@ -93,6 +93,10 @@
     {
       "period": "2026-11",
       "views": 9535
+    },
+    {
+      "period": "2026-12",
+      "views": 13915
     }
   ],
   "yearly": [
@@ -142,7 +146,7 @@
     },
     {
       "period": "2026",
-      "views": 58976
+      "views": 72891
     }
   ]
 }

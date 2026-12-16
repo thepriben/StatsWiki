@@ -4,7 +4,7 @@
   "title": "Monica_Lewinsky",
   "description": "American activist and writer (born 1973)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/MonicaLewinsky-byPhilipRomano.jpg?width=64",
-  "total": 10574805,
+  "total": 10582655,
   "monthly": [
     {
       "period": "2015-08",
@@ -353,6 +353,10 @@
     {
       "period": "2026-11",
       "views": 10164
+    },
+    {
+      "period": "2026-12",
+      "views": 7850
     }
   ],
   "yearly": [
@@ -402,7 +406,7 @@
     },
     {
       "period": "2026",
-      "views": 200764
+      "views": 208614
     }
   ]
 }

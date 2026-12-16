@@ -4,7 +4,7 @@
   "title": "Ursula_von_der_Leyen",
   "description": "President of the European Commission since 2019",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ursula_von_der_Leyen_2024.jpg?width=64",
-  "total": 1881367,
+  "total": 1893452,
   "monthly": [
     {
       "period": "2019-07",
@@ -133,6 +133,10 @@
     {
       "period": "2026-11",
       "views": 9619
+    },
+    {
+      "period": "2026-12",
+      "views": 12085
     }
   ],
   "yearly": [
@@ -166,7 +170,7 @@
     },
     {
       "period": "2026",
-      "views": 275038
+      "views": 287123
     }
   ]
 }

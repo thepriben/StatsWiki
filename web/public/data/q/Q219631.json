@@ -4,7 +4,7 @@
   "title": "Adam_Levine",
   "description": "American singer (born 1979)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/AdamLevine2011.jpg?width=64",
-  "total": 6008815,
+  "total": 6016262,
   "monthly": [
     {
       "period": "2015-07",
@@ -221,6 +221,10 @@
     {
       "period": "2026-10",
       "views": 74756
+    },
+    {
+      "period": "2026-12",
+      "views": 7447
     }
   ],
   "yearly": [
@@ -270,7 +274,7 @@
     },
     {
       "period": "2026",
-      "views": 163631
+      "views": 171078
     }
   ]
 }

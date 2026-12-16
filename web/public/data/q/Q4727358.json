@@ -4,7 +4,7 @@
   "title": "Alisyn_Camerota",
   "description": "American broadcast journalist and political commentator",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Alysin_Camerota_at_2016_Democratic_National_Convention.jpg?width=64",
-  "total": 102511,
+  "total": 119750,
   "monthly": [
     {
       "period": "2017-04",
@@ -21,6 +21,10 @@
     {
       "period": "2026-07",
       "views": 14667
+    },
+    {
+      "period": "2026-12",
+      "views": 17239
     }
   ],
   "yearly": [
@@ -38,7 +42,7 @@
     },
     {
       "period": "2026",
-      "views": 14667
+      "views": 31906
     }
   ]
 }

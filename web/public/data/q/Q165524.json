@@ -4,7 +4,7 @@
   "title": "Tobey_Maguire",
   "description": "American actor and film producer (born 1975)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tobey_Maguire_2014.jpg?width=64",
-  "total": 6374215,
+  "total": 6381484,
   "monthly": [
     {
       "period": "2015-09",
@@ -193,6 +193,10 @@
     {
       "period": "2026-10",
       "views": 182885
+    },
+    {
+      "period": "2026-12",
+      "views": 7269
     }
   ],
   "yearly": [
@@ -242,7 +246,7 @@
     },
     {
       "period": "2026",
-      "views": 896349
+      "views": 903618
     }
   ]
 }

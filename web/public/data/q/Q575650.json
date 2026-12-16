@@ -4,7 +4,7 @@
   "title": "Rust_(programming_language)",
   "description": "memory-safe programming language without garbage collection",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Rustc_building_paru_with_cargo_screenshot.png?width=64",
-  "total": 46737,
+  "total": 54044,
   "monthly": [
     {
       "period": "2022-07",
@@ -13,6 +13,10 @@
     {
       "period": "2026-10",
       "views": 35692
+    },
+    {
+      "period": "2026-12",
+      "views": 7307
     }
   ],
   "yearly": [
@@ -22,7 +26,7 @@
     },
     {
       "period": "2026",
-      "views": 35692
+      "views": 42999
     }
   ]
 }

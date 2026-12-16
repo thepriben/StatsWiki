@@ -4,7 +4,7 @@
   "title": "Tubifex_tubifex",
   "description": "species of annelid",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/TUBIFEX.gif?width=64",
-  "total": 230762,
+  "total": 241890,
   "monthly": [
     {
       "period": "2016-07",
@@ -33,6 +33,10 @@
     {
       "period": "2026-10",
       "views": 39180
+    },
+    {
+      "period": "2026-12",
+      "views": 11128
     }
   ],
   "yearly": [
@@ -50,7 +54,7 @@
     },
     {
       "period": "2026",
-      "views": 153670
+      "views": 164798
     }
   ]
 }

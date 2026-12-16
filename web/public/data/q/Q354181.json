@@ -4,7 +4,7 @@
   "title": "Steven_Van_Zandt",
   "description": "American musician and actor (born 1950)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Smwknd-steven-van-zandt-3814.jpg?width=64",
-  "total": 824503,
+  "total": 839613,
   "monthly": [
     {
       "period": "2015-08",
@@ -69,6 +69,10 @@
     {
       "period": "2026-08",
       "views": 13898
+    },
+    {
+      "period": "2026-12",
+      "views": 15110
     }
   ],
   "yearly": [
@@ -110,7 +114,7 @@
     },
     {
       "period": "2026",
-      "views": 13898
+      "views": 29008
     }
   ]
 }

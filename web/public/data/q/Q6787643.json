@@ -4,7 +4,7 @@
   "title": "Matka_gambling",
   "description": "A form of gambling or form of betting on numbers",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Gambling_34_seilmerke.gif?width=64",
-  "total": 265158,
+  "total": 272240,
   "monthly": [
     {
       "period": "2018-07",
@@ -37,6 +37,10 @@
     {
       "period": "2026-10",
       "views": 74908
+    },
+    {
+      "period": "2026-12",
+      "views": 7082
     }
   ],
   "yearly": [
@@ -54,7 +58,7 @@
     },
     {
       "period": "2026",
-      "views": 82979
+      "views": 90061
     }
   ]
 }

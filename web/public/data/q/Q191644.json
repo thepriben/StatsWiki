@@ -4,7 +4,7 @@
   "title": "Eva_Green",
   "description": "French actress",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Eva_Green_%28Headshot%29.jpg?width=64",
-  "total": 4012554,
+  "total": 4021458,
   "monthly": [
     {
       "period": "2015-07",
@@ -249,6 +249,10 @@
     {
       "period": "2026-11",
       "views": 80865
+    },
+    {
+      "period": "2026-12",
+      "views": 8904
     }
   ],
   "yearly": [
@@ -298,7 +302,7 @@
     },
     {
       "period": "2026",
-      "views": 128002
+      "views": 136906
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Otto_Warmbier",
   "description": "American college student who was imprisoned in North Korea",
   "image": "",
-  "total": 4683263,
+  "total": 4694113,
   "monthly": [
     {
       "period": "2016-03",
@@ -173,6 +173,10 @@
     {
       "period": "2026-07",
       "views": 11320
+    },
+    {
+      "period": "2026-12",
+      "views": 10850
     }
   ],
   "yearly": [
@@ -218,7 +222,7 @@
     },
     {
       "period": "2026",
-      "views": 228376
+      "views": 239226
     }
   ]
 }

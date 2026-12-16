@@ -4,7 +4,7 @@
   "title": "X-Men_(film)",
   "description": "2000 film directed by Bryan Singer",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/X-Men_movie_logo.png?width=64",
-  "total": 550052,
+  "total": 557700,
   "monthly": [
     {
       "period": "2016-05",
@@ -33,6 +33,10 @@
     {
       "period": "2026-10",
       "views": 19186
+    },
+    {
+      "period": "2026-12",
+      "views": 7648
     }
   ],
   "yearly": [
@@ -50,7 +54,7 @@
     },
     {
       "period": "2026",
-      "views": 105170
+      "views": 112818
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Pakistan_Super_League",
   "description": "professional Twenty20 cricket league in Pakistan, contested between six franchises comprising cricketers from Pakistan and around the world",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/PSL.svg?width=64",
-  "total": 7209772,
+  "total": 7217138,
   "monthly": [
     {
       "period": "2015-09",
@@ -105,6 +105,10 @@
     {
       "period": "2026-05",
       "views": 29805
+    },
+    {
+      "period": "2026-12",
+      "views": 7366
     }
   ],
   "yearly": [
@@ -154,7 +158,7 @@
     },
     {
       "period": "2026",
-      "views": 83386
+      "views": 90752
     }
   ]
 }

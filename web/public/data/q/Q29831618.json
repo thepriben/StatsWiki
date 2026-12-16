@@ -4,7 +4,7 @@
   "title": "XXX_(Kendrick_Lamar_song)",
   "description": "2017 song by Kendrick Lamar ft. U2",
   "image": "",
-  "total": 5936456,
+  "total": 5952882,
   "monthly": [
     {
       "period": "2018-10",
@@ -85,6 +85,10 @@
     {
       "period": "2026-11",
       "views": 427677
+    },
+    {
+      "period": "2026-12",
+      "views": 16426
     }
   ],
   "yearly": [
@@ -102,7 +106,7 @@
     },
     {
       "period": "2026",
-      "views": 4126050
+      "views": 4142476
     }
   ]
 }

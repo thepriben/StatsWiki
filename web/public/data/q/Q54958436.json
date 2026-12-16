@@ -1,0 +1,60 @@
+{
+  "qid": "Q54958436",
+  "label": "Intuit Dome",
+  "title": "Intuit_Dome",
+  "description": "indoor basketball arena in Inglewood, California, USA",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Intuit_Dome_from_L.A._Clippers_Plaza.jpg?width=64",
+  "total": 192063,
+  "monthly": [
+    {
+      "period": "2023-03",
+      "views": 18242
+    },
+    {
+      "period": "2024-01",
+      "views": 17144
+    },
+    {
+      "period": "2024-02",
+      "views": 11660
+    },
+    {
+      "period": "2024-08",
+      "views": 9084
+    },
+    {
+      "period": "2024-10",
+      "views": 70061
+    },
+    {
+      "period": "2025-01",
+      "views": 45048
+    },
+    {
+      "period": "2026-05",
+      "views": 9484
+    },
+    {
+      "period": "2026-12",
+      "views": 11340
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2023",
+      "views": 18242
+    },
+    {
+      "period": "2024",
+      "views": 107949
+    },
+    {
+      "period": "2025",
+      "views": 45048
+    },
+    {
+      "period": "2026",
+      "views": 20824
+    }
+  ]
+}

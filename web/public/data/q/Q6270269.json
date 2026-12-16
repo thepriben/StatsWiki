@@ -4,7 +4,7 @@
   "title": "Jon_Husted",
   "description": "American politician (born 1967)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Sen._Jon_Husted_official_portrait%2C_119th_Congress.jpg?width=64",
-  "total": 440806,
+  "total": 448798,
   "monthly": [
     {
       "period": "2025-01",
@@ -17,6 +17,10 @@
     {
       "period": "2026-11",
       "views": 106968
+    },
+    {
+      "period": "2026-12",
+      "views": 7992
     }
   ],
   "yearly": [
@@ -26,7 +30,7 @@
     },
     {
       "period": "2026",
-      "views": 314118
+      "views": 322110
     }
   ]
 }

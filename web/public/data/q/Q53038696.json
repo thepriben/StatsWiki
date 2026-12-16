@@ -4,7 +4,7 @@
   "title": "DK_Metcalf",
   "description": "American football player (born 1997)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/D.K._Metcalf_2020.jpg?width=64",
-  "total": 1743723,
+  "total": 1758314,
   "monthly": [
     {
       "period": "2019-10",
@@ -105,6 +105,10 @@
     {
       "period": "2026-11",
       "views": 61437
+    },
+    {
+      "period": "2026-12",
+      "views": 14591
     }
   ],
   "yearly": [
@@ -138,7 +142,7 @@
     },
     {
       "period": "2026",
-      "views": 114235
+      "views": 128826
     }
   ]
 }

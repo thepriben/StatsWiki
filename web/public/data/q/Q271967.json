@@ -4,7 +4,7 @@
   "title": "Greta_Gerwig",
   "description": "American actress and filmmaker (born 1983)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Greta_Gerwig.jpg?width=64",
-  "total": 7661992,
+  "total": 7671428,
   "monthly": [
     {
       "period": "2017-01",
@@ -121,6 +121,10 @@
     {
       "period": "2026-10",
       "views": 53427
+    },
+    {
+      "period": "2026-12",
+      "views": 9436
     }
   ],
   "yearly": [
@@ -158,7 +162,7 @@
     },
     {
       "period": "2026",
-      "views": 73641
+      "views": 83077
     }
   ]
 }

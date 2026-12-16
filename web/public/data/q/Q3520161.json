@@ -4,7 +4,7 @@
   "title": "Employees'_Provident_Fund_Organisation",
   "description": "government of India Agency",
   "image": "",
-  "total": 346371,
+  "total": 357297,
   "monthly": [
     {
       "period": "2018-09",
@@ -33,6 +33,10 @@
     {
       "period": "2026-11",
       "views": 17512
+    },
+    {
+      "period": "2026-12",
+      "views": 10926
     }
   ],
   "yearly": [
@@ -46,7 +50,7 @@
     },
     {
       "period": "2026",
-      "views": 17512
+      "views": 28438
     }
   ]
 }

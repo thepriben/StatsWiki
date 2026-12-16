@@ -4,7 +4,7 @@
   "title": "Pathaan_(film)",
   "description": "2023 Indian film by Siddharth Anand",
   "image": "",
-  "total": 19848809,
+  "total": 19857115,
   "monthly": [
     {
       "period": "2022-03",
@@ -77,6 +77,10 @@
     {
       "period": "2025-11",
       "views": 10160
+    },
+    {
+      "period": "2026-12",
+      "views": 8306
     }
   ],
   "yearly": [
@@ -95,6 +99,10 @@
     {
       "period": "2025",
       "views": 39156
+    },
+    {
+      "period": "2026",
+      "views": 8306
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Incendies",
   "description": "2010 film directed by Denis Villeneuve",
   "image": "",
-  "total": 1066389,
+  "total": 1085235,
   "monthly": [
     {
       "period": "2024-05",
@@ -77,6 +77,10 @@
     {
       "period": "2026-11",
       "views": 8744
+    },
+    {
+      "period": "2026-12",
+      "views": 18846
     }
   ],
   "yearly": [
@@ -90,7 +94,7 @@
     },
     {
       "period": "2026",
-      "views": 121036
+      "views": 139882
     }
   ]
 }

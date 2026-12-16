@@ -4,7 +4,7 @@
   "title": "1955_Le_Mans_disaster",
   "description": "deadliest accident in competitive automobile racing history",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/1955_Le_Mans_disaster.jpg?width=64",
-  "total": 130944,
+  "total": 139023,
   "monthly": [
     {
       "period": "2017-09",
@@ -33,6 +33,10 @@
     {
       "period": "2026-08",
       "views": 8512
+    },
+    {
+      "period": "2026-12",
+      "views": 8079
     }
   ],
   "yearly": [
@@ -58,7 +62,7 @@
     },
     {
       "period": "2026",
-      "views": 8512
+      "views": 16591
     }
   ]
 }

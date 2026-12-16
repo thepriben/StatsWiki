@@ -4,7 +4,7 @@
   "title": "Sherrod_Brown",
   "description": "American politician and educator (born 1952)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Sherrod_Brown_official_photo_2009.jpg?width=64",
-  "total": 655850,
+  "total": 678860,
   "monthly": [
     {
       "period": "2017-11",
@@ -57,6 +57,10 @@
     {
       "period": "2026-11",
       "views": 279368
+    },
+    {
+      "period": "2026-12",
+      "views": 23010
     }
   ],
   "yearly": [
@@ -86,7 +90,7 @@
     },
     {
       "period": "2026",
-      "views": 308789
+      "views": 331799
     }
   ]
 }

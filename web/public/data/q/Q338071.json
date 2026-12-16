@@ -4,7 +4,7 @@
   "title": "Euro_banknotes",
   "description": "banknote of the European currency euro",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Euro_Series_Banknotes_%282019%29_-_centered.png?width=64",
-  "total": 38437,
+  "total": 46731,
   "monthly": [
     {
       "period": "2021-02",
@@ -13,6 +13,10 @@
     {
       "period": "2026-07",
       "views": 8969
+    },
+    {
+      "period": "2026-12",
+      "views": 8294
     }
   ],
   "yearly": [
@@ -22,7 +26,7 @@
     },
     {
       "period": "2026",
-      "views": 8969
+      "views": 17263
     }
   ]
 }

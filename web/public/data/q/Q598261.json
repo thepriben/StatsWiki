@@ -4,17 +4,21 @@
   "title": "Battle_of_Tricamarum",
   "description": "battle between Byzantine Empire and Vandal Kingdom during Vandalic War",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Vandals_455.jpg?width=64",
-  "total": 9445,
+  "total": 16910,
   "monthly": [
     {
       "period": "2026-08",
       "views": 9445
+    },
+    {
+      "period": "2026-12",
+      "views": 7465
     }
   ],
   "yearly": [
     {
       "period": "2026",
-      "views": 9445
+      "views": 16910
     }
   ]
 }

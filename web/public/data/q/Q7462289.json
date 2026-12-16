@@ -4,7 +4,7 @@
   "title": "Shah_Rukh_Khan_filmography",
   "description": "filmography of Indian actor Shah Rukh Khan",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Sharukhan.jpg?width=64",
-  "total": 1127949,
+  "total": 1135507,
   "monthly": [
     {
       "period": "2015-11",
@@ -73,6 +73,10 @@
     {
       "period": "2026-11",
       "views": 9031
+    },
+    {
+      "period": "2026-12",
+      "views": 7558
     }
   ],
   "yearly": [
@@ -102,7 +106,7 @@
     },
     {
       "period": "2026",
-      "views": 9031
+      "views": 16589
     }
   ]
 }
