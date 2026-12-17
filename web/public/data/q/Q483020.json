@@ -4,7 +4,7 @@
   "title": "Paris_Saint-Germain_FC",
   "description": "association football club in Paris, France",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Kiev-PSG_%285%29.jpg?width=64",
-  "total": 16107515,
+  "total": 16115707,
   "monthly": [
     {
       "period": "2015-07",
@@ -413,6 +413,10 @@
     {
       "period": "2026-10",
       "views": 49274
+    },
+    {
+      "period": "2026-12",
+      "views": 8192
     }
   ],
   "yearly": [
@@ -462,7 +466,7 @@
     },
     {
       "period": "2026",
-      "views": 1390348
+      "views": 1398540
     }
   ]
 }

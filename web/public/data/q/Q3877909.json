@@ -4,7 +4,7 @@
   "title": "Nomad_(Marvel_Comics)",
   "description": "fictional character from Marvel Comics",
   "image": "",
-  "total": 161345,
+  "total": 177387,
   "monthly": [
     {
       "period": "2024-12",
@@ -17,6 +17,10 @@
     {
       "period": "2026-11",
       "views": 16691
+    },
+    {
+      "period": "2026-12",
+      "views": 16042
     }
   ],
   "yearly": [
@@ -26,7 +30,7 @@
     },
     {
       "period": "2026",
-      "views": 138510
+      "views": 154552
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Humboldt_Broncos_bus_crash",
   "description": "bus crash in Saskatchewan, Canada, on April 6, 2018",
   "image": "",
-  "total": 625102,
+  "total": 666393,
   "monthly": [
     {
       "period": "2018-04",
@@ -53,6 +53,10 @@
     {
       "period": "2026-08",
       "views": 10345
+    },
+    {
+      "period": "2026-12",
+      "views": 41291
     }
   ],
   "yearly": [
@@ -78,7 +82,7 @@
     },
     {
       "period": "2026",
-      "views": 10345
+      "views": 51636
     }
   ]
 }

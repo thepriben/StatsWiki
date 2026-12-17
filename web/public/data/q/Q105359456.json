@@ -4,7 +4,7 @@
   "title": "Ant-Man_and_the_Wasp:_Quantumania",
   "description": "2023 film directed by Peyton Reed",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ant_Man_And_The_Wasp_Quantumania_Logo.svg?width=64",
-  "total": 8422167,
+  "total": 8436055,
   "monthly": [
     {
       "period": "2021-05",
@@ -69,6 +69,10 @@
     {
       "period": "2024-07",
       "views": 18250
+    },
+    {
+      "period": "2026-12",
+      "views": 13888
     }
   ],
   "yearly": [
@@ -87,6 +91,10 @@
     {
       "period": "2024",
       "views": 18250
+    },
+    {
+      "period": "2026",
+      "views": 13888
     }
   ]
 }

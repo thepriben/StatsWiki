@@ -1,11 +1,27 @@
 {
   "qid": "Q112122181",
   "label": "characters of the Marvel Cinematic Universe: M–Z",
-  "title": "Victor_von_Doom_(Marvel_Cinematic_Universe)",
+  "title": "Sheila_Rivera",
   "description": "Wikimedia list article",
   "image": "",
-  "total": 284220,
+  "total": 527847,
   "monthly": [
+    {
+      "period": "2022-11",
+      "views": 62169
+    },
+    {
+      "period": "2023-05",
+      "views": 35821
+    },
+    {
+      "period": "2025-02",
+      "views": 24440
+    },
+    {
+      "period": "2025-05",
+      "views": 52823
+    },
     {
       "period": "2025-07",
       "views": 22592
@@ -24,17 +40,25 @@
     },
     {
       "period": "2026-12",
-      "views": 22482
+      "views": 90856
     }
   ],
   "yearly": [
     {
+      "period": "2022",
+      "views": 62169
+    },
+    {
+      "period": "2023",
+      "views": 35821
+    },
+    {
       "period": "2025",
-      "views": 22592
+      "views": 99855
     },
     {
       "period": "2026",
-      "views": 261628
+      "views": 330002
     }
   ]
 }

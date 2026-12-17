@@ -4,7 +4,7 @@
   "title": "List_of_most_expensive_films",
   "description": "Wikimedia list article",
   "image": "",
-  "total": 3298994,
+  "total": 3313892,
   "monthly": [
     {
       "period": "2015-11",
@@ -89,6 +89,10 @@
     {
       "period": "2026-07",
       "views": 94654
+    },
+    {
+      "period": "2026-12",
+      "views": 14898
     }
   ],
   "yearly": [
@@ -126,7 +130,7 @@
     },
     {
       "period": "2026",
-      "views": 94654
+      "views": 109552
     }
   ]
 }

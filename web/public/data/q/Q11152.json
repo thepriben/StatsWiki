@@ -4,7 +4,7 @@
   "title": "EFL_Cup",
   "description": "English association football competition",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/League_Cup_at_Old_Trafford.jpg?width=64",
-  "total": 6927971,
+  "total": 6938836,
   "monthly": [
     {
       "period": "2016-08",
@@ -321,6 +321,10 @@
     {
       "period": "2026-10",
       "views": 77964
+    },
+    {
+      "period": "2026-12",
+      "views": 10865
     }
   ],
   "yearly": [
@@ -366,7 +370,7 @@
     },
     {
       "period": "2026",
-      "views": 484403
+      "views": 495268
     }
   ]
 }

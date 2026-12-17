@@ -4,17 +4,21 @@
   "title": "Infinity_Vision",
   "description": "film theatre certification by Disney",
   "image": "",
-  "total": 27753,
+  "total": 43502,
   "monthly": [
     {
       "period": "2026-07",
       "views": 27753
+    },
+    {
+      "period": "2026-12",
+      "views": 15749
     }
   ],
   "yearly": [
     {
       "period": "2026",
-      "views": 27753
+      "views": 43502
     }
   ]
 }

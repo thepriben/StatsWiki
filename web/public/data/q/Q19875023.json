@@ -4,7 +4,7 @@
   "title": "Dan_Lawrence",
   "description": "British cricketer (born 1997)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Daniel_Lawrence.jpg?width=64",
-  "total": 40766,
+  "total": 62326,
   "monthly": [
     {
       "period": "2021-01",
@@ -17,6 +17,10 @@
     {
       "period": "2026-08",
       "views": 10953
+    },
+    {
+      "period": "2026-12",
+      "views": 21560
     }
   ],
   "yearly": [
@@ -26,7 +30,7 @@
     },
     {
       "period": "2026",
-      "views": 10953
+      "views": 32513
     }
   ]
 }

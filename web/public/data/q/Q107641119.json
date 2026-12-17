@@ -4,7 +4,7 @@
   "title": "Sonny_Baker",
   "description": "English cricketer",
   "image": "",
-  "total": 42590,
+  "total": 72536,
   "monthly": [
     {
       "period": "2025-08",
@@ -17,6 +17,10 @@
     {
       "period": "2026-06",
       "views": 19430
+    },
+    {
+      "period": "2026-12",
+      "views": 29946
     }
   ],
   "yearly": [
@@ -26,7 +30,7 @@
     },
     {
       "period": "2026",
-      "views": 19430
+      "views": 49376
     }
   ]
 }

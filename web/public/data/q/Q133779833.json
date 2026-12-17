@@ -4,7 +4,7 @@
   "title": "Production_of_Avengers:_Doomsday_and_Avengers:_Secret_Wars",
   "description": "",
   "image": "",
-  "total": 35153,
+  "total": 46472,
   "monthly": [
     {
       "period": "2026-07",
@@ -13,12 +13,16 @@
     {
       "period": "2026-08",
       "views": 26767
+    },
+    {
+      "period": "2026-12",
+      "views": 11319
     }
   ],
   "yearly": [
     {
       "period": "2026",
-      "views": 35153
+      "views": 46472
     }
   ]
 }

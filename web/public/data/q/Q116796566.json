@@ -4,7 +4,7 @@
   "title": "FIFA_Intercontinental_Cup",
   "description": "annual international men's association football competition",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/2024_FIFA_Intercontinental_Cup_logo.svg?width=64",
-  "total": 169796,
+  "total": 195197,
   "monthly": [
     {
       "period": "2024-12",
@@ -21,6 +21,10 @@
     {
       "period": "2026-09",
       "views": 7861
+    },
+    {
+      "period": "2026-12",
+      "views": 25401
     }
   ],
   "yearly": [
@@ -34,7 +38,7 @@
     },
     {
       "period": "2026",
-      "views": 7861
+      "views": 33262
     }
   ]
 }

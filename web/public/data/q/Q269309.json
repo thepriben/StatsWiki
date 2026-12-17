@@ -4,7 +4,7 @@
   "title": "Talulah_Riley",
   "description": "British actress",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/TalulahRileyAug09_%28cropped%29.jpg?width=64",
-  "total": 10906117,
+  "total": 10913170,
   "monthly": [
     {
       "period": "2015-09",
@@ -349,6 +349,10 @@
     {
       "period": "2026-09",
       "views": 17255
+    },
+    {
+      "period": "2026-12",
+      "views": 7053
     }
   ],
   "yearly": [
@@ -398,7 +402,7 @@
     },
     {
       "period": "2026",
-      "views": 311251
+      "views": 318304
     }
   ]
 }

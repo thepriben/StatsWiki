@@ -4,17 +4,21 @@
   "title": "Give_Me_Some_Sugah",
   "description": "2026 film",
   "image": "",
-  "total": 14308,
+  "total": 29818,
   "monthly": [
     {
       "period": "2026-11",
       "views": 14308
+    },
+    {
+      "period": "2026-12",
+      "views": 15510
     }
   ],
   "yearly": [
     {
       "period": "2026",
-      "views": 14308
+      "views": 29818
     }
   ]
 }

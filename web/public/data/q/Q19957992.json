@@ -4,7 +4,7 @@
   "title": "Louise_Haigh",
   "description": "British politician",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Official_portrait_of_Louise_Haigh_crop_2.jpg?width=64",
-  "total": 554610,
+  "total": 563037,
   "monthly": [
     {
       "period": "2024-07",
@@ -41,6 +41,10 @@
     {
       "period": "2026-11",
       "views": 35880
+    },
+    {
+      "period": "2026-12",
+      "views": 8427
     }
   ],
   "yearly": [
@@ -54,7 +58,7 @@
     },
     {
       "period": "2026",
-      "views": 276855
+      "views": 285282
     }
   ]
 }

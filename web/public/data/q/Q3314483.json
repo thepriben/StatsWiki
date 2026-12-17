@@ -1,0 +1,40 @@
+{
+  "qid": "Q3314483",
+  "label": "fruit",
+  "title": "Fruit",
+  "description": "typically sweet and/or sour, edible part/s of a plant that resembles seed-bearing fruit",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Fruit_Stall_in_Barcelona_Market.jpg?width=64",
+  "total": 446343,
+  "monthly": [
+    {
+      "period": "2016-10",
+      "views": 78270
+    },
+    {
+      "period": "2019-09",
+      "views": 340032
+    },
+    {
+      "period": "2019-11",
+      "views": 20864
+    },
+    {
+      "period": "2026-12",
+      "views": 7177
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2016",
+      "views": 78270
+    },
+    {
+      "period": "2019",
+      "views": 360896
+    },
+    {
+      "period": "2026",
+      "views": 7177
+    }
+  ]
+}

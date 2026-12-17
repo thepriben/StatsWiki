@@ -4,7 +4,7 @@
   "title": "Eternals_(film)",
   "description": "2021 film by Chloé Zhao",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Eternals_logo.png?width=64",
-  "total": 16414960,
+  "total": 16425974,
   "monthly": [
     {
       "period": "2019-07",
@@ -137,6 +137,10 @@
     {
       "period": "2026-08",
       "views": 19844
+    },
+    {
+      "period": "2026-12",
+      "views": 11014
     }
   ],
   "yearly": [
@@ -170,7 +174,7 @@
     },
     {
       "period": "2026",
-      "views": 30752
+      "views": 41766
     }
   ]
 }

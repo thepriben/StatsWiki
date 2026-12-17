@@ -4,7 +4,7 @@
   "title": "Romancham",
   "description": "2023 film directed by Jithu Madhavan",
   "image": "",
-  "total": 212140,
+  "total": 219113,
   "monthly": [
     {
       "period": "2023-04",
@@ -13,6 +13,10 @@
     {
       "period": "2026-11",
       "views": 29616
+    },
+    {
+      "period": "2026-12",
+      "views": 6973
     }
   ],
   "yearly": [
@@ -22,7 +26,7 @@
     },
     {
       "period": "2026",
-      "views": 29616
+      "views": 36589
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "The_Chronicles_of_Narnia_(film_series)",
   "description": "21st-century film series adaptation of the 1950s children's fantasy novels",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Chronicles_of_Narnia_logo.svg?width=64",
-  "total": 109129,
+  "total": 119112,
   "monthly": [
     {
       "period": "2015-07",
@@ -25,6 +25,10 @@
     {
       "period": "2026-10",
       "views": 39388
+    },
+    {
+      "period": "2026-12",
+      "views": 9983
     }
   ],
   "yearly": [
@@ -38,7 +42,7 @@
     },
     {
       "period": "2026",
-      "views": 39388
+      "views": 49371
     }
   ]
 }

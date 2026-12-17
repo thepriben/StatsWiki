@@ -4,7 +4,7 @@
   "title": "James_McConnell_(footballer,_born_2004)",
   "description": "English association football player",
   "image": "",
-  "total": 96545,
+  "total": 150757,
   "monthly": [
     {
       "period": "2024-01",
@@ -17,6 +17,10 @@
     {
       "period": "2026-09",
       "views": 8115
+    },
+    {
+      "period": "2026-12",
+      "views": 54212
     }
   ],
   "yearly": [
@@ -26,7 +30,7 @@
     },
     {
       "period": "2026",
-      "views": 8115
+      "views": 62327
     }
   ]
 }

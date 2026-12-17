@@ -4,17 +4,21 @@
   "title": "Aslan",
   "description": "fictional lion, a deity in The Chronicles of Narnia",
   "image": "",
-  "total": 9873,
+  "total": 18258,
   "monthly": [
     {
       "period": "2026-10",
       "views": 9873
+    },
+    {
+      "period": "2026-12",
+      "views": 8385
     }
   ],
   "yearly": [
     {
       "period": "2026",
-      "views": 9873
+      "views": 18258
     }
   ]
 }

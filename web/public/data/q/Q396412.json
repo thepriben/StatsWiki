@@ -4,7 +4,7 @@
   "title": "Indian_Premier_League",
   "description": "professional cricket league in India",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Premier_League.jpg?width=64",
-  "total": 61423726,
+  "total": 61433102,
   "monthly": [
     {
       "period": "2016-02",
@@ -241,6 +241,10 @@
     {
       "period": "2026-06",
       "views": 60322
+    },
+    {
+      "period": "2026-12",
+      "views": 9376
     }
   ],
   "yearly": [
@@ -286,7 +290,7 @@
     },
     {
       "period": "2026",
-      "views": 1037332
+      "views": 1046708
     }
   ]
 }

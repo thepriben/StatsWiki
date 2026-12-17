@@ -2,9 +2,9 @@
   "qid": "Q714610",
   "label": "Timothy Busfield",
   "title": "Timothy_Busfield",
-  "description": "American actor and writer",
+  "description": "American actor, writer, producer, and director (born 1957)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Timothy_Busfield_2016.jpg?width=64",
-  "total": 1726110,
+  "total": 1749773,
   "monthly": [
     {
       "period": "2015-08",
@@ -41,6 +41,10 @@
     {
       "period": "2026-10",
       "views": 12340
+    },
+    {
+      "period": "2026-12",
+      "views": 23663
     }
   ],
   "yearly": [
@@ -58,7 +62,7 @@
     },
     {
       "period": "2026",
-      "views": 1673193
+      "views": 1696856
     }
   ]
 }

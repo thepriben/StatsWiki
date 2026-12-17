@@ -4,7 +4,7 @@
   "title": "High_Potential",
   "description": "television series",
   "image": "",
-  "total": 3091229,
+  "total": 3098453,
   "monthly": [
     {
       "period": "2025-01",
@@ -57,6 +57,10 @@
     {
       "period": "2026-05",
       "views": 15546
+    },
+    {
+      "period": "2026-12",
+      "views": 7224
     }
   ],
   "yearly": [
@@ -66,7 +70,7 @@
     },
     {
       "period": "2026",
-      "views": 939139
+      "views": 946363
     }
   ]
 }
