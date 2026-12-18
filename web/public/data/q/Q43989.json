@@ -4,7 +4,7 @@
   "title": "Grigori_Rasputin",
   "description": "Russian mystic (1869–1916)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Rasputin_PA.jpg?width=64",
-  "total": 6828147,
+  "total": 6835530,
   "monthly": [
     {
       "period": "2015-08",
@@ -333,6 +333,10 @@
     {
       "period": "2026-11",
       "views": 21383
+    },
+    {
+      "period": "2026-12",
+      "views": 7383
     }
   ],
   "yearly": [
@@ -382,7 +386,7 @@
     },
     {
       "period": "2026",
-      "views": 122417
+      "views": 129800
     }
   ]
 }

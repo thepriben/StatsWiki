@@ -4,7 +4,7 @@
   "title": "Cantor_Fitzgerald",
   "description": "American financial services company",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Cantor_Fitzgerald_logo.svg?width=64",
-  "total": 421071,
+  "total": 436653,
   "monthly": [
     {
       "period": "2015-09",
@@ -49,6 +49,10 @@
     {
       "period": "2026-09",
       "views": 110837
+    },
+    {
+      "period": "2026-12",
+      "views": 15582
     }
   ],
   "yearly": [
@@ -86,7 +90,7 @@
     },
     {
       "period": "2026",
-      "views": 110837
+      "views": 126419
     }
   ]
 }

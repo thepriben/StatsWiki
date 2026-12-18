@@ -4,7 +4,7 @@
   "title": "Fleetwood_Town_F.C.",
   "description": "association football club in Fleetwood, England",
   "image": "",
-  "total": 332140,
+  "total": 355007,
   "monthly": [
     {
       "period": "2015-11",
@@ -25,6 +25,10 @@
     {
       "period": "2026-10",
       "views": 221805
+    },
+    {
+      "period": "2026-12",
+      "views": 22867
     }
   ],
   "yearly": [
@@ -42,7 +46,7 @@
     },
     {
       "period": "2026",
-      "views": 254002
+      "views": 276869
     }
   ]
 }

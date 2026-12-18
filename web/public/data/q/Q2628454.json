@@ -4,7 +4,7 @@
   "title": "Sack_of_Rome_(546)",
   "description": "siege of Rome during the Gothic War",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Walls_of_Rome_6th_century_%28cropped%29.png?width=64",
-  "total": 40579,
+  "total": 50779,
   "monthly": [
     {
       "period": "2021-12",
@@ -17,6 +17,10 @@
     {
       "period": "2026-06",
       "views": 11077
+    },
+    {
+      "period": "2026-12",
+      "views": 10200
     }
   ],
   "yearly": [
@@ -30,7 +34,7 @@
     },
     {
       "period": "2026",
-      "views": 11077
+      "views": 21277
     }
   ]
 }

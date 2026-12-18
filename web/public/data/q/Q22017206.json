@@ -2,9 +2,9 @@
   "qid": "Q22017206",
   "label": "Library Genesis",
   "title": "Library_Genesis",
-  "description": "search engine for scientific articles and books",
+  "description": "a website, search engine, and online repository that provides free access to scholarly articles and books",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Libgen_English_interface.png?width=64",
-  "total": 6268477,
+  "total": 6384894,
   "monthly": [
     {
       "period": "2018-08",
@@ -188,7 +188,7 @@
     },
     {
       "period": "2026-12",
-      "views": 31215
+      "views": 147632
     }
   ],
   "yearly": [
@@ -226,7 +226,7 @@
     },
     {
       "period": "2026",
-      "views": 128003
+      "views": 244420
     }
   ]
 }

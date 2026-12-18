@@ -1,0 +1,28 @@
+{
+  "qid": "Q12263",
+  "label": "mahjong",
+  "title": "Mahjong",
+  "description": "tile-based game",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mahjong_game.jpg?width=64",
+  "total": 36061,
+  "monthly": [
+    {
+      "period": "2021-01",
+      "views": 26294
+    },
+    {
+      "period": "2026-12",
+      "views": 9767
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2021",
+      "views": 26294
+    },
+    {
+      "period": "2026",
+      "views": 9767
+    }
+  ]
+}

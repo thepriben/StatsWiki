@@ -4,7 +4,7 @@
   "title": "Chuck_Edwards",
   "description": "American politician (born 1960)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/ChuckEdwardsNC.jpeg?width=64",
-  "total": 152614,
+  "total": 168591,
   "monthly": [
     {
       "period": "2022-05",
@@ -21,6 +21,10 @@
     {
       "period": "2026-09",
       "views": 9419
+    },
+    {
+      "period": "2026-12",
+      "views": 15977
     }
   ],
   "yearly": [
@@ -34,7 +38,7 @@
     },
     {
       "period": "2026",
-      "views": 64939
+      "views": 80916
     }
   ]
 }

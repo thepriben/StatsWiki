@@ -4,7 +4,7 @@
   "title": "Andy_Ogles",
   "description": "American politician (born 1971)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Congressman_Andy_Ogles_2022.jpg?width=64",
-  "total": 236262,
+  "total": 255556,
   "monthly": [
     {
       "period": "2023-03",
@@ -41,6 +41,10 @@
     {
       "period": "2026-08",
       "views": 45278
+    },
+    {
+      "period": "2026-12",
+      "views": 19294
     }
   ],
   "yearly": [
@@ -58,7 +62,7 @@
     },
     {
       "period": "2026",
-      "views": 95478
+      "views": 114772
     }
   ]
 }

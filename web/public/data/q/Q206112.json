@@ -4,7 +4,7 @@
   "title": "Willie_Nelson",
   "description": "American country musician (born 1933)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Willie_UK2K7_2.JPG?width=64",
-  "total": 5997115,
+  "total": 6005663,
   "monthly": [
     {
       "period": "2015-08",
@@ -381,6 +381,10 @@
     {
       "period": "2026-11",
       "views": 42494
+    },
+    {
+      "period": "2026-12",
+      "views": 8548
     }
   ],
   "yearly": [
@@ -430,7 +434,7 @@
     },
     {
       "period": "2026",
-      "views": 383322
+      "views": 391870
     }
   ]
 }

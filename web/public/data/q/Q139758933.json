@@ -4,7 +4,7 @@
   "title": "Myka_Lockwood",
   "description": "American professional wrestler and former acrobatics athlete",
   "image": "",
-  "total": 39848,
+  "total": 56819,
   "monthly": [
     {
       "period": "2026-08",
@@ -13,12 +13,16 @@
     {
       "period": "2026-11",
       "views": 18232
+    },
+    {
+      "period": "2026-12",
+      "views": 16971
     }
   ],
   "yearly": [
     {
       "period": "2026",
-      "views": 39848
+      "views": 56819
     }
   ]
 }

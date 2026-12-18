@@ -4,7 +4,7 @@
   "title": "Die_Antwoord",
   "description": "South African rap-rave group",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Die_Antwoord_in_LA_2010_07_17.jpg?width=64",
-  "total": 510443,
+  "total": 520503,
   "monthly": [
     {
       "period": "2015-07",
@@ -49,6 +49,10 @@
     {
       "period": "2026-07",
       "views": 15582
+    },
+    {
+      "period": "2026-12",
+      "views": 10060
     }
   ],
   "yearly": [
@@ -78,7 +82,7 @@
     },
     {
       "period": "2026",
-      "views": 15582
+      "views": 25642
     }
   ]
 }

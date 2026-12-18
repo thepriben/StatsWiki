@@ -4,7 +4,7 @@
   "title": "BTS_(band)",
   "description": "South Korean musical group; boy band",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/BTS_during_a_White_House_press_conference_May_31%2C_2022_%28cropped%29.jpg?width=64",
-  "total": 53012677,
+  "total": 53020466,
   "monthly": [
     {
       "period": "2016-05",
@@ -429,6 +429,10 @@
     {
       "period": "2026-09",
       "views": 32839
+    },
+    {
+      "period": "2026-12",
+      "views": 7789
     }
   ],
   "yearly": [
@@ -474,7 +478,7 @@
     },
     {
       "period": "2026",
-      "views": 1622121
+      "views": 1629910
     }
   ]
 }

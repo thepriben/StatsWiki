@@ -1,0 +1,76 @@
+{
+  "qid": "Q235326",
+  "label": "Seattle SuperSonics",
+  "title": "Seattle_SuperSonics",
+  "description": "former American professional basketball team",
+  "image": "",
+  "total": 310870,
+  "monthly": [
+    {
+      "period": "2016-05",
+      "views": 40196
+    },
+    {
+      "period": "2016-07",
+      "views": 33239
+    },
+    {
+      "period": "2017-06",
+      "views": 24513
+    },
+    {
+      "period": "2018-06",
+      "views": 10736
+    },
+    {
+      "period": "2018-10",
+      "views": 50431
+    },
+    {
+      "period": "2020-05",
+      "views": 33618
+    },
+    {
+      "period": "2025-05",
+      "views": 8791
+    },
+    {
+      "period": "2025-06",
+      "views": 60283
+    },
+    {
+      "period": "2026-03",
+      "views": 34826
+    },
+    {
+      "period": "2026-12",
+      "views": 14237
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2016",
+      "views": 73435
+    },
+    {
+      "period": "2017",
+      "views": 24513
+    },
+    {
+      "period": "2018",
+      "views": 61167
+    },
+    {
+      "period": "2020",
+      "views": 33618
+    },
+    {
+      "period": "2025",
+      "views": 69074
+    },
+    {
+      "period": "2026",
+      "views": 49063
+    }
+  ]
+}

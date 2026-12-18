@@ -4,7 +4,7 @@
   "title": "Benedict_Cumberbatch",
   "description": "English actor (born 1976)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/BCumberbatch_Comic-Con_2019.jpg?width=64",
-  "total": 14437984,
+  "total": 14448154,
   "monthly": [
     {
       "period": "2015-07",
@@ -345,6 +345,10 @@
     {
       "period": "2026-07",
       "views": 10791
+    },
+    {
+      "period": "2026-12",
+      "views": 10170
     }
   ],
   "yearly": [
@@ -394,7 +398,7 @@
     },
     {
       "period": "2026",
-      "views": 10791
+      "views": 20961
     }
   ]
 }

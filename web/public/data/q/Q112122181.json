@@ -4,15 +4,19 @@
   "title": "Sheila_Rivera",
   "description": "Wikimedia list article",
   "image": "",
-  "total": 527847,
+  "total": 798803,
   "monthly": [
     {
       "period": "2022-11",
-      "views": 62169
+      "views": 173419
     },
     {
       "period": "2023-05",
       "views": 35821
+    },
+    {
+      "period": "2023-11",
+      "views": 53777
     },
     {
       "period": "2025-02",
@@ -40,17 +44,17 @@
     },
     {
       "period": "2026-12",
-      "views": 90856
+      "views": 196785
     }
   ],
   "yearly": [
     {
       "period": "2022",
-      "views": 62169
+      "views": 173419
     },
     {
       "period": "2023",
-      "views": 35821
+      "views": 89598
     },
     {
       "period": "2025",
@@ -58,7 +62,7 @@
     },
     {
       "period": "2026",
-      "views": 330002
+      "views": 435931
     }
   ]
 }

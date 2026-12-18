@@ -4,7 +4,7 @@
   "title": "BBC",
   "description": "British public service broadcaster",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Broadcasting_House_20160816.jpg?width=64",
-  "total": 4577000,
+  "total": 4584825,
   "monthly": [
     {
       "period": "2017-05",
@@ -264,7 +264,7 @@
     },
     {
       "period": "2026-12",
-      "views": 10379
+      "views": 18204
     }
   ],
   "yearly": [
@@ -306,7 +306,7 @@
     },
     {
       "period": "2026",
-      "views": 371245
+      "views": 379070
     }
   ]
 }
