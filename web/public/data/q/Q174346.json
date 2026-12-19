@@ -4,7 +4,7 @@
   "title": "Katie_Holmes",
   "description": "American actress (born 1978)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Katie_Holmes_WHCAD_%28cropped%29.jpg?width=64",
-  "total": 5428696,
+  "total": 5435956,
   "monthly": [
     {
       "period": "2015-07",
@@ -321,6 +321,10 @@
     {
       "period": "2026-09",
       "views": 18834
+    },
+    {
+      "period": "2026-12",
+      "views": 7260
     }
   ],
   "yearly": [
@@ -370,7 +374,7 @@
     },
     {
       "period": "2026",
-      "views": 266464
+      "views": 273724
     }
   ]
 }

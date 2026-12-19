@@ -4,7 +4,7 @@
   "title": "Matt_Hancock",
   "description": "British politician (born 1978)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Official_portrait_of_Rt_Hon_Matt_Hancock_MP_crop_2.jpg?width=64",
-  "total": 2835408,
+  "total": 2842990,
   "monthly": [
     {
       "period": "2018-07",
@@ -77,6 +77,10 @@
     {
       "period": "2026-10",
       "views": 7688
+    },
+    {
+      "period": "2026-12",
+      "views": 7582
     }
   ],
   "yearly": [
@@ -106,7 +110,7 @@
     },
     {
       "period": "2026",
-      "views": 7688
+      "views": 15270
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Los_Angeles_Chargers",
   "description": "National Football League franchise in Inglewood, California",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Los_Angeles_Chargers_2020_wordmark.svg?width=64",
-  "total": 1388157,
+  "total": 1396427,
   "monthly": [
     {
       "period": "2017-01",
@@ -165,6 +165,10 @@
     {
       "period": "2026-11",
       "views": 9123
+    },
+    {
+      "period": "2026-12",
+      "views": 8270
     }
   ],
   "yearly": [
@@ -206,7 +210,7 @@
     },
     {
       "period": "2026",
-      "views": 33003
+      "views": 41273
     }
   ]
 }

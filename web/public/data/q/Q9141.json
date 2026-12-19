@@ -4,7 +4,7 @@
   "title": "Taj_Mahal",
   "description": "marble mausoleum in Agra, India",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Taj_Mahal_%28Edited%29.jpeg?width=64",
-  "total": 28641016,
+  "total": 28648374,
   "monthly": [
     {
       "period": "2015-07",
@@ -453,6 +453,10 @@
     {
       "period": "2026-05",
       "views": 8553
+    },
+    {
+      "period": "2026-12",
+      "views": 7358
     }
   ],
   "yearly": [
@@ -502,7 +506,7 @@
     },
     {
       "period": "2026",
-      "views": 8553
+      "views": 15911
     }
   ]
 }

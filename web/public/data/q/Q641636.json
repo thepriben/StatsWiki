@@ -1,0 +1,64 @@
+{
+  "qid": "Q641636",
+  "label": "Bene Gesserit",
+  "title": "Bene_Gesserit",
+  "description": "fictional organization",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Dune_Bene_Gesserit.png?width=64",
+  "total": 1026991,
+  "monthly": [
+    {
+      "period": "2020-09",
+      "views": 44583
+    },
+    {
+      "period": "2021-10",
+      "views": 200021
+    },
+    {
+      "period": "2021-11",
+      "views": 45315
+    },
+    {
+      "period": "2024-02",
+      "views": 24913
+    },
+    {
+      "period": "2024-03",
+      "views": 636985
+    },
+    {
+      "period": "2024-04",
+      "views": 24508
+    },
+    {
+      "period": "2024-05",
+      "views": 31733
+    },
+    {
+      "period": "2024-11",
+      "views": 11795
+    },
+    {
+      "period": "2026-12",
+      "views": 7138
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2020",
+      "views": 44583
+    },
+    {
+      "period": "2021",
+      "views": 245336
+    },
+    {
+      "period": "2024",
+      "views": 729934
+    },
+    {
+      "period": "2026",
+      "views": 7138
+    }
+  ]
+}

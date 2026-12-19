@@ -4,11 +4,15 @@
   "title": "Earth-616_(Marvel_Cinematic_Universe)",
   "description": "Marvel Cinematic Universe setting",
   "image": "",
-  "total": 232967,
+  "total": 376838,
   "monthly": [
     {
       "period": "2024-07",
       "views": 64503
+    },
+    {
+      "period": "2025-02",
+      "views": 126466
     },
     {
       "period": "2025-07",
@@ -16,7 +20,7 @@
     },
     {
       "period": "2026-12",
-      "views": 102625
+      "views": 120030
     }
   ],
   "yearly": [
@@ -26,11 +30,11 @@
     },
     {
       "period": "2025",
-      "views": 65839
+      "views": 192305
     },
     {
       "period": "2026",
-      "views": 102625
+      "views": 120030
     }
   ]
 }

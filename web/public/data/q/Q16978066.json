@@ -4,7 +4,7 @@
   "title": "Fallon_Sherrock",
   "description": "English darts player",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Fallon_Sherrock_-_2022_%28cropped%29.jpg?width=64",
-  "total": 450014,
+  "total": 470902,
   "monthly": [
     {
       "period": "2016-01",
@@ -41,6 +41,10 @@
     {
       "period": "2026-10",
       "views": 44867
+    },
+    {
+      "period": "2026-12",
+      "views": 20888
     }
   ],
   "yearly": [
@@ -70,7 +74,7 @@
     },
     {
       "period": "2026",
-      "views": 44867
+      "views": 65755
     }
   ]
 }

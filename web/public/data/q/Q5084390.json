@@ -4,7 +4,7 @@
   "title": "Charli_XCX",
   "description": "British singer (born 1992)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Charli_xcx_at_Berlinale_2026-1.jpg?width=64",
-  "total": 8883299,
+  "total": 8891481,
   "monthly": [
     {
       "period": "2017-07",
@@ -177,6 +177,10 @@
     {
       "period": "2026-10",
       "views": 69786
+    },
+    {
+      "period": "2026-12",
+      "views": 8182
     }
   ],
   "yearly": [
@@ -218,7 +222,7 @@
     },
     {
       "period": "2026",
-      "views": 1212896
+      "views": 1221078
     }
   ]
 }

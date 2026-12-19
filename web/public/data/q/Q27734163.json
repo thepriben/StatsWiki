@@ -4,7 +4,7 @@
   "title": "Justin_Herbert",
   "description": "American football player (born 1998)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Justin_Herbert_2021.jpg?width=64",
-  "total": 2614386,
+  "total": 2629861,
   "monthly": [
     {
       "period": "2018-09",
@@ -153,6 +153,10 @@
     {
       "period": "2026-11",
       "views": 49648
+    },
+    {
+      "period": "2026-12",
+      "views": 15475
     }
   ],
   "yearly": [
@@ -190,7 +194,7 @@
     },
     {
       "period": "2026",
-      "views": 325328
+      "views": 340803
     }
   ]
 }

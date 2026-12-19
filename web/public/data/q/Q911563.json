@@ -1,0 +1,60 @@
+{
+  "qid": "Q911563",
+  "label": "Duncan Idaho",
+  "title": "Duncan_Idaho",
+  "description": "fictional character from Dune",
+  "image": "",
+  "total": 450418,
+  "monthly": [
+    {
+      "period": "2019-02",
+      "views": 11980
+    },
+    {
+      "period": "2020-09",
+      "views": 45451
+    },
+    {
+      "period": "2021-10",
+      "views": 151069
+    },
+    {
+      "period": "2021-11",
+      "views": 10333
+    },
+    {
+      "period": "2024-03",
+      "views": 195565
+    },
+    {
+      "period": "2026-03",
+      "views": 28636
+    },
+    {
+      "period": "2026-12",
+      "views": 7384
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2019",
+      "views": 11980
+    },
+    {
+      "period": "2020",
+      "views": 45451
+    },
+    {
+      "period": "2021",
+      "views": 161402
+    },
+    {
+      "period": "2024",
+      "views": 195565
+    },
+    {
+      "period": "2026",
+      "views": 36020
+    }
+  ]
+}

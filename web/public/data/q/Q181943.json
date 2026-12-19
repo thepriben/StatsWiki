@@ -4,7 +4,7 @@
   "title": "I_Love_Lucy",
   "description": "American television sitcom",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/I_Love_Lucy_title.svg?width=64",
-  "total": 331653,
+  "total": 342588,
   "monthly": [
     {
       "period": "2015-08",
@@ -41,6 +41,10 @@
     {
       "period": "2026-10",
       "views": 24968
+    },
+    {
+      "period": "2026-12",
+      "views": 10935
     }
   ],
   "yearly": [
@@ -74,7 +78,7 @@
     },
     {
       "period": "2026",
-      "views": 24968
+      "views": 35903
     }
   ]
 }

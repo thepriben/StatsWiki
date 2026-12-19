@@ -4,17 +4,37 @@
   "title": "Stone_burner",
   "description": "fictional technology",
   "image": "",
-  "total": 9868,
+  "total": 282454,
   "monthly": [
     {
+      "period": "2021-10",
+      "views": 51386
+    },
+    {
+      "period": "2024-03",
+      "views": 179798
+    },
+    {
+      "period": "2026-03",
+      "views": 19732
+    },
+    {
       "period": "2026-12",
-      "views": 9868
+      "views": 31538
     }
   ],
   "yearly": [
     {
+      "period": "2021",
+      "views": 51386
+    },
+    {
+      "period": "2024",
+      "views": 179798
+    },
+    {
       "period": "2026",
-      "views": 9868
+      "views": 51270
     }
   ]
 }

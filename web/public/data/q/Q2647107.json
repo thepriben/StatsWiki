@@ -4,7 +4,7 @@
   "title": "Suranne_Jones",
   "description": "British actress (born 1978)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Suranne_Jones_in_2023.jpg?width=64",
-  "total": 1457114,
+  "total": 1471193,
   "monthly": [
     {
       "period": "2015-09",
@@ -109,6 +109,10 @@
     {
       "period": "2026-08",
       "views": 32193
+    },
+    {
+      "period": "2026-12",
+      "views": 14079
     }
   ],
   "yearly": [
@@ -154,7 +158,7 @@
     },
     {
       "period": "2026",
-      "views": 32193
+      "views": 46272
     }
   ]
 }

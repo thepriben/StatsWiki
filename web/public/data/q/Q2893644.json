@@ -1,0 +1,52 @@
+{
+  "qid": "Q2893644",
+  "label": "Gasparilla Bowl",
+  "title": "Gasparilla_Bowl",
+  "description": "NCAA-sanctioned post-season college football bowl game",
+  "image": "",
+  "total": 57589,
+  "monthly": [
+    {
+      "period": "2017-12",
+      "views": 13437
+    },
+    {
+      "period": "2018-12",
+      "views": 10911
+    },
+    {
+      "period": "2019-12",
+      "views": 11239
+    },
+    {
+      "period": "2022-12",
+      "views": 14374
+    },
+    {
+      "period": "2026-12",
+      "views": 7628
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2017",
+      "views": 13437
+    },
+    {
+      "period": "2018",
+      "views": 10911
+    },
+    {
+      "period": "2019",
+      "views": 11239
+    },
+    {
+      "period": "2022",
+      "views": 14374
+    },
+    {
+      "period": "2026",
+      "views": 7628
+    }
+  ]
+}

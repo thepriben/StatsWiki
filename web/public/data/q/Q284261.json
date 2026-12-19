@@ -4,7 +4,7 @@
   "title": "Bigg_Boss_(Hindi_TV_series)",
   "description": "Indian reality show",
   "image": "",
-  "total": 1149351,
+  "total": 1156966,
   "monthly": [
     {
       "period": "2019-09",
@@ -57,6 +57,10 @@
     {
       "period": "2026-10",
       "views": 51509
+    },
+    {
+      "period": "2026-12",
+      "views": 7615
     }
   ],
   "yearly": [
@@ -86,7 +90,7 @@
     },
     {
       "period": "2026",
-      "views": 261071
+      "views": 268686
     }
   ]
 }

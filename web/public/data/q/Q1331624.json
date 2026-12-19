@@ -4,7 +4,7 @@
   "title": "Ranulph_Fiennes",
   "description": "British explorer (born 1944)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ranulph_Fiennes_2014.jpg?width=64",
-  "total": 360825,
+  "total": 396890,
   "monthly": [
     {
       "period": "2016-06",
@@ -25,6 +25,10 @@
     {
       "period": "2026-10",
       "views": 8387
+    },
+    {
+      "period": "2026-12",
+      "views": 36065
     }
   ],
   "yearly": [
@@ -42,7 +46,7 @@
     },
     {
       "period": "2026",
-      "views": 291904
+      "views": 327969
     }
   ]
 }
