@@ -4,7 +4,7 @@
   "title": "Bam_Adebayo",
   "description": "American basketball player",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/20160330_MCDAAG_Bam_Adebayo_with_the_ball.jpg?width=64",
-  "total": 2212145,
+  "total": 2230412,
   "monthly": [
     {
       "period": "2020-02",
@@ -77,6 +77,10 @@
     {
       "period": "2026-07",
       "views": 12970
+    },
+    {
+      "period": "2026-12",
+      "views": 18267
     }
   ],
   "yearly": [
@@ -106,7 +110,7 @@
     },
     {
       "period": "2026",
-      "views": 589579
+      "views": 607846
     }
   ]
 }

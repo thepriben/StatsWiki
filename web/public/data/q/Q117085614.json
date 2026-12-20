@@ -4,7 +4,7 @@
   "title": "One_Battle_After_Another",
   "description": "2025 film directed by Paul Thomas Anderson",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Vista_Theater_Presenting_One_Battle_After_Another_in_VistaVision_Sign.jpg?width=64",
-  "total": 16978223,
+  "total": 16988213,
   "monthly": [
     {
       "period": "2025-03",
@@ -77,6 +77,10 @@
     {
       "period": "2026-11",
       "views": 18546
+    },
+    {
+      "period": "2026-12",
+      "views": 9990
     }
   ],
   "yearly": [
@@ -86,7 +90,7 @@
     },
     {
       "period": "2026",
-      "views": 8220561
+      "views": 8230551
     }
   ]
 }

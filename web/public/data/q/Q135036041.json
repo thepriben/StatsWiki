@@ -4,17 +4,21 @@
   "title": "2026_Major_League_Soccer_season",
   "description": "2026 season of the Major League Soccer",
   "image": "",
-  "total": 8916,
+  "total": 16805,
   "monthly": [
     {
       "period": "2026-11",
       "views": 8916
+    },
+    {
+      "period": "2026-12",
+      "views": 7889
     }
   ],
   "yearly": [
     {
       "period": "2026",
-      "views": 8916
+      "views": 16805
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Brigham_Young_University",
   "description": "private research university in Provo, Utah, United States",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/MaeserBuilding.JPG?width=64",
-  "total": 64806,
+  "total": 85019,
   "monthly": [
     {
       "period": "2019-09",
@@ -21,6 +21,10 @@
     {
       "period": "2026-10",
       "views": 23152
+    },
+    {
+      "period": "2026-12",
+      "views": 20213
     }
   ],
   "yearly": [
@@ -38,7 +42,7 @@
     },
     {
       "period": "2026",
-      "views": 23152
+      "views": 43365
     }
   ]
 }

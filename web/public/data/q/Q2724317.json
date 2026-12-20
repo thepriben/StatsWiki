@@ -4,7 +4,7 @@
   "title": "Election_Commission_of_India",
   "description": "election regulatory body of India",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Election_Commission_of_India_Logo.svg?width=64",
-  "total": 1768351,
+  "total": 1777504,
   "monthly": [
     {
       "period": "2017-03",
@@ -109,6 +109,10 @@
     {
       "period": "2026-10",
       "views": 24962
+    },
+    {
+      "period": "2026-12",
+      "views": 9153
     }
   ],
   "yearly": [
@@ -146,7 +150,7 @@
     },
     {
       "period": "2026",
-      "views": 111471
+      "views": 120624
     }
   ]
 }

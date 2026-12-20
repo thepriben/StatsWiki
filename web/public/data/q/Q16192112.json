@@ -4,7 +4,7 @@
   "title": "Boise_State_Broncos_football",
   "description": "College football team",
   "image": "",
-  "total": 50998,
+  "total": 59451,
   "monthly": [
     {
       "period": "2020-12",
@@ -21,6 +21,10 @@
     {
       "period": "2026-09",
       "views": 8264
+    },
+    {
+      "period": "2026-12",
+      "views": 8453
     }
   ],
   "yearly": [
@@ -38,7 +42,7 @@
     },
     {
       "period": "2026",
-      "views": 8264
+      "views": 16717
     }
   ]
 }

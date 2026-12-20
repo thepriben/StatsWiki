@@ -4,7 +4,7 @@
   "title": "Motsi_Mabuse",
   "description": "professional ballroom dancer",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Deutscher_Fernsehpreis_2012_-_Motsi_Mabuse_1.jpg?width=64",
-  "total": 558887,
+  "total": 566703,
   "monthly": [
     {
       "period": "2019-07",
@@ -57,6 +57,10 @@
     {
       "period": "2026-09",
       "views": 9037
+    },
+    {
+      "period": "2026-12",
+      "views": 7816
     }
   ],
   "yearly": [
@@ -82,7 +86,7 @@
     },
     {
       "period": "2026",
-      "views": 9037
+      "views": 16853
     }
   ]
 }

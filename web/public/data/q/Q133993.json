@@ -4,7 +4,7 @@
   "title": "Erection",
   "description": "physiological phenomenon",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Me%C4%91imurski_konj_%28vranac%29_na_sajmu_MESAP_2015.jpg?width=64",
-  "total": 529748,
+  "total": 546718,
   "monthly": [
     {
       "period": "2023-10",
@@ -13,6 +13,10 @@
     {
       "period": "2026-08",
       "views": 517858
+    },
+    {
+      "period": "2026-12",
+      "views": 16970
     }
   ],
   "yearly": [
@@ -22,7 +26,7 @@
     },
     {
       "period": "2026",
-      "views": 517858
+      "views": 534828
     }
   ]
 }

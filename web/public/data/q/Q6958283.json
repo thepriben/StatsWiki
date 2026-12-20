@@ -4,7 +4,7 @@
   "title": "Naga_Munchetty",
   "description": "British journalist and television presenter",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Naga_Munchetty_EIBF_2025.jpg?width=64",
-  "total": 420803,
+  "total": 438608,
   "monthly": [
     {
       "period": "2016-01",
@@ -61,6 +61,10 @@
     {
       "period": "2026-07",
       "views": 33307
+    },
+    {
+      "period": "2026-12",
+      "views": 17805
     }
   ],
   "yearly": [
@@ -86,7 +90,7 @@
     },
     {
       "period": "2026",
-      "views": 33307
+      "views": 51112
     }
   ]
 }

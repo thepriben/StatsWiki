@@ -4,7 +4,7 @@
   "title": "Kiss_(band)",
   "description": "American musical group; hard rock band",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Kiss_original_lineup_%281976%29.jpg?width=64",
-  "total": 1765339,
+  "total": 1777606,
   "monthly": [
     {
       "period": "2015-08",
@@ -125,6 +125,10 @@
     {
       "period": "2026-08",
       "views": 7774
+    },
+    {
+      "period": "2026-12",
+      "views": 12267
     }
   ],
   "yearly": [
@@ -174,7 +178,7 @@
     },
     {
       "period": "2026",
-      "views": 17177
+      "views": 29444
     }
   ]
 }

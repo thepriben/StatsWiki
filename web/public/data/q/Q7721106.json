@@ -4,7 +4,7 @@
   "title": "The_Campaign_for_North_Africa",
   "description": "military simulation game",
   "image": "",
-  "total": 354281,
+  "total": 364671,
   "monthly": [
     {
       "period": "2022-12",
@@ -29,6 +29,10 @@
     {
       "period": "2026-10",
       "views": 12225
+    },
+    {
+      "period": "2026-12",
+      "views": 10390
     }
   ],
   "yearly": [
@@ -42,7 +46,7 @@
     },
     {
       "period": "2026",
-      "views": 114790
+      "views": 125180
     }
   ]
 }

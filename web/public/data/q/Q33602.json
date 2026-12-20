@@ -4,7 +4,7 @@
   "title": "Giant_panda",
   "description": "species of mammal",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Giant_Panda_2004-03-2.jpg?width=64",
-  "total": 821910,
+  "total": 831959,
   "monthly": [
     {
       "period": "2015-08",
@@ -81,6 +81,10 @@
     {
       "period": "2026-10",
       "views": 8080
+    },
+    {
+      "period": "2026-12",
+      "views": 10049
     }
   ],
   "yearly": [
@@ -110,7 +114,7 @@
     },
     {
       "period": "2026",
-      "views": 26798
+      "views": 36847
     }
   ]
 }

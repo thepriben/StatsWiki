@@ -4,7 +4,7 @@
   "title": "Tonga",
   "description": "sovereign state in Oceania, situated on an archipelago",
   "image": "",
-  "total": 1607582,
+  "total": 1616475,
   "monthly": [
     {
       "period": "2015-07",
@@ -93,6 +93,10 @@
     {
       "period": "2026-10",
       "views": 8891
+    },
+    {
+      "period": "2026-12",
+      "views": 8893
     }
   ],
   "yearly": [
@@ -142,7 +146,7 @@
     },
     {
       "period": "2026",
-      "views": 8891
+      "views": 17784
     }
   ]
 }

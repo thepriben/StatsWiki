@@ -4,7 +4,7 @@
   "title": "Coyote_vs._Acme",
   "description": "2026 American film directed by Dave Green",
   "image": "",
-  "total": 3247827,
+  "total": 3258259,
   "monthly": [
     {
       "period": "2023-11",
@@ -49,6 +49,10 @@
     {
       "period": "2026-10",
       "views": 342527
+    },
+    {
+      "period": "2026-12",
+      "views": 10432
     }
   ],
   "yearly": [
@@ -66,7 +70,7 @@
     },
     {
       "period": "2026",
-      "views": 2947411
+      "views": 2957843
     }
   ]
 }

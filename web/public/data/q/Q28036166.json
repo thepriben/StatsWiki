@@ -4,7 +4,7 @@
   "title": "Assassination_of_Andrei_Karlov",
   "description": "2016 murder of the Russian ambassador to Turkey",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Andrey_Karlov_2016.jpg?width=64",
-  "total": 362121,
+  "total": 374259,
   "monthly": [
     {
       "period": "2016-12",
@@ -33,6 +33,10 @@
     {
       "period": "2026-07",
       "views": 14725
+    },
+    {
+      "period": "2026-12",
+      "views": 12138
     }
   ],
   "yearly": [
@@ -62,7 +66,7 @@
     },
     {
       "period": "2026",
-      "views": 14725
+      "views": 26863
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Hank_Bachmeier",
   "description": "American football quarterback",
   "image": "",
-  "total": 43390,
+  "total": 68500,
   "monthly": [
     {
       "period": "2025-10",
@@ -13,6 +13,10 @@
     {
       "period": "2026-10",
       "views": 33364
+    },
+    {
+      "period": "2026-12",
+      "views": 25110
     }
   ],
   "yearly": [
@@ -22,7 +26,7 @@
     },
     {
       "period": "2026",
-      "views": 33364
+      "views": 58474
     }
   ]
 }

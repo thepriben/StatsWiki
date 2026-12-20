@@ -4,7 +4,7 @@
   "title": "The_Angry_Birds_Movie_3",
   "description": "upcoming animated film directed by John Rice",
   "image": "",
-  "total": 74828,
+  "total": 82714,
   "monthly": [
     {
       "period": "2026-06",
@@ -13,12 +13,16 @@
     {
       "period": "2026-11",
       "views": 33680
+    },
+    {
+      "period": "2026-12",
+      "views": 7886
     }
   ],
   "yearly": [
     {
       "period": "2026",
-      "views": 74828
+      "views": 82714
     }
   ]
 }

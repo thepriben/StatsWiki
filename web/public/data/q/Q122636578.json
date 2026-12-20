@@ -4,8 +4,24 @@
   "title": "Tommy_Castellanos",
   "description": "American football player",
   "image": "",
-  "total": 169265,
+  "total": 307339,
   "monthly": [
+    {
+      "period": "2024-09",
+      "views": 24748
+    },
+    {
+      "period": "2025-08",
+      "views": 44216
+    },
+    {
+      "period": "2025-09",
+      "views": 27714
+    },
+    {
+      "period": "2025-10",
+      "views": 16471
+    },
     {
       "period": "2026-09",
       "views": 9308
@@ -20,13 +36,21 @@
     },
     {
       "period": "2026-12",
-      "views": 133868
+      "views": 158793
     }
   ],
   "yearly": [
     {
+      "period": "2024",
+      "views": 24748
+    },
+    {
+      "period": "2025",
+      "views": 88401
+    },
+    {
       "period": "2026",
-      "views": 169265
+      "views": 194190
     }
   ]
 }

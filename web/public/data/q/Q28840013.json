@@ -4,7 +4,7 @@
   "title": "Shubman_Gill",
   "description": "Indian cricketer",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Shubman_Gill_2023_%28cropped%29.jpg?width=64",
-  "total": 6864052,
+  "total": 6902274,
   "monthly": [
     {
       "period": "2018-01",
@@ -197,6 +197,10 @@
     {
       "period": "2026-11",
       "views": 18827
+    },
+    {
+      "period": "2026-12",
+      "views": 38222
     }
   ],
   "yearly": [
@@ -234,7 +238,7 @@
     },
     {
       "period": "2026",
-      "views": 351223
+      "views": 389445
     }
   ]
 }

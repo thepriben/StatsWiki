@@ -1,0 +1,52 @@
+{
+  "qid": "Q2724114",
+  "label": "Lady Jessica",
+  "title": "Lady_Jessica",
+  "description": "fictional character from Dune",
+  "image": "",
+  "total": 415722,
+  "monthly": [
+    {
+      "period": "2020-09",
+      "views": 22701
+    },
+    {
+      "period": "2021-10",
+      "views": 138257
+    },
+    {
+      "period": "2021-11",
+      "views": 10311
+    },
+    {
+      "period": "2024-02",
+      "views": 10387
+    },
+    {
+      "period": "2024-03",
+      "views": 225880
+    },
+    {
+      "period": "2026-12",
+      "views": 8186
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2020",
+      "views": 22701
+    },
+    {
+      "period": "2021",
+      "views": 148568
+    },
+    {
+      "period": "2024",
+      "views": 236267
+    },
+    {
+      "period": "2026",
+      "views": 8186
+    }
+  ]
+}

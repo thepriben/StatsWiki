@@ -4,7 +4,7 @@
   "title": "Marques_Ackerman",
   "description": "cricketer",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/MJ_Ackerman.jpg?width=64",
-  "total": 20983,
+  "total": 34518,
   "monthly": [
     {
       "period": "2026-10",
@@ -13,12 +13,16 @@
     {
       "period": "2026-11",
       "views": 7642
+    },
+    {
+      "period": "2026-12",
+      "views": 13535
     }
   ],
   "yearly": [
     {
       "period": "2026",
-      "views": 20983
+      "views": 34518
     }
   ]
 }

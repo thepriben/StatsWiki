@@ -4,7 +4,7 @@
   "title": "La_Voix_(drag_queen)",
   "description": "Drag Queen",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/La_Voix_at_Brighton_Pride_2014.jpg?width=64",
-  "total": 360889,
+  "total": 374308,
   "monthly": [
     {
       "period": "2025-01",
@@ -33,6 +33,10 @@
     {
       "period": "2026-11",
       "views": 12899
+    },
+    {
+      "period": "2026-12",
+      "views": 13419
     }
   ],
   "yearly": [
@@ -42,7 +46,7 @@
     },
     {
       "period": "2026",
-      "views": 22783
+      "views": 36202
     }
   ]
 }

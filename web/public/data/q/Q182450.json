@@ -4,7 +4,7 @@
   "title": "George_C._Scott",
   "description": "American actor, film director and producer (1927–1999)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/George_C._Scott_-_publicity.JPG?width=64",
-  "total": 247591,
+  "total": 256032,
   "monthly": [
     {
       "period": "2015-08",
@@ -53,6 +53,10 @@
     {
       "period": "2026-10",
       "views": 8135
+    },
+    {
+      "period": "2026-12",
+      "views": 8441
     }
   ],
   "yearly": [
@@ -86,7 +90,7 @@
     },
     {
       "period": "2026",
-      "views": 8135
+      "views": 16576
     }
   ]
 }

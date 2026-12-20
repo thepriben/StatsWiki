@@ -1,0 +1,112 @@
+{
+  "qid": "Q577698",
+  "label": "MLS Cup",
+  "title": "MLS_Cup",
+  "description": "championship match of Major League Soccer",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Brad_Davis_with_MLS_Cup_trophy_2006.jpg?width=64",
+  "total": 375590,
+  "monthly": [
+    {
+      "period": "2016-12",
+      "views": 52003
+    },
+    {
+      "period": "2017-12",
+      "views": 28440
+    },
+    {
+      "period": "2018-11",
+      "views": 10197
+    },
+    {
+      "period": "2018-12",
+      "views": 26309
+    },
+    {
+      "period": "2019-10",
+      "views": 27875
+    },
+    {
+      "period": "2019-11",
+      "views": 38700
+    },
+    {
+      "period": "2020-12",
+      "views": 23161
+    },
+    {
+      "period": "2021-12",
+      "views": 26219
+    },
+    {
+      "period": "2022-11",
+      "views": 33971
+    },
+    {
+      "period": "2023-08",
+      "views": 16421
+    },
+    {
+      "period": "2024-10",
+      "views": 9687
+    },
+    {
+      "period": "2025-11",
+      "views": 10111
+    },
+    {
+      "period": "2025-12",
+      "views": 52397
+    },
+    {
+      "period": "2026-12",
+      "views": 20099
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2016",
+      "views": 52003
+    },
+    {
+      "period": "2017",
+      "views": 28440
+    },
+    {
+      "period": "2018",
+      "views": 36506
+    },
+    {
+      "period": "2019",
+      "views": 66575
+    },
+    {
+      "period": "2020",
+      "views": 23161
+    },
+    {
+      "period": "2021",
+      "views": 26219
+    },
+    {
+      "period": "2022",
+      "views": 33971
+    },
+    {
+      "period": "2023",
+      "views": 16421
+    },
+    {
+      "period": "2024",
+      "views": 9687
+    },
+    {
+      "period": "2025",
+      "views": 62508
+    },
+    {
+      "period": "2026",
+      "views": 20099
+    }
+  ]
+}

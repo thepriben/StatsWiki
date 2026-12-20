@@ -4,7 +4,7 @@
   "title": "The_Rainmaker_(TV_series)",
   "description": "2025 American television series",
   "image": "",
-  "total": 191854,
+  "total": 200070,
   "monthly": [
     {
       "period": "2025-08",
@@ -29,6 +29,10 @@
     {
       "period": "2026-11",
       "views": 46187
+    },
+    {
+      "period": "2026-12",
+      "views": 8216
     }
   ],
   "yearly": [
@@ -38,7 +42,7 @@
     },
     {
       "period": "2026",
-      "views": 75102
+      "views": 83318
     }
   ]
 }

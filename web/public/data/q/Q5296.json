@@ -4,7 +4,7 @@
   "title": "Main_Page",
   "description": "main page of a Wikimedia project",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Wikipedia_Main_Page.png?width=64",
-  "total": 41834063893,
+  "total": 41837477873,
   "monthly": [
     {
       "period": "2015-07",
@@ -556,7 +556,7 @@
     },
     {
       "period": "2026-12",
-      "views": 64512383
+      "views": 67926363
     }
   ],
   "yearly": [
@@ -606,7 +606,7 @@
     },
     {
       "period": "2026",
-      "views": 2284825357
+      "views": 2288239337
     }
   ]
 }

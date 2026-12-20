@@ -1,0 +1,32 @@
+{
+  "qid": "Q196107",
+  "label": "Vancouver Whitecaps FC",
+  "title": "Vancouver_Whitecaps_FC",
+  "description": "Major League Soccer team in Vancouver, BC, Canada",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/VAN_Logo_PRI_FC_RGB_2160x2160.png?width=64",
+  "total": 68484,
+  "monthly": [
+    {
+      "period": "2025-11",
+      "views": 15597
+    },
+    {
+      "period": "2025-12",
+      "views": 13510
+    },
+    {
+      "period": "2026-12",
+      "views": 39377
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2025",
+      "views": 29107
+    },
+    {
+      "period": "2026",
+      "views": 39377
+    }
+  ]
+}

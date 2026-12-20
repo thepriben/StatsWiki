@@ -4,7 +4,7 @@
   "title": "Steve_Young",
   "description": "American football player and analyst",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Steve_Young_%286837509849%29_%28cropped%29.jpg?width=64",
-  "total": 406675,
+  "total": 425066,
   "monthly": [
     {
       "period": "2016-01",
@@ -61,6 +61,10 @@
     {
       "period": "2026-10",
       "views": 27057
+    },
+    {
+      "period": "2026-12",
+      "views": 18391
     }
   ],
   "yearly": [
@@ -90,7 +94,7 @@
     },
     {
       "period": "2026",
-      "views": 58896
+      "views": 77287
     }
   ]
 }
