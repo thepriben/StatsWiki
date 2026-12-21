@@ -4,7 +4,7 @@
   "title": "Howard_Hughes",
   "description": "American aviator, engineer, industrialist, and film producer (1905–1976)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Howard_Hughes_1938_%28cropped%29.jpg?width=64",
-  "total": 7077269,
+  "total": 7085338,
   "monthly": [
     {
       "period": "2015-07",
@@ -325,6 +325,10 @@
     {
       "period": "2026-10",
       "views": 7608
+    },
+    {
+      "period": "2026-12",
+      "views": 8069
     }
   ],
   "yearly": [
@@ -374,7 +378,7 @@
     },
     {
       "period": "2026",
-      "views": 115811
+      "views": 123880
     }
   ]
 }

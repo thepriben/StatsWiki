@@ -4,7 +4,7 @@
   "title": "Groypers",
   "description": "loose group of far-right activists and internet trolls",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/831%E6%B8%AF%E5%B3%B6_04.jpg?width=64",
-  "total": 3142347,
+  "total": 3150611,
   "monthly": [
     {
       "period": "2022-04",
@@ -45,6 +45,10 @@
     {
       "period": "2025-12",
       "views": 85155
+    },
+    {
+      "period": "2026-12",
+      "views": 8264
     }
   ],
   "yearly": [
@@ -59,6 +63,10 @@
     {
       "period": "2025",
       "views": 2977605
+    },
+    {
+      "period": "2026",
+      "views": 8264
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Tanner_McKee",
   "description": "American football player (born 2000)",
   "image": "",
-  "total": 597186,
+  "total": 606507,
   "monthly": [
     {
       "period": "2023-08",
@@ -41,6 +41,10 @@
     {
       "period": "2026-11",
       "views": 106791
+    },
+    {
+      "period": "2026-12",
+      "views": 9321
     }
   ],
   "yearly": [
@@ -58,7 +62,7 @@
     },
     {
       "period": "2026",
-      "views": 382197
+      "views": 391518
     }
   ]
 }

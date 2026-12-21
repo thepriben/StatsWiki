@@ -4,7 +4,7 @@
   "title": "Harry_Houdini",
   "description": "Hungarian-born American illusionist, escapologist, and stunt performer (1874–1926)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Harry_Houdini_by_LaPine_Studios%2C_1915.png?width=64",
-  "total": 1418526,
+  "total": 1428794,
   "monthly": [
     {
       "period": "2015-07",
@@ -181,6 +181,10 @@
     {
       "period": "2026-11",
       "views": 30469
+    },
+    {
+      "period": "2026-12",
+      "views": 10268
     }
   ],
   "yearly": [
@@ -230,7 +234,7 @@
     },
     {
       "period": "2026",
-      "views": 168467
+      "views": 178735
     }
   ]
 }

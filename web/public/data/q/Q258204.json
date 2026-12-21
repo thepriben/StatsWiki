@@ -4,7 +4,7 @@
   "title": "Miracle_on_34th_Street_(1994_film)",
   "description": "1994 film directed by Les Mayfield",
   "image": "",
-  "total": 435506,
+  "total": 444839,
   "monthly": [
     {
       "period": "2015-12",
@@ -45,6 +45,10 @@
     {
       "period": "2026-11",
       "views": 11034
+    },
+    {
+      "period": "2026-12",
+      "views": 9333
     }
   ],
   "yearly": [
@@ -86,7 +90,7 @@
     },
     {
       "period": "2026",
-      "views": 11034
+      "views": 20367
     }
   ]
 }

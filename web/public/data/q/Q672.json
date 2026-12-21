@@ -4,7 +4,7 @@
   "title": "Tuvalu",
   "description": "country in Oceania",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Nui_atoll.jpg?width=64",
-  "total": 269651,
+  "total": 278392,
   "monthly": [
     {
       "period": "2015-07",
@@ -49,6 +49,10 @@
     {
       "period": "2026-10",
       "views": 10041
+    },
+    {
+      "period": "2026-12",
+      "views": 8741
     }
   ],
   "yearly": [
@@ -86,7 +90,7 @@
     },
     {
       "period": "2026",
-      "views": 10041
+      "views": 18782
     }
   ]
 }

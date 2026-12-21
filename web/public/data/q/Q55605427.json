@@ -4,7 +4,7 @@
   "title": "Bigg_Boss",
   "description": "Reality TV show",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Sidharth_Shukla_holding_Bigg_Boss_13_Trophy.jpg?width=64",
-  "total": 1275377,
+  "total": 1284627,
   "monthly": [
     {
       "period": "2015-10",
@@ -109,6 +109,10 @@
     {
       "period": "2026-10",
       "views": 8858
+    },
+    {
+      "period": "2026-12",
+      "views": 9250
     }
   ],
   "yearly": [
@@ -158,7 +162,7 @@
     },
     {
       "period": "2026",
-      "views": 8858
+      "views": 18108
     }
   ]
 }

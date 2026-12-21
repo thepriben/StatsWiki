@@ -1,0 +1,36 @@
+{
+  "qid": "Q1384384",
+  "label": "Experimental Breeder Reactor I",
+  "title": "Experimental_Breeder_Reactor_I",
+  "description": "breeder reactor",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/EBR-1_2001.jpg?width=64",
+  "total": 36241,
+  "monthly": [
+    {
+      "period": "2016-12",
+      "views": 17043
+    },
+    {
+      "period": "2017-12",
+      "views": 10871
+    },
+    {
+      "period": "2026-12",
+      "views": 8327
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2016",
+      "views": 17043
+    },
+    {
+      "period": "2017",
+      "views": 10871
+    },
+    {
+      "period": "2026",
+      "views": 8327
+    }
+  ]
+}

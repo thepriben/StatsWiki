@@ -4,7 +4,7 @@
   "title": "Rosie_O'Donnell",
   "description": "American comedian, producer, actress, and television personality",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Rosie_O%27Donnell_2.jpg?width=64",
-  "total": 2268309,
+  "total": 2278463,
   "monthly": [
     {
       "period": "2015-08",
@@ -125,6 +125,10 @@
     {
       "period": "2026-11",
       "views": 16514
+    },
+    {
+      "period": "2026-12",
+      "views": 10154
     }
   ],
   "yearly": [
@@ -170,7 +174,7 @@
     },
     {
       "period": "2026",
-      "views": 331976
+      "views": 342130
     }
   ]
 }

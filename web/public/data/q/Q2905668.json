@@ -4,7 +4,7 @@
   "title": "Jack_Savoretti",
   "description": "British singer and musician",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Jack_wiki.jpg?width=64",
-  "total": 367446,
+  "total": 375616,
   "monthly": [
     {
       "period": "2015-08",
@@ -77,6 +77,10 @@
     {
       "period": "2026-10",
       "views": 11390
+    },
+    {
+      "period": "2026-12",
+      "views": 8170
     }
   ],
   "yearly": [
@@ -106,7 +110,7 @@
     },
     {
       "period": "2026",
-      "views": 117869
+      "views": 126039
     }
   ]
 }

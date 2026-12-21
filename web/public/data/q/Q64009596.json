@@ -4,7 +4,7 @@
   "title": "Devin_Haney",
   "description": "American boxer",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Devin_Haney.jpg?width=64",
-  "total": 2209572,
+  "total": 2236782,
   "monthly": [
     {
       "period": "2019-09",
@@ -105,6 +105,10 @@
     {
       "period": "2026-09",
       "views": 24916
+    },
+    {
+      "period": "2026-12",
+      "views": 27210
     }
   ],
   "yearly": [
@@ -138,7 +142,7 @@
     },
     {
       "period": "2026",
-      "views": 38610
+      "views": 65820
     }
   ]
 }

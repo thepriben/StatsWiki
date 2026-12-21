@@ -4,7 +4,7 @@
   "title": "Elizabeth_Perkins",
   "description": "American actress",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Elizabeth_Perkins_2008.jpg?width=64",
-  "total": 458293,
+  "total": 466922,
   "monthly": [
     {
       "period": "2016-12",
@@ -65,6 +65,10 @@
     {
       "period": "2026-11",
       "views": 11736
+    },
+    {
+      "period": "2026-12",
+      "views": 8629
     }
   ],
   "yearly": [
@@ -98,7 +102,7 @@
     },
     {
       "period": "2026",
-      "views": 114177
+      "views": 122806
     }
   ]
 }

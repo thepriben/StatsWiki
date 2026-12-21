@@ -4,7 +4,7 @@
   "title": "Johnny_Galecki",
   "description": "American actor",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Johnny_Galecki_at_PaleyFest_2013.jpg?width=64",
-  "total": 2381118,
+  "total": 2389009,
   "monthly": [
     {
       "period": "2015-09",
@@ -177,6 +177,10 @@
     {
       "period": "2026-09",
       "views": 10640
+    },
+    {
+      "period": "2026-12",
+      "views": 7891
     }
   ],
   "yearly": [
@@ -226,7 +230,7 @@
     },
     {
       "period": "2026",
-      "views": 10640
+      "views": 18531
     }
   ]
 }

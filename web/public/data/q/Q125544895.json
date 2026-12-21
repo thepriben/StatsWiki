@@ -1,0 +1,40 @@
+{
+  "qid": "Q125544895",
+  "label": "AEW Worlds End",
+  "title": "AEW_Worlds_End",
+  "description": "annual AEW pay-per-view event",
+  "image": "",
+  "total": 164720,
+  "monthly": [
+    {
+      "period": "2023-12",
+      "views": 121034
+    },
+    {
+      "period": "2024-01",
+      "views": 21021
+    },
+    {
+      "period": "2024-12",
+      "views": 12815
+    },
+    {
+      "period": "2026-12",
+      "views": 9850
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2023",
+      "views": 121034
+    },
+    {
+      "period": "2024",
+      "views": 33836
+    },
+    {
+      "period": "2026",
+      "views": 9850
+    }
+  ]
+}

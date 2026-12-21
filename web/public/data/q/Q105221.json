@@ -4,7 +4,7 @@
   "title": "Dan_Aykroyd",
   "description": "Canadian-American actor (born 1952)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Dan_Aykroyd_cropped.jpg?width=64",
-  "total": 1445609,
+  "total": 1453779,
   "monthly": [
     {
       "period": "2016-07",
@@ -137,6 +137,10 @@
     {
       "period": "2026-09",
       "views": 21680
+    },
+    {
+      "period": "2026-12",
+      "views": 8170
     }
   ],
   "yearly": [
@@ -174,7 +178,7 @@
     },
     {
       "period": "2026",
-      "views": 59733
+      "views": 67903
     }
   ]
 }

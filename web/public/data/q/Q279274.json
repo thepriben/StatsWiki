@@ -4,7 +4,7 @@
   "title": "Bridge_to_Terabithia_(2007_film)",
   "description": "2007 film directed by Gábor Csupó",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Bridge_to_Terabithia_film_logo.png?width=64",
-  "total": 445157,
+  "total": 455906,
   "monthly": [
     {
       "period": "2015-12",
@@ -85,6 +85,10 @@
     {
       "period": "2026-06",
       "views": 9308
+    },
+    {
+      "period": "2026-12",
+      "views": 10749
     }
   ],
   "yearly": [
@@ -122,7 +126,7 @@
     },
     {
       "period": "2026",
-      "views": 22652
+      "views": 33401
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Jumanji:_The_Next_Level",
   "description": "2019 film directed by Jake Kasdan",
   "image": "",
-  "total": 5299854,
+  "total": 5307936,
   "monthly": [
     {
       "period": "2019-07",
@@ -85,6 +85,10 @@
     {
       "period": "2026-07",
       "views": 28863
+    },
+    {
+      "period": "2026-12",
+      "views": 8082
     }
   ],
   "yearly": [
@@ -114,7 +118,7 @@
     },
     {
       "period": "2026",
-      "views": 28863
+      "views": 36945
     }
   ]
 }

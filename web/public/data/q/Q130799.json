@@ -4,7 +4,7 @@
   "title": "James_Blunt",
   "description": "English singer-songwriter (born 1974)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/James-Blunt3_%28cropped%29.jpg?width=64",
-  "total": 2591404,
+  "total": 2606319,
   "monthly": [
     {
       "period": "2015-09",
@@ -133,6 +133,10 @@
     {
       "period": "2026-11",
       "views": 359377
+    },
+    {
+      "period": "2026-12",
+      "views": 14915
     }
   ],
   "yearly": [
@@ -182,7 +186,7 @@
     },
     {
       "period": "2026",
-      "views": 1407233
+      "views": 1422148
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Cary_Grant",
   "description": "British-American actor (1904–1986)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Cary-grant-lead.jpg?width=64",
-  "total": 5887831,
+  "total": 5897354,
   "monthly": [
     {
       "period": "2015-07",
@@ -353,6 +353,10 @@
     {
       "period": "2026-11",
       "views": 37171
+    },
+    {
+      "period": "2026-12",
+      "views": 9523
     }
   ],
   "yearly": [
@@ -402,7 +406,7 @@
     },
     {
       "period": "2026",
-      "views": 144996
+      "views": 154519
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Jesse_Palmer",
   "description": "Canadian player of American football, sports broadcaster born 1978",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Jesse_Palmer.jpg?width=64",
-  "total": 1909311,
+  "total": 1924563,
   "monthly": [
     {
       "period": "2015-12",
@@ -217,6 +217,10 @@
     {
       "period": "2026-11",
       "views": 18756
+    },
+    {
+      "period": "2026-12",
+      "views": 15252
     }
   ],
   "yearly": [
@@ -266,7 +270,7 @@
     },
     {
       "period": "2026",
-      "views": 87198
+      "views": 102450
     }
   ]
 }

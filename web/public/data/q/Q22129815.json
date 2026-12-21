@@ -4,17 +4,21 @@
   "title": "Starlight_Kid",
   "description": "Japanese professional wrestler",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Stgkid.jpg?width=64",
-  "total": 8774,
+  "total": 17122,
   "monthly": [
     {
       "period": "2026-06",
       "views": 8774
+    },
+    {
+      "period": "2026-12",
+      "views": 8348
     }
   ],
   "yearly": [
     {
       "period": "2026",
-      "views": 8774
+      "views": 17122
     }
   ]
 }
