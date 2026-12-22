@@ -4,7 +4,7 @@
   "title": "Bo_Nix",
   "description": "American football player (born 2000)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Bo_Nix_%288120631%29_%28cropped%29.jpg?width=64",
-  "total": 3187093,
+  "total": 3198969,
   "monthly": [
     {
       "period": "2019-09",
@@ -105,6 +105,10 @@
     {
       "period": "2026-11",
       "views": 61132
+    },
+    {
+      "period": "2026-12",
+      "views": 11876
     }
   ],
   "yearly": [
@@ -130,7 +134,7 @@
     },
     {
       "period": "2026",
-      "views": 720070
+      "views": 731946
     }
   ]
 }

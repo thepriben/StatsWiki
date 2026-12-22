@@ -4,7 +4,7 @@
   "title": "Detroit_Lions",
   "description": "National Football League franchise in Detroit, Michigan",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Detroit_Lions_wordmark.svg?width=64",
-  "total": 1282617,
+  "total": 1290585,
   "monthly": [
     {
       "period": "2015-09",
@@ -153,6 +153,10 @@
     {
       "period": "2026-11",
       "views": 27362
+    },
+    {
+      "period": "2026-12",
+      "views": 7968
     }
   ],
   "yearly": [
@@ -202,7 +206,7 @@
     },
     {
       "period": "2026",
-      "views": 36142
+      "views": 44110
     }
   ]
 }

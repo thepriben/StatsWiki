@@ -4,7 +4,7 @@
   "title": "Solstice",
   "description": "solar event",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Earth-lighting-summer-solstice_EN.png?width=64",
-  "total": 609740,
+  "total": 620448,
   "monthly": [
     {
       "period": "2015-12",
@@ -93,6 +93,10 @@
     {
       "period": "2026-06",
       "views": 12945
+    },
+    {
+      "period": "2026-12",
+      "views": 10708
     }
   ],
   "yearly": [
@@ -142,7 +146,7 @@
     },
     {
       "period": "2026",
-      "views": 12945
+      "views": 23653
     }
   ]
 }

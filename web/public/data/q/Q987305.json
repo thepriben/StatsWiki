@@ -1,0 +1,44 @@
+{
+  "qid": "Q987305",
+  "label": "Frank Herbert's Dune",
+  "title": "Frank_Herbert's_Dune",
+  "description": "2000 three part TV mini-series directed by John Harrison",
+  "image": "",
+  "total": 236568,
+  "monthly": [
+    {
+      "period": "2020-09",
+      "views": 25717
+    },
+    {
+      "period": "2021-10",
+      "views": 77490
+    },
+    {
+      "period": "2024-03",
+      "views": 125699
+    },
+    {
+      "period": "2026-12",
+      "views": 7662
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2020",
+      "views": 25717
+    },
+    {
+      "period": "2021",
+      "views": 77490
+    },
+    {
+      "period": "2024",
+      "views": 125699
+    },
+    {
+      "period": "2026",
+      "views": 7662
+    }
+  ]
+}

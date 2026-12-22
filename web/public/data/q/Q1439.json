@@ -4,7 +4,7 @@
   "title": "Texas",
   "description": "state of the United States of America",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mount_Bonnell_2008.jpg?width=64",
-  "total": 1993039,
+  "total": 2002644,
   "monthly": [
     {
       "period": "2015-07",
@@ -193,6 +193,10 @@
     {
       "period": "2026-11",
       "views": 139127
+    },
+    {
+      "period": "2026-12",
+      "views": 9605
     }
   ],
   "yearly": [
@@ -242,7 +246,7 @@
     },
     {
       "period": "2026",
-      "views": 149320
+      "views": 158925
     }
   ]
 }

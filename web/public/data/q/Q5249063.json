@@ -1,0 +1,60 @@
+{
+  "qid": "Q5249063",
+  "label": "December solstice",
+  "title": "December_solstice",
+  "description": "solstice that occurs each December (winter solstice in Northern Hemisphere and summer solstice in Southern Hemisphere)",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Earth-lighting-winter-solstice_EN.png?width=64",
+  "total": 59001,
+  "monthly": [
+    {
+      "period": "2015-12",
+      "views": 9625
+    },
+    {
+      "period": "2017-12",
+      "views": 8953
+    },
+    {
+      "period": "2018-12",
+      "views": 12240
+    },
+    {
+      "period": "2021-12",
+      "views": 9619
+    },
+    {
+      "period": "2022-12",
+      "views": 10463
+    },
+    {
+      "period": "2026-12",
+      "views": 8101
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2015",
+      "views": 9625
+    },
+    {
+      "period": "2017",
+      "views": 8953
+    },
+    {
+      "period": "2018",
+      "views": 12240
+    },
+    {
+      "period": "2021",
+      "views": 9619
+    },
+    {
+      "period": "2022",
+      "views": 10463
+    },
+    {
+      "period": "2026",
+      "views": 8101
+    }
+  ]
+}

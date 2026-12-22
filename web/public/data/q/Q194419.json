@@ -4,7 +4,7 @@
   "title": "Richard_Branson",
   "description": "British business magnate",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/5.3.10RichardBransonByDavidShankbone.jpg?width=64",
-  "total": 3783965,
+  "total": 3795770,
   "monthly": [
     {
       "period": "2015-07",
@@ -185,6 +185,10 @@
     {
       "period": "2026-10",
       "views": 8593
+    },
+    {
+      "period": "2026-12",
+      "views": 11805
     }
   ],
   "yearly": [
@@ -234,7 +238,7 @@
     },
     {
       "period": "2026",
-      "views": 89860
+      "views": 101665
     }
   ]
 }

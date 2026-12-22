@@ -4,7 +4,7 @@
   "title": "Dan_Campbell",
   "description": "American football player and coach (born 1976)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Dan_Campbell.jpg?width=64",
-  "total": 4135426,
+  "total": 4150590,
   "monthly": [
     {
       "period": "2015-10",
@@ -133,6 +133,10 @@
     {
       "period": "2026-11",
       "views": 41083
+    },
+    {
+      "period": "2026-12",
+      "views": 15164
     }
   ],
   "yearly": [
@@ -162,7 +166,7 @@
     },
     {
       "period": "2026",
-      "views": 80565
+      "views": 95729
     }
   ]
 }

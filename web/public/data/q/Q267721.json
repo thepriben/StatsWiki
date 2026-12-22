@@ -4,7 +4,7 @@
   "title": "Grease_(film)",
   "description": "1978 film directed by Randal Kleiser",
   "image": "",
-  "total": 1909469,
+  "total": 1916927,
   "monthly": [
     {
       "period": "2015-08",
@@ -177,6 +177,10 @@
     {
       "period": "2026-10",
       "views": 25068
+    },
+    {
+      "period": "2026-12",
+      "views": 7458
     }
   ],
   "yearly": [
@@ -226,7 +230,7 @@
     },
     {
       "period": "2026",
-      "views": 25068
+      "views": 32526
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Minnesota_Vikings",
   "description": "National Football League team",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Minnesota_Vikings_wordmark.svg?width=64",
-  "total": 966913,
+  "total": 978881,
   "monthly": [
     {
       "period": "2015-09",
@@ -97,6 +97,10 @@
     {
       "period": "2026-11",
       "views": 19947
+    },
+    {
+      "period": "2026-12",
+      "views": 11968
     }
   ],
   "yearly": [
@@ -142,7 +146,7 @@
     },
     {
       "period": "2026",
-      "views": 19947
+      "views": 31915
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Empire_of_the_Sun_(film)",
   "description": "1987 film directed by Steven Spielberg",
   "image": "",
-  "total": 188752,
+  "total": 196718,
   "monthly": [
     {
       "period": "2015-08",
@@ -45,6 +45,10 @@
     {
       "period": "2026-06",
       "views": 28395
+    },
+    {
+      "period": "2026-12",
+      "views": 7966
     }
   ],
   "yearly": [
@@ -74,7 +78,7 @@
     },
     {
       "period": "2026",
-      "views": 28395
+      "views": 36361
     }
   ]
 }

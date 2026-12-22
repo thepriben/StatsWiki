@@ -4,7 +4,7 @@
   "title": "Statue_of_Liberty",
   "description": "monument in New York",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Statue_of_Liberty_and_a_sightseeing_boat%2C_Liberty_Island%2C_New_York.jpg?width=64",
-  "total": 5171495,
+  "total": 5183469,
   "monthly": [
     {
       "period": "2015-07",
@@ -289,6 +289,10 @@
     {
       "period": "2026-10",
       "views": 16553
+    },
+    {
+      "period": "2026-12",
+      "views": 11974
     }
   ],
   "yearly": [
@@ -338,7 +342,7 @@
     },
     {
       "period": "2026",
-      "views": 70737
+      "views": 82711
     }
   ]
 }
