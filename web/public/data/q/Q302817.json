@@ -4,7 +4,7 @@
   "title": "Aaron_Swartz",
   "description": "American computer programmer and internet-political activist (1986–2013)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Aaron_Swartz_2_at_Boston_Wikipedia_Meetup%2C_2009-08-18.jpg?width=64",
-  "total": 1378317,
+  "total": 1387265,
   "monthly": [
     {
       "period": "2015-07",
@@ -153,6 +153,10 @@
     {
       "period": "2026-11",
       "views": 16988
+    },
+    {
+      "period": "2026-12",
+      "views": 8948
     }
   ],
   "yearly": [
@@ -202,7 +206,7 @@
     },
     {
       "period": "2026",
-      "views": 25376
+      "views": 34324
     }
   ]
 }

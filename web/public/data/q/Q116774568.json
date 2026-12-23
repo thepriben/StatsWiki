@@ -4,7 +4,7 @@
   "title": "MC_Stan",
   "description": "Indian rapper (born 1999)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/MC_Stan_in_2023.jpg?width=64",
-  "total": 108757,
+  "total": 116779,
   "monthly": [
     {
       "period": "2023-02",
@@ -13,6 +13,10 @@
     {
       "period": "2026-10",
       "views": 76598
+    },
+    {
+      "period": "2026-12",
+      "views": 8022
     }
   ],
   "yearly": [
@@ -22,7 +26,7 @@
     },
     {
       "period": "2026",
-      "views": 76598
+      "views": 84620
     }
   ]
 }

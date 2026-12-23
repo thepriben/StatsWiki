@@ -1,0 +1,32 @@
+{
+  "qid": "Q161829",
+  "label": "Emperor Penguin",
+  "title": "Emperor_penguin",
+  "description": "large flightless seabird endemic to Antarctica",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Aptenodytes_forsteri_-Snow_Hill_Island%2C_Antarctica_-adults_and_juvenile-8.jpg?width=64",
+  "total": 92465,
+  "monthly": [
+    {
+      "period": "2025-07",
+      "views": 13640
+    },
+    {
+      "period": "2026-04",
+      "views": 71069
+    },
+    {
+      "period": "2026-12",
+      "views": 7756
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2025",
+      "views": 13640
+    },
+    {
+      "period": "2026",
+      "views": 78825
+    }
+  ]
+}

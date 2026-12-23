@@ -4,7 +4,7 @@
   "title": "Nicolae_Ceaușescu",
   "description": "dictator of Romania from 1965 to 1989",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Nicolae_Ceau%C8%99escu.jpg?width=64",
-  "total": 569533,
+  "total": 578661,
   "monthly": [
     {
       "period": "2016-04",
@@ -69,6 +69,10 @@
     {
       "period": "2026-07",
       "views": 16286
+    },
+    {
+      "period": "2026-12",
+      "views": 9128
     }
   ],
   "yearly": [
@@ -110,7 +114,7 @@
     },
     {
       "period": "2026",
-      "views": 16286
+      "views": 25414
     }
   ]
 }

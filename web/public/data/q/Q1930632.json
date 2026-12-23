@@ -4,7 +4,7 @@
   "title": "Richard_Reid",
   "description": "British terrorist",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Richard_Reid_Mugshot.png?width=64",
-  "total": 199122,
+  "total": 226240,
   "monthly": [
     {
       "period": "2019-12",
@@ -33,6 +33,10 @@
     {
       "period": "2026-09",
       "views": 8929
+    },
+    {
+      "period": "2026-12",
+      "views": 27118
     }
   ],
   "yearly": [
@@ -58,7 +62,7 @@
     },
     {
       "period": "2026",
-      "views": 8929
+      "views": 36047
     }
   ]
 }

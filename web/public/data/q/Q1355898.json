@@ -4,7 +4,7 @@
   "title": "Naseem_Hamed",
   "description": "British boxer",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/WWE_-_Sheffield_020499_%2817%29.jpg?width=64",
-  "total": 846621,
+  "total": 856421,
   "monthly": [
     {
       "period": "2015-07",
@@ -77,6 +77,10 @@
     {
       "period": "2026-08",
       "views": 76067
+    },
+    {
+      "period": "2026-12",
+      "views": 9800
     }
   ],
   "yearly": [
@@ -114,7 +118,7 @@
     },
     {
       "period": "2026",
-      "views": 291847
+      "views": 301647
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Dichen_Lachman",
   "description": "Australian actress",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/DichenLachman-byPhilipRomano.jpg?width=64",
-  "total": 1379380,
+  "total": 1420826,
   "monthly": [
     {
       "period": "2018-02",
@@ -45,6 +45,10 @@
     {
       "period": "2026-10",
       "views": 8911
+    },
+    {
+      "period": "2026-12",
+      "views": 41446
     }
   ],
   "yearly": [
@@ -66,7 +70,7 @@
     },
     {
       "period": "2026",
-      "views": 21312
+      "views": 62758
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Kansas_City_Chiefs",
   "description": "National Football League franchise in Kansas City, Missouri",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Kansas_City_Chiefs_wordmark.svg?width=64",
-  "total": 6443465,
+  "total": 6451668,
   "monthly": [
     {
       "period": "2015-09",
@@ -181,6 +181,10 @@
     {
       "period": "2026-11",
       "views": 7603
+    },
+    {
+      "period": "2026-12",
+      "views": 8203
     }
   ],
   "yearly": [
@@ -230,7 +234,7 @@
     },
     {
       "period": "2026",
-      "views": 50980
+      "views": 59183
     }
   ]
 }

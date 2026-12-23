@@ -4,7 +4,7 @@
   "title": "Crypt_of_Civilization",
   "description": "time capsule in Georgia, United States",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Crypt_of_civilization.jpg?width=64",
-  "total": 45045,
+  "total": 53164,
   "monthly": [
     {
       "period": "2021-02",
@@ -13,6 +13,10 @@
     {
       "period": "2026-09",
       "views": 28336
+    },
+    {
+      "period": "2026-12",
+      "views": 8119
     }
   ],
   "yearly": [
@@ -22,7 +26,7 @@
     },
     {
       "period": "2026",
-      "views": 28336
+      "views": 36455
     }
   ]
 }

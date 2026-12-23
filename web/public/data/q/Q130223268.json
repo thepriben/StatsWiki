@@ -4,7 +4,7 @@
   "title": "List_of_Starship_launches",
   "description": "Wikimedia list article",
   "image": "",
-  "total": 39056,
+  "total": 46352,
   "monthly": [
     {
       "period": "2024-10",
@@ -21,6 +21,10 @@
     {
       "period": "2026-09",
       "views": 8225
+    },
+    {
+      "period": "2026-12",
+      "views": 7296
     }
   ],
   "yearly": [
@@ -34,7 +38,7 @@
     },
     {
       "period": "2026",
-      "views": 17880
+      "views": 25176
     }
   ]
 }

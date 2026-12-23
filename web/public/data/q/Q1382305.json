@@ -4,7 +4,7 @@
   "title": "Mike_Vrabel",
   "description": "American football player and coach (born 1975)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Super_Bowl_2008_-_XLII_with_Mike_Vrabel_%28cropped%29.JPG?width=64",
-  "total": 5395874,
+  "total": 5417150,
   "monthly": [
     {
       "period": "2015-08",
@@ -173,6 +173,10 @@
     {
       "period": "2026-10",
       "views": 18865
+    },
+    {
+      "period": "2026-12",
+      "views": 21276
     }
   ],
   "yearly": [
@@ -214,7 +218,7 @@
     },
     {
       "period": "2026",
-      "views": 2016330
+      "views": 2037606
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Seth_MacFarlane",
   "description": "American writer, actor, and producer (born 1973)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Seth_MacFarlane_2012_cropped_and_retouched.jpg?width=64",
-  "total": 6362860,
+  "total": 6372035,
   "monthly": [
     {
       "period": "2015-07",
@@ -249,6 +249,10 @@
     {
       "period": "2026-10",
       "views": 16603
+    },
+    {
+      "period": "2026-12",
+      "views": 9175
     }
   ],
   "yearly": [
@@ -298,7 +302,7 @@
     },
     {
       "period": "2026",
-      "views": 242155
+      "views": 251330
     }
   ]
 }

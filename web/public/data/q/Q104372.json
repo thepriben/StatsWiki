@@ -4,7 +4,7 @@
   "title": "Doris_Day",
   "description": "American actress and singer (1922–2019)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Doris_Day_1958_crop.jpg?width=64",
-  "total": 5104788,
+  "total": 5115769,
   "monthly": [
     {
       "period": "2015-08",
@@ -297,6 +297,10 @@
     {
       "period": "2026-08",
       "views": 44798
+    },
+    {
+      "period": "2026-12",
+      "views": 10981
     }
   ],
   "yearly": [
@@ -346,7 +350,7 @@
     },
     {
       "period": "2026",
-      "views": 77283
+      "views": 88264
     }
   ]
 }

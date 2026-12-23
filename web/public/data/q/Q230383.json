@@ -4,7 +4,7 @@
   "title": "Kelly_Macdonald",
   "description": "Scottish actress",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/KellyMacdonaldOct07_2.jpg?width=64",
-  "total": 2083468,
+  "total": 2094273,
   "monthly": [
     {
       "period": "2015-12",
@@ -97,6 +97,10 @@
     {
       "period": "2026-10",
       "views": 85799
+    },
+    {
+      "period": "2026-12",
+      "views": 10805
     }
   ],
   "yearly": [
@@ -138,7 +142,7 @@
     },
     {
       "period": "2026",
-      "views": 502526
+      "views": 513331
     }
   ]
 }

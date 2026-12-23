@@ -4,7 +4,7 @@
   "title": "Avi_Arad",
   "description": "Israeli-American film producer",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Avi_Arad%2C_June_2012.jpg?width=64",
-  "total": 122370,
+  "total": 133442,
   "monthly": [
     {
       "period": "2021-12",
@@ -21,6 +21,10 @@
     {
       "period": "2026-08",
       "views": 9445
+    },
+    {
+      "period": "2026-12",
+      "views": 11072
     }
   ],
   "yearly": [
@@ -38,7 +42,7 @@
     },
     {
       "period": "2026",
-      "views": 9445
+      "views": 20517
     }
   ]
 }

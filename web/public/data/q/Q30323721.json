@@ -4,7 +4,7 @@
   "title": "Elissa_Slotkin",
   "description": "American politician (born 1976)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Elissa_Slotkin_119th_Congress.jpg?width=64",
-  "total": 1252851,
+  "total": 1260206,
   "monthly": [
     {
       "period": "2019-03",
@@ -93,6 +93,10 @@
     {
       "period": "2026-11",
       "views": 191361
+    },
+    {
+      "period": "2026-12",
+      "views": 7355
     }
   ],
   "yearly": [
@@ -118,7 +122,7 @@
     },
     {
       "period": "2026",
-      "views": 396622
+      "views": 403977
     }
   ]
 }

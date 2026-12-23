@@ -2,9 +2,9 @@
   "qid": "Q106312696",
   "label": "Benjamin Evan Ainsworth",
   "title": "Benjamin_Evan_Ainsworth",
-  "description": "British actor",
+  "description": "English actor",
   "image": "",
-  "total": 279305,
+  "total": 361730,
   "monthly": [
     {
       "period": "2022-05",
@@ -29,6 +29,10 @@
     {
       "period": "2026-08",
       "views": 32635
+    },
+    {
+      "period": "2026-12",
+      "views": 82425
     }
   ],
   "yearly": [
@@ -42,7 +46,7 @@
     },
     {
       "period": "2026",
-      "views": 41327
+      "views": 123752
     }
   ]
 }

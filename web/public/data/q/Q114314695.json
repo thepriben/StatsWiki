@@ -4,7 +4,7 @@
   "title": "Kingdom_of_the_Planet_of_the_Apes",
   "description": "2024 film directed by Wes Ball",
   "image": "",
-  "total": 7252113,
+  "total": 7262752,
   "monthly": [
     {
       "period": "2023-11",
@@ -45,6 +45,10 @@
     {
       "period": "2024-09",
       "views": 242342
+    },
+    {
+      "period": "2026-12",
+      "views": 10639
     }
   ],
   "yearly": [
@@ -55,6 +59,10 @@
     {
       "period": "2024",
       "views": 6855014
+    },
+    {
+      "period": "2026",
+      "views": 10639
     }
   ]
 }

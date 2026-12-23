@@ -4,7 +4,7 @@
   "title": "Scarface_(1983_film)",
   "description": "1983 film directed by Brian De Palma",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Scarface_logo.svg?width=64",
-  "total": 462745,
+  "total": 470455,
   "monthly": [
     {
       "period": "2015-07",
@@ -85,6 +85,10 @@
     {
       "period": "2026-09",
       "views": 12023
+    },
+    {
+      "period": "2026-12",
+      "views": 7710
     }
   ],
   "yearly": [
@@ -122,7 +126,7 @@
     },
     {
       "period": "2026",
-      "views": 22335
+      "views": 30045
     }
   ]
 }

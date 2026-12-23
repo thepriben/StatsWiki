@@ -3,8 +3,8 @@
   "label": "The Legend of Zelda",
   "title": "The_Legend_of_Zelda_(film)",
   "description": "film project by Wes Ball",
-  "image": "",
-  "total": 169697,
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Legend_of_Zelda_Movie.png?width=64",
+  "total": 352949,
   "monthly": [
     {
       "period": "2025-11",
@@ -17,6 +17,10 @@
     {
       "period": "2026-09",
       "views": 31620
+    },
+    {
+      "period": "2026-12",
+      "views": 183252
     }
   ],
   "yearly": [
@@ -26,7 +30,7 @@
     },
     {
       "period": "2026",
-      "views": 100957
+      "views": 284209
     }
   ]
 }

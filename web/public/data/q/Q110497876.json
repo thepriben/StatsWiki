@@ -2,9 +2,9 @@
   "qid": "Q110497876",
   "label": "Bo Bragason",
   "title": "Bo_Bragason",
-  "description": "British actress",
+  "description": "English actress (born 2004)",
   "image": "",
-  "total": 572511,
+  "total": 666600,
   "monthly": [
     {
       "period": "2025-07",
@@ -21,6 +21,10 @@
     {
       "period": "2026-09",
       "views": 9326
+    },
+    {
+      "period": "2026-12",
+      "views": 94089
     }
   ],
   "yearly": [
@@ -30,7 +34,7 @@
     },
     {
       "period": "2026",
-      "views": 233311
+      "views": 327400
     }
   ]
 }
