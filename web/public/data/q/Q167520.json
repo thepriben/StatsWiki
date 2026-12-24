@@ -4,7 +4,7 @@
   "title": "Jon_Voight",
   "description": "American actor (born 1938)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Jon_Voight_2011.jpg?width=64",
-  "total": 2300904,
+  "total": 2308857,
   "monthly": [
     {
       "period": "2016-08",
@@ -237,6 +237,10 @@
     {
       "period": "2026-08",
       "views": 9144
+    },
+    {
+      "period": "2026-12",
+      "views": 7953
     }
   ],
   "yearly": [
@@ -282,7 +286,7 @@
     },
     {
       "period": "2026",
-      "views": 161969
+      "views": 169922
     }
   ]
 }

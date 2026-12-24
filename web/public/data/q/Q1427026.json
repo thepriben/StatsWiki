@@ -1,0 +1,48 @@
+{
+  "qid": "Q1427026",
+  "label": "Hang 'Em High",
+  "title": "Hang_'Em_High",
+  "description": "1968 film by Ted Post",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/L._Q._Jones.jpg?width=64",
+  "total": 60026,
+  "monthly": [
+    {
+      "period": "2018-05",
+      "views": 10869
+    },
+    {
+      "period": "2018-08",
+      "views": 11544
+    },
+    {
+      "period": "2020-12",
+      "views": 11821
+    },
+    {
+      "period": "2021-01",
+      "views": 13702
+    },
+    {
+      "period": "2026-12",
+      "views": 12090
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2018",
+      "views": 22413
+    },
+    {
+      "period": "2020",
+      "views": 11821
+    },
+    {
+      "period": "2021",
+      "views": 13702
+    },
+    {
+      "period": "2026",
+      "views": 12090
+    }
+  ]
+}

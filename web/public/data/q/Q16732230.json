@@ -4,7 +4,7 @@
   "title": "Dave_McCary",
   "description": "American filmmaker",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Dave_McCary_by_Gage_Skidmore.jpg?width=64",
-  "total": 1973693,
+  "total": 1982026,
   "monthly": [
     {
       "period": "2019-12",
@@ -93,6 +93,10 @@
     {
       "period": "2026-08",
       "views": 74580
+    },
+    {
+      "period": "2026-12",
+      "views": 8333
     }
   ],
   "yearly": [
@@ -126,7 +130,7 @@
     },
     {
       "period": "2026",
-      "views": 103694
+      "views": 112027
     }
   ]
 }

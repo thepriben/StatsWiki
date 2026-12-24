@@ -4,7 +4,7 @@
   "title": "Oliver_Tree",
   "description": "American singer, record producer, and comedian (1993–2026)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Oliver_Tree_%283x4%29.jpg?width=64",
-  "total": 5744577,
+  "total": 5755367,
   "monthly": [
     {
       "period": "2019-07",
@@ -45,6 +45,10 @@
     {
       "period": "2026-09",
       "views": 7972
+    },
+    {
+      "period": "2026-12",
+      "views": 10790
     }
   ],
   "yearly": [
@@ -70,7 +74,7 @@
     },
     {
       "period": "2026",
-      "views": 5570160
+      "views": 5580950
     }
   ]
 }

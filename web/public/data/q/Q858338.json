@@ -4,7 +4,7 @@
   "title": "List_of_currencies",
   "description": "Wikimedia list article",
   "image": "",
-  "total": 140736,
+  "total": 150596,
   "monthly": [
     {
       "period": "2024-07",
@@ -21,6 +21,10 @@
     {
       "period": "2026-07",
       "views": 15509
+    },
+    {
+      "period": "2026-12",
+      "views": 9860
     }
   ],
   "yearly": [
@@ -34,7 +38,7 @@
     },
     {
       "period": "2026",
-      "views": 15509
+      "views": 25369
     }
   ]
 }

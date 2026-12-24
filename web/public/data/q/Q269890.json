@@ -4,7 +4,7 @@
   "title": "Don_Rickles",
   "description": "American stand-up comedian (1926–2017)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Don_Rickles_1.jpg?width=64",
-  "total": 1730472,
+  "total": 1738597,
   "monthly": [
     {
       "period": "2015-08",
@@ -77,6 +77,10 @@
     {
       "period": "2026-06",
       "views": 12392
+    },
+    {
+      "period": "2026-12",
+      "views": 8125
     }
   ],
   "yearly": [
@@ -114,7 +118,7 @@
     },
     {
       "period": "2026",
-      "views": 12392
+      "views": 20517
     }
   ]
 }

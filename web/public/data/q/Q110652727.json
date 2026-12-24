@@ -4,7 +4,7 @@
   "title": "3_Body_Problem_(TV_series)",
   "description": "2024 television series",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/3_Body_Problem_title_card.png?width=64",
-  "total": 6118065,
+  "total": 6126394,
   "monthly": [
     {
       "period": "2024-01",
@@ -57,6 +57,10 @@
     {
       "period": "2026-11",
       "views": 43837
+    },
+    {
+      "period": "2026-12",
+      "views": 8329
     }
   ],
   "yearly": [
@@ -70,7 +74,7 @@
     },
     {
       "period": "2026",
-      "views": 43837
+      "views": 52166
     }
   ]
 }

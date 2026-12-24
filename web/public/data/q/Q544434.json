@@ -4,7 +4,7 @@
   "title": "Play_Misty_for_Me",
   "description": "1971 film directed by Clint Eastwood",
   "image": "",
-  "total": 71566,
+  "total": 101873,
   "monthly": [
     {
       "period": "2021-03",
@@ -17,6 +17,10 @@
     {
       "period": "2026-06",
       "views": 14889
+    },
+    {
+      "period": "2026-12",
+      "views": 30307
     }
   ],
   "yearly": [
@@ -30,7 +34,7 @@
     },
     {
       "period": "2026",
-      "views": 14889
+      "views": 45196
     }
   ]
 }

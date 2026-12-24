@@ -4,7 +4,7 @@
   "title": "The_Lighthouse_(2019_film)",
   "description": "2019 film directed by Robert Eggers",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Lighthouse_logo.png?width=64",
-  "total": 3824634,
+  "total": 3833616,
   "monthly": [
     {
       "period": "2019-05",
@@ -105,6 +105,10 @@
     {
       "period": "2026-11",
       "views": 47671
+    },
+    {
+      "period": "2026-12",
+      "views": 8982
     }
   ],
   "yearly": [
@@ -138,7 +142,7 @@
     },
     {
       "period": "2026",
-      "views": 66431
+      "views": 75413
     }
   ]
 }

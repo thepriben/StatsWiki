@@ -4,7 +4,7 @@
   "title": "Zazie_Beetz",
   "description": "German-American actress",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Zazie_Beetz_by_Gage_Skidmore.jpg?width=64",
-  "total": 2284943,
+  "total": 2293155,
   "monthly": [
     {
       "period": "2017-01",
@@ -117,6 +117,10 @@
     {
       "period": "2026-11",
       "views": 48657
+    },
+    {
+      "period": "2026-12",
+      "views": 8212
     }
   ],
   "yearly": [
@@ -150,7 +154,7 @@
     },
     {
       "period": "2026",
-      "views": 166932
+      "views": 175144
     }
   ]
 }

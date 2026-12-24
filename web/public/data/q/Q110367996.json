@@ -4,7 +4,7 @@
   "title": "Wordle",
   "description": "web-based word logic game",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Wordle_196_example.svg?width=64",
-  "total": 28975118,
+  "total": 28987664,
   "monthly": [
     {
       "period": "2022-01",
@@ -196,7 +196,7 @@
     },
     {
       "period": "2026-12",
-      "views": 291250
+      "views": 303796
     }
   ],
   "yearly": [
@@ -218,7 +218,7 @@
     },
     {
       "period": "2026",
-      "views": 7564908
+      "views": 7577454
     }
   ]
 }

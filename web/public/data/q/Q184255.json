@@ -2,9 +2,9 @@
   "qid": "Q184255",
   "label": "Million Dollar Baby",
   "title": "Million_Dollar_Baby",
-  "description": "2004 film by Clint Eastwood",
+  "description": "2004 film directed by Clint Eastwood",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Maggie%27_boxing_gloves_%28Million_dollar_baby%29_Warner_Bros._Studio_Tour_Hollywood.jpg?width=64",
-  "total": 94102,
+  "total": 180123,
   "monthly": [
     {
       "period": "2016-01",
@@ -29,6 +29,10 @@
     {
       "period": "2026-08",
       "views": 7628
+    },
+    {
+      "period": "2026-12",
+      "views": 86021
     }
   ],
   "yearly": [
@@ -54,7 +58,7 @@
     },
     {
       "period": "2026",
-      "views": 7628
+      "views": 93649
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Calista_Flockhart",
   "description": "American actress",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Calista_Flockhart_2009_%28facecrop%29.jpg?width=64",
-  "total": 3540044,
+  "total": 3549264,
   "monthly": [
     {
       "period": "2015-10",
@@ -169,6 +169,10 @@
     {
       "period": "2026-11",
       "views": 12472
+    },
+    {
+      "period": "2026-12",
+      "views": 9220
     }
   ],
   "yearly": [
@@ -214,7 +218,7 @@
     },
     {
       "period": "2026",
-      "views": 392482
+      "views": 401702
     }
   ]
 }

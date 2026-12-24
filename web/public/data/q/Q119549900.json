@@ -4,7 +4,7 @@
   "title": "Juror_No._2",
   "description": "2024 film by Clint Eastwood",
   "image": "",
-  "total": 1780875,
+  "total": 1895312,
   "monthly": [
     {
       "period": "2024-10",
@@ -33,6 +33,10 @@
     {
       "period": "2026-06",
       "views": 17518
+    },
+    {
+      "period": "2026-12",
+      "views": 114437
     }
   ],
   "yearly": [
@@ -46,7 +50,7 @@
     },
     {
       "period": "2026",
-      "views": 17518
+      "views": 131955
     }
   ]
 }

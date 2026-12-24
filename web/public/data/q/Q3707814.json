@@ -1,0 +1,52 @@
+{
+  "qid": "Q3707814",
+  "label": "Dina Eastwood",
+  "title": "Dina_Eastwood",
+  "description": "American news anchor",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/DinaEastwood.jpg?width=64",
+  "total": 356678,
+  "monthly": [
+    {
+      "period": "2016-08",
+      "views": 9519
+    },
+    {
+      "period": "2018-12",
+      "views": 23479
+    },
+    {
+      "period": "2021-09",
+      "views": 9859
+    },
+    {
+      "period": "2024-07",
+      "views": 28830
+    },
+    {
+      "period": "2026-12",
+      "views": 284991
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2016",
+      "views": 9519
+    },
+    {
+      "period": "2018",
+      "views": 23479
+    },
+    {
+      "period": "2021",
+      "views": 9859
+    },
+    {
+      "period": "2024",
+      "views": 28830
+    },
+    {
+      "period": "2026",
+      "views": 284991
+    }
+  ]
+}

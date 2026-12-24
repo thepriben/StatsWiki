@@ -4,7 +4,7 @@
   "title": "Where_Eagles_Dare",
   "description": "1968 film directed by Brian G. Hutton",
   "image": "",
-  "total": 310411,
+  "total": 327144,
   "monthly": [
     {
       "period": "2016-05",
@@ -73,6 +73,10 @@
     {
       "period": "2026-10",
       "views": 7570
+    },
+    {
+      "period": "2026-12",
+      "views": 16733
     }
   ],
   "yearly": [
@@ -110,7 +114,7 @@
     },
     {
       "period": "2026",
-      "views": 48319
+      "views": 65052
     }
   ]
 }

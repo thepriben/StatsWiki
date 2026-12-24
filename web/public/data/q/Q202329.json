@@ -4,7 +4,7 @@
   "title": "Joey_Barton",
   "description": "English professional football manager and former player (born 1982)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Joey_Barton_2023.png?width=64",
-  "total": 847333,
+  "total": 860886,
   "monthly": [
     {
       "period": "2015-08",
@@ -109,6 +109,10 @@
     {
       "period": "2026-09",
       "views": 8481
+    },
+    {
+      "period": "2026-12",
+      "views": 13553
     }
   ],
   "yearly": [
@@ -158,7 +162,7 @@
     },
     {
       "period": "2026",
-      "views": 57275
+      "views": 70828
     }
   ]
 }

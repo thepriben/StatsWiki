@@ -4,7 +4,7 @@
   "title": "Kelly's_Heroes",
   "description": "1970 film directed by Brian G. Hutton",
   "image": "",
-  "total": 145493,
+  "total": 159337,
   "monthly": [
     {
       "period": "2016-05",
@@ -45,6 +45,10 @@
     {
       "period": "2026-11",
       "views": 8942
+    },
+    {
+      "period": "2026-12",
+      "views": 13844
     }
   ],
   "yearly": [
@@ -78,7 +82,7 @@
     },
     {
       "period": "2026",
-      "views": 19354
+      "views": 33198
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "The_Beguiled_(1971_film)",
   "description": "1971 film by Don Siegel",
   "image": "",
-  "total": 635433,
+  "total": 653061,
   "monthly": [
     {
       "period": "2017-04",
@@ -25,6 +25,10 @@
     {
       "period": "2026-10",
       "views": 15539
+    },
+    {
+      "period": "2026-12",
+      "views": 17628
     }
   ],
   "yearly": [
@@ -34,7 +38,7 @@
     },
     {
       "period": "2026",
-      "views": 15539
+      "views": 33167
     }
   ]
 }

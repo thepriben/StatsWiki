@@ -4,7 +4,7 @@
   "title": "List_of_circulating_currencies",
   "description": "Wikimedia list article",
   "image": "",
-  "total": 335773,
+  "total": 350012,
   "monthly": [
     {
       "period": "2023-08",
@@ -37,6 +37,10 @@
     {
       "period": "2026-07",
       "views": 21331
+    },
+    {
+      "period": "2026-12",
+      "views": 14239
     }
   ],
   "yearly": [
@@ -54,7 +58,7 @@
     },
     {
       "period": "2026",
-      "views": 38534
+      "views": 52773
     }
   ]
 }

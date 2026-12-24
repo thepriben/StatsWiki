@@ -4,7 +4,7 @@
   "title": "Clint_Eastwood_filmography",
   "description": "filmography",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/ClintEastwoodCannesMay08.jpg?width=64",
-  "total": 73969,
+  "total": 717289,
   "monthly": [
     {
       "period": "2021-05",
@@ -21,6 +21,10 @@
     {
       "period": "2026-06",
       "views": 17448
+    },
+    {
+      "period": "2026-12",
+      "views": 643320
     }
   ],
   "yearly": [
@@ -30,7 +34,7 @@
     },
     {
       "period": "2026",
-      "views": 17448
+      "views": 660768
     }
   ]
 }

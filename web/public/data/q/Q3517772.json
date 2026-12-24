@@ -1,0 +1,60 @@
+{
+  "qid": "Q3517772",
+  "label": "Christmas and holiday season",
+  "title": "Christmas_and_holiday_season",
+  "description": "Christmas period with related and unrelated holidays between the december 25th until the first days of January",
+  "image": "",
+  "total": 859441,
+  "monthly": [
+    {
+      "period": "2019-12",
+      "views": 551004
+    },
+    {
+      "period": "2020-01",
+      "views": 18129
+    },
+    {
+      "period": "2021-11",
+      "views": 170639
+    },
+    {
+      "period": "2021-12",
+      "views": 12521
+    },
+    {
+      "period": "2023-11",
+      "views": 19224
+    },
+    {
+      "period": "2023-12",
+      "views": 61166
+    },
+    {
+      "period": "2026-12",
+      "views": 26758
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2019",
+      "views": 551004
+    },
+    {
+      "period": "2020",
+      "views": 18129
+    },
+    {
+      "period": "2021",
+      "views": 183160
+    },
+    {
+      "period": "2023",
+      "views": 80390
+    },
+    {
+      "period": "2026",
+      "views": 26758
+    }
+  ]
+}

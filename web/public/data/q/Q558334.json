@@ -4,7 +4,7 @@
   "title": "Libertarian_Party_(United_States)",
   "description": "national political party in the United States",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Libertarian_Disc.svg?width=64",
-  "total": 1541556,
+  "total": 1587764,
   "monthly": [
     {
       "period": "2016-05",
@@ -69,6 +69,10 @@
     {
       "period": "2026-11",
       "views": 14425
+    },
+    {
+      "period": "2026-12",
+      "views": 46208
     }
   ],
   "yearly": [
@@ -94,7 +98,7 @@
     },
     {
       "period": "2026",
-      "views": 14425
+      "views": 60633
     }
   ]
 }

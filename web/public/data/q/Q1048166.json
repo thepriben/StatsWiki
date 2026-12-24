@@ -4,7 +4,7 @@
   "title": "Casper_(film)",
   "description": "1995 American fantasy film directed by Brad Silberling",
   "image": "",
-  "total": 161481,
+  "total": 169549,
   "monthly": [
     {
       "period": "2020-10",
@@ -33,6 +33,10 @@
     {
       "period": "2026-10",
       "views": 13837
+    },
+    {
+      "period": "2026-12",
+      "views": 8068
     }
   ],
   "yearly": [
@@ -54,7 +58,7 @@
     },
     {
       "period": "2026",
-      "views": 13837
+      "views": 21905
     }
   ]
 }

@@ -1,0 +1,36 @@
+{
+  "qid": "Q3150010",
+  "label": "Independence Bowl",
+  "title": "Independence_Bowl",
+  "description": "annual American college football game",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/2015_Independence_Bowl.jpg?width=64",
+  "total": 48921,
+  "monthly": [
+    {
+      "period": "2017-12",
+      "views": 20050
+    },
+    {
+      "period": "2022-12",
+      "views": 12462
+    },
+    {
+      "period": "2026-12",
+      "views": 16409
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2017",
+      "views": 20050
+    },
+    {
+      "period": "2022",
+      "views": 12462
+    },
+    {
+      "period": "2026",
+      "views": 16409
+    }
+  ]
+}

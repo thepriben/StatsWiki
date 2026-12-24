@@ -4,7 +4,7 @@
   "title": "Al_Nassr_FC",
   "description": "Saudi Arabian association football club",
   "image": "",
-  "total": 10902099,
+  "total": 10916003,
   "monthly": [
     {
       "period": "2022-11",
@@ -145,6 +145,10 @@
     {
       "period": "2026-10",
       "views": 8045
+    },
+    {
+      "period": "2026-12",
+      "views": 13904
     }
   ],
   "yearly": [
@@ -166,7 +170,7 @@
     },
     {
       "period": "2026",
-      "views": 511236
+      "views": 525140
     }
   ]
 }

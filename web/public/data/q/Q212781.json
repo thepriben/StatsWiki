@@ -1,0 +1,36 @@
+{
+  "qid": "Q212781",
+  "label": "Spaghetti Western",
+  "title": "Spaghetti_Western",
+  "description": "film genre",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Clint_Eastwood_-_1960s.JPG?width=64",
+  "total": 68876,
+  "monthly": [
+    {
+      "period": "2020-07",
+      "views": 18621
+    },
+    {
+      "period": "2021-02",
+      "views": 18209
+    },
+    {
+      "period": "2026-12",
+      "views": 32046
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2020",
+      "views": 18621
+    },
+    {
+      "period": "2021",
+      "views": 18209
+    },
+    {
+      "period": "2026",
+      "views": 32046
+    }
+  ]
+}
