@@ -4,17 +4,93 @@
   "title": "Belfast",
   "description": "capital city of Northern Ireland",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Wikibelfast1.jpg?width=64",
-  "total": 45668,
+  "total": 210830,
   "monthly": [
+    {
+      "period": "2016-12",
+      "views": 24838
+    },
+    {
+      "period": "2017-12",
+      "views": 14864
+    },
+    {
+      "period": "2018-12",
+      "views": 19648
+    },
+    {
+      "period": "2019-12",
+      "views": 12864
+    },
+    {
+      "period": "2020-12",
+      "views": 16016
+    },
+    {
+      "period": "2022-12",
+      "views": 12656
+    },
+    {
+      "period": "2023-12",
+      "views": 15492
+    },
+    {
+      "period": "2024-12",
+      "views": 15405
+    },
+    {
+      "period": "2025-12",
+      "views": 19582
+    },
     {
       "period": "2026-06",
       "views": 45668
+    },
+    {
+      "period": "2026-12",
+      "views": 13797
     }
   ],
   "yearly": [
     {
+      "period": "2016",
+      "views": 24838
+    },
+    {
+      "period": "2017",
+      "views": 14864
+    },
+    {
+      "period": "2018",
+      "views": 19648
+    },
+    {
+      "period": "2019",
+      "views": 12864
+    },
+    {
+      "period": "2020",
+      "views": 16016
+    },
+    {
+      "period": "2022",
+      "views": 12656
+    },
+    {
+      "period": "2023",
+      "views": 15492
+    },
+    {
+      "period": "2024",
+      "views": 15405
+    },
+    {
+      "period": "2025",
+      "views": 19582
+    },
+    {
       "period": "2026",
-      "views": 45668
+      "views": 59465
     }
   ]
 }

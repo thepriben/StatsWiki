@@ -4,7 +4,7 @@
   "title": "Hrithik_Roshan",
   "description": "Indian actor (born 1974)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Hrithik_at_Rado_launch.jpg?width=64",
-  "total": 3369835,
+  "total": 3379665,
   "monthly": [
     {
       "period": "2015-07",
@@ -213,6 +213,10 @@
     {
       "period": "2026-11",
       "views": 19358
+    },
+    {
+      "period": "2026-12",
+      "views": 9830
     }
   ],
   "yearly": [
@@ -262,7 +266,7 @@
     },
     {
       "period": "2026",
-      "views": 73073
+      "views": 82903
     }
   ]
 }

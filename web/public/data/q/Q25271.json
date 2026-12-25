@@ -4,7 +4,7 @@
   "title": "International_Space_Station",
   "description": "modular space station in low Earth orbit",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/The_station_pictured_from_the_SpaceX_Crew_Dragon_5_%28cropped%29.jpg?width=64",
-  "total": 2785091,
+  "total": 2881767,
   "monthly": [
     {
       "period": "2015-11",
@@ -181,6 +181,10 @@
     {
       "period": "2026-06",
       "views": 13281
+    },
+    {
+      "period": "2026-12",
+      "views": 96676
     }
   ],
   "yearly": [
@@ -230,7 +234,7 @@
     },
     {
       "period": "2026",
-      "views": 279836
+      "views": 376512
     }
   ]
 }

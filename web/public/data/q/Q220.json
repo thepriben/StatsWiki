@@ -1,0 +1,92 @@
+{
+  "qid": "Q220",
+  "label": "Rome",
+  "title": "Rome,_Italy",
+  "description": "capital and largest city of Italy",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Rome_Skyline_%288012016319%29.jpg?width=64",
+  "total": 400245,
+  "monthly": [
+    {
+      "period": "2016-12",
+      "views": 64606
+    },
+    {
+      "period": "2017-12",
+      "views": 32402
+    },
+    {
+      "period": "2018-12",
+      "views": 30741
+    },
+    {
+      "period": "2019-12",
+      "views": 30974
+    },
+    {
+      "period": "2020-12",
+      "views": 49062
+    },
+    {
+      "period": "2022-12",
+      "views": 33105
+    },
+    {
+      "period": "2023-12",
+      "views": 43596
+    },
+    {
+      "period": "2024-12",
+      "views": 41453
+    },
+    {
+      "period": "2025-12",
+      "views": 41714
+    },
+    {
+      "period": "2026-12",
+      "views": 32592
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2016",
+      "views": 64606
+    },
+    {
+      "period": "2017",
+      "views": 32402
+    },
+    {
+      "period": "2018",
+      "views": 30741
+    },
+    {
+      "period": "2019",
+      "views": 30974
+    },
+    {
+      "period": "2020",
+      "views": 49062
+    },
+    {
+      "period": "2022",
+      "views": 33105
+    },
+    {
+      "period": "2023",
+      "views": 43596
+    },
+    {
+      "period": "2024",
+      "views": 41453
+    },
+    {
+      "period": "2025",
+      "views": 41714
+    },
+    {
+      "period": "2026",
+      "views": 32592
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "qid": "Q748010",
+  "label": "North American Aerospace Defense Command",
+  "title": "NORAD",
+  "description": "combined organization of the US and Canada providing air defence for North America",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/NORADheadquarters_2006_b.jpg?width=64",
+  "total": 162002,
+  "monthly": [
+    {
+      "period": "2023-02",
+      "views": 92956
+    },
+    {
+      "period": "2024-12",
+      "views": 25254
+    },
+    {
+      "period": "2025-12",
+      "views": 28327
+    },
+    {
+      "period": "2026-12",
+      "views": 15465
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2023",
+      "views": 92956
+    },
+    {
+      "period": "2024",
+      "views": 25254
+    },
+    {
+      "period": "2025",
+      "views": 28327
+    },
+    {
+      "period": "2026",
+      "views": 15465
+    }
+  ]
+}

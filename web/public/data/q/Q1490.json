@@ -1,0 +1,76 @@
+{
+  "qid": "Q1490",
+  "label": "Tokyo",
+  "title": "Tokyo,_Japan",
+  "description": "capital and largest city of Japan",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Skyscrapers_of_Shinjuku_2009_January_%28revised%29.jpg?width=64",
+  "total": 182352,
+  "monthly": [
+    {
+      "period": "2016-12",
+      "views": 19340
+    },
+    {
+      "period": "2019-12",
+      "views": 11067
+    },
+    {
+      "period": "2020-12",
+      "views": 16000
+    },
+    {
+      "period": "2022-12",
+      "views": 15821
+    },
+    {
+      "period": "2023-12",
+      "views": 19362
+    },
+    {
+      "period": "2024-12",
+      "views": 38693
+    },
+    {
+      "period": "2025-12",
+      "views": 41795
+    },
+    {
+      "period": "2026-12",
+      "views": 20274
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2016",
+      "views": 19340
+    },
+    {
+      "period": "2019",
+      "views": 11067
+    },
+    {
+      "period": "2020",
+      "views": 16000
+    },
+    {
+      "period": "2022",
+      "views": 15821
+    },
+    {
+      "period": "2023",
+      "views": 19362
+    },
+    {
+      "period": "2024",
+      "views": 38693
+    },
+    {
+      "period": "2025",
+      "views": 41795
+    },
+    {
+      "period": "2026",
+      "views": 20274
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "qid": "Q37100",
+  "label": "Auckland",
+  "title": "Auckland,_New_Zealand",
+  "description": "city on the North Island, New Zealand",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Auckland_CBD.jpg?width=64",
+  "total": 153385,
+  "monthly": [
+    {
+      "period": "2016-12",
+      "views": 19861
+    },
+    {
+      "period": "2019-12",
+      "views": 12086
+    },
+    {
+      "period": "2020-12",
+      "views": 27029
+    },
+    {
+      "period": "2023-12",
+      "views": 19565
+    },
+    {
+      "period": "2024-12",
+      "views": 27256
+    },
+    {
+      "period": "2025-12",
+      "views": 26247
+    },
+    {
+      "period": "2026-12",
+      "views": 21341
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2016",
+      "views": 19861
+    },
+    {
+      "period": "2019",
+      "views": 12086
+    },
+    {
+      "period": "2020",
+      "views": 27029
+    },
+    {
+      "period": "2023",
+      "views": 19565
+    },
+    {
+      "period": "2024",
+      "views": 27256
+    },
+    {
+      "period": "2025",
+      "views": 26247
+    },
+    {
+      "period": "2026",
+      "views": 21341
+    }
+  ]
+}

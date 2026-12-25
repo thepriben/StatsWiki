@@ -4,33 +4,69 @@
   "title": "Christchurch",
   "description": "largest city in the South Island of New Zealand",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Christchurch_City.jpg?width=64",
-  "total": 339091,
+  "total": 433853,
   "monthly": [
     {
       "period": "2016-11",
       "views": 12485
     },
     {
+      "period": "2016-12",
+      "views": 19231
+    },
+    {
       "period": "2019-03",
       "views": 317954
     },
     {
+      "period": "2019-12",
+      "views": 11966
+    },
+    {
+      "period": "2020-12",
+      "views": 13806
+    },
+    {
+      "period": "2024-12",
+      "views": 17784
+    },
+    {
+      "period": "2025-12",
+      "views": 17826
+    },
+    {
       "period": "2026-07",
       "views": 8652
+    },
+    {
+      "period": "2026-12",
+      "views": 14149
     }
   ],
   "yearly": [
     {
       "period": "2016",
-      "views": 12485
+      "views": 31716
     },
     {
       "period": "2019",
-      "views": 317954
+      "views": 329920
+    },
+    {
+      "period": "2020",
+      "views": 13806
+    },
+    {
+      "period": "2024",
+      "views": 17784
+    },
+    {
+      "period": "2025",
+      "views": 17826
     },
     {
       "period": "2026",
-      "views": 8652
+      "views": 22801
     }
   ]
 }

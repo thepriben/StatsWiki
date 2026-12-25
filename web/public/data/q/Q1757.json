@@ -1,0 +1,44 @@
+{
+  "qid": "Q1757",
+  "label": "Helsinki",
+  "title": "Helsinki,_Finland",
+  "description": "capital and most populous city of Finland",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Helsinki_Lutheran_Cathedral_%28panoraaman%C3%A4k%C3%B6ala%29-2_%28s%C3%A4%C3%A4t%C3%B6%29.jpg?width=64",
+  "total": 47314,
+  "monthly": [
+    {
+      "period": "2020-12",
+      "views": 13728
+    },
+    {
+      "period": "2024-12",
+      "views": 11006
+    },
+    {
+      "period": "2025-12",
+      "views": 12901
+    },
+    {
+      "period": "2026-12",
+      "views": 9679
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2020",
+      "views": 13728
+    },
+    {
+      "period": "2024",
+      "views": 11006
+    },
+    {
+      "period": "2025",
+      "views": 12901
+    },
+    {
+      "period": "2026",
+      "views": 9679
+    }
+  ]
+}

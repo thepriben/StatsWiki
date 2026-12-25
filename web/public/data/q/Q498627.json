@@ -1,0 +1,104 @@
+{
+  "qid": "Q498627",
+  "label": "McMurdo Station",
+  "title": "McMurdo_Station",
+  "description": "United States Antarctic research center on the south tip of Ross Island",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/McMurdo_Station.jpg?width=64",
+  "total": 577040,
+  "monthly": [
+    {
+      "period": "2016-12",
+      "views": 55972
+    },
+    {
+      "period": "2017-12",
+      "views": 34932
+    },
+    {
+      "period": "2018-12",
+      "views": 31835
+    },
+    {
+      "period": "2019-12",
+      "views": 36872
+    },
+    {
+      "period": "2020-12",
+      "views": 73961
+    },
+    {
+      "period": "2021-12",
+      "views": 39622
+    },
+    {
+      "period": "2022-12",
+      "views": 50997
+    },
+    {
+      "period": "2023-12",
+      "views": 66528
+    },
+    {
+      "period": "2024-12",
+      "views": 74185
+    },
+    {
+      "period": "2025-12",
+      "views": 78453
+    },
+    {
+      "period": "2026-05",
+      "views": 9869
+    },
+    {
+      "period": "2026-12",
+      "views": 23814
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2016",
+      "views": 55972
+    },
+    {
+      "period": "2017",
+      "views": 34932
+    },
+    {
+      "period": "2018",
+      "views": 31835
+    },
+    {
+      "period": "2019",
+      "views": 36872
+    },
+    {
+      "period": "2020",
+      "views": 73961
+    },
+    {
+      "period": "2021",
+      "views": 39622
+    },
+    {
+      "period": "2022",
+      "views": 50997
+    },
+    {
+      "period": "2023",
+      "views": 66528
+    },
+    {
+      "period": "2024",
+      "views": 74185
+    },
+    {
+      "period": "2025",
+      "views": 78453
+    },
+    {
+      "period": "2026",
+      "views": 33683
+    }
+  ]
+}

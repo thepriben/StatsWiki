@@ -1,0 +1,80 @@
+{
+  "qid": "Q78",
+  "label": "Basel",
+  "title": "Basel",
+  "description": "city on the Rhine in Switzerland",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Rhine_Rhein_Basel_2006_871.JPG?width=64",
+  "total": 128756,
+  "monthly": [
+    {
+      "period": "2016-05",
+      "views": 12374
+    },
+    {
+      "period": "2019-12",
+      "views": 13733
+    },
+    {
+      "period": "2020-12",
+      "views": 16398
+    },
+    {
+      "period": "2022-12",
+      "views": 12687
+    },
+    {
+      "period": "2023-12",
+      "views": 15915
+    },
+    {
+      "period": "2024-12",
+      "views": 15956
+    },
+    {
+      "period": "2025-05",
+      "views": 11713
+    },
+    {
+      "period": "2025-12",
+      "views": 17777
+    },
+    {
+      "period": "2026-12",
+      "views": 12203
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2016",
+      "views": 12374
+    },
+    {
+      "period": "2019",
+      "views": 13733
+    },
+    {
+      "period": "2020",
+      "views": 16398
+    },
+    {
+      "period": "2022",
+      "views": 12687
+    },
+    {
+      "period": "2023",
+      "views": 15915
+    },
+    {
+      "period": "2024",
+      "views": 15956
+    },
+    {
+      "period": "2025",
+      "views": 29490
+    },
+    {
+      "period": "2026",
+      "views": 12203
+    }
+  ]
+}

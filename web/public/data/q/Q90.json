@@ -4,7 +4,7 @@
   "title": "Paris",
   "description": "capital and most populous city in France",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques%2C_Paris_ao%C3%BBt_2014_%282%29.jpg?width=64",
-  "total": 1735263,
+  "total": 2161436,
   "monthly": [
     {
       "period": "2015-07",
@@ -48,7 +48,7 @@
     },
     {
       "period": "2016-12",
-      "views": 34719
+      "views": 106413
     },
     {
       "period": "2017-03",
@@ -72,7 +72,7 @@
     },
     {
       "period": "2017-12",
-      "views": 11807
+      "views": 55378
     },
     {
       "period": "2018-02",
@@ -81,6 +81,10 @@
     {
       "period": "2018-07",
       "views": 22995
+    },
+    {
+      "period": "2018-12",
+      "views": 46148
     },
     {
       "period": "2019-01",
@@ -97,6 +101,14 @@
     {
       "period": "2019-10",
       "views": 9668
+    },
+    {
+      "period": "2019-12",
+      "views": 33465
+    },
+    {
+      "period": "2020-12",
+      "views": 46746
     },
     {
       "period": "2021-08",
@@ -120,7 +132,7 @@
     },
     {
       "period": "2022-12",
-      "views": 178180
+      "views": 210820
     },
     {
       "period": "2023-06",
@@ -135,6 +147,10 @@
       "views": 13301
     },
     {
+      "period": "2023-12",
+      "views": 40649
+    },
+    {
       "period": "2024-07",
       "views": 103908
     },
@@ -143,12 +159,24 @@
       "views": 78046
     },
     {
+      "period": "2024-12",
+      "views": 38094
+    },
+    {
       "period": "2025-03",
       "views": 32296
     },
     {
+      "period": "2025-12",
+      "views": 41331
+    },
+    {
       "period": "2026-10",
       "views": 17744
+    },
+    {
+      "period": "2026-12",
+      "views": 31835
     }
   ],
   "yearly": [
@@ -158,19 +186,23 @@
     },
     {
       "period": "2016",
-      "views": 325442
+      "views": 397136
     },
     {
       "period": "2017",
-      "views": 88377
+      "views": 131948
     },
     {
       "period": "2018",
-      "views": 32511
+      "views": 78659
     },
     {
       "period": "2019",
-      "views": 77402
+      "views": 110867
+    },
+    {
+      "period": "2020",
+      "views": 46746
     },
     {
       "period": "2021",
@@ -178,23 +210,23 @@
     },
     {
       "period": "2022",
-      "views": 330098
+      "views": 362738
     },
     {
       "period": "2023",
-      "views": 35106
+      "views": 75755
     },
     {
       "period": "2024",
-      "views": 181954
+      "views": 220048
     },
     {
       "period": "2025",
-      "views": 32296
+      "views": 73627
     },
     {
       "period": "2026",
-      "views": 17744
+      "views": 49579
     }
   ]
 }

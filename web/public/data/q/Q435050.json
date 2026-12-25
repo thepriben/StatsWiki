@@ -4,7 +4,7 @@
   "title": "Jake_Lloyd",
   "description": "American actor",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Jake_Lloyd.jpg?width=64",
-  "total": 2497076,
+  "total": 2506148,
   "monthly": [
     {
       "period": "2015-08",
@@ -121,6 +121,10 @@
     {
       "period": "2026-10",
       "views": 26646
+    },
+    {
+      "period": "2026-12",
+      "views": 9072
     }
   ],
   "yearly": [
@@ -170,7 +174,7 @@
     },
     {
       "period": "2026",
-      "views": 35848
+      "views": 44920
     }
   ]
 }

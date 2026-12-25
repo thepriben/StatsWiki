@@ -4,25 +4,97 @@
   "title": "Madrid",
   "description": "capital of Spain",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Madrid_%2838624991251%29.jpg?width=64",
-  "total": 74026,
+  "total": 360918,
   "monthly": [
+    {
+      "period": "2016-12",
+      "views": 20225
+    },
+    {
+      "period": "2017-12",
+      "views": 13108
+    },
+    {
+      "period": "2018-12",
+      "views": 16179
+    },
+    {
+      "period": "2019-12",
+      "views": 18959
+    },
     {
       "period": "2020-04",
       "views": 64261
     },
     {
+      "period": "2020-12",
+      "views": 25026
+    },
+    {
+      "period": "2022-12",
+      "views": 34861
+    },
+    {
+      "period": "2023-12",
+      "views": 42190
+    },
+    {
+      "period": "2024-12",
+      "views": 40028
+    },
+    {
+      "period": "2025-12",
+      "views": 44903
+    },
+    {
       "period": "2026-07",
       "views": 9765
+    },
+    {
+      "period": "2026-12",
+      "views": 31413
     }
   ],
   "yearly": [
     {
+      "period": "2016",
+      "views": 20225
+    },
+    {
+      "period": "2017",
+      "views": 13108
+    },
+    {
+      "period": "2018",
+      "views": 16179
+    },
+    {
+      "period": "2019",
+      "views": 18959
+    },
+    {
       "period": "2020",
-      "views": 64261
+      "views": 89287
+    },
+    {
+      "period": "2022",
+      "views": 34861
+    },
+    {
+      "period": "2023",
+      "views": 42190
+    },
+    {
+      "period": "2024",
+      "views": 40028
+    },
+    {
+      "period": "2025",
+      "views": 44903
     },
     {
       "period": "2026",
-      "views": 9765
+      "views": 41178
     }
   ]
 }

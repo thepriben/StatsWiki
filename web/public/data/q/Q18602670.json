@@ -4,7 +4,7 @@
   "title": "Spectre_(2015_film)",
   "description": "2015 film by Sam Mendes",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo_oficial_de_Spectre.jpeg?width=64",
-  "total": 14169267,
+  "total": 14178761,
   "monthly": [
     {
       "period": "2015-07",
@@ -257,6 +257,10 @@
     {
       "period": "2026-11",
       "views": 121496
+    },
+    {
+      "period": "2026-12",
+      "views": 9494
     }
   ],
   "yearly": [
@@ -306,7 +310,7 @@
     },
     {
       "period": "2026",
-      "views": 157961
+      "views": 167455
     }
   ]
 }

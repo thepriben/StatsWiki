@@ -4,17 +4,93 @@
   "title": "Limoges",
   "description": "commune in Haute-Vienne, France",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Centre-ville_et_champ_de_Juillet.JPG?width=64",
-  "total": 54968,
+  "total": 231613,
   "monthly": [
+    {
+      "period": "2016-12",
+      "views": 18015
+    },
+    {
+      "period": "2017-12",
+      "views": 12100
+    },
+    {
+      "period": "2018-12",
+      "views": 14437
+    },
+    {
+      "period": "2019-12",
+      "views": 15019
+    },
+    {
+      "period": "2020-12",
+      "views": 20906
+    },
+    {
+      "period": "2022-12",
+      "views": 15754
+    },
+    {
+      "period": "2023-12",
+      "views": 20257
+    },
+    {
+      "period": "2024-12",
+      "views": 19622
+    },
+    {
+      "period": "2025-12",
+      "views": 23763
+    },
     {
       "period": "2026-10",
       "views": 54968
+    },
+    {
+      "period": "2026-12",
+      "views": 16772
     }
   ],
   "yearly": [
     {
+      "period": "2016",
+      "views": 18015
+    },
+    {
+      "period": "2017",
+      "views": 12100
+    },
+    {
+      "period": "2018",
+      "views": 14437
+    },
+    {
+      "period": "2019",
+      "views": 15019
+    },
+    {
+      "period": "2020",
+      "views": 20906
+    },
+    {
+      "period": "2022",
+      "views": 15754
+    },
+    {
+      "period": "2023",
+      "views": 20257
+    },
+    {
+      "period": "2024",
+      "views": 19622
+    },
+    {
+      "period": "2025",
+      "views": 23763
+    },
+    {
       "period": "2026",
-      "views": 54968
+      "views": 71740
     }
   ]
 }

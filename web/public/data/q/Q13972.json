@@ -1,0 +1,60 @@
+{
+  "qid": "Q13972",
+  "label": "Tartu",
+  "title": "Tartu,_Estonia",
+  "description": "second most populous city in Estonia",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tartu_asv2022-04_img31_View_from_Emaj%C3%B5e_Tower.jpg?width=64",
+  "total": 75818,
+  "monthly": [
+    {
+      "period": "2016-12",
+      "views": 13586
+    },
+    {
+      "period": "2019-12",
+      "views": 11654
+    },
+    {
+      "period": "2020-12",
+      "views": 14402
+    },
+    {
+      "period": "2024-12",
+      "views": 12059
+    },
+    {
+      "period": "2025-12",
+      "views": 14162
+    },
+    {
+      "period": "2026-12",
+      "views": 9955
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2016",
+      "views": 13586
+    },
+    {
+      "period": "2019",
+      "views": 11654
+    },
+    {
+      "period": "2020",
+      "views": 14402
+    },
+    {
+      "period": "2024",
+      "views": 12059
+    },
+    {
+      "period": "2025",
+      "views": 14162
+    },
+    {
+      "period": "2026",
+      "views": 9955
+    }
+  ]
+}

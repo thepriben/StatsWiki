@@ -1,0 +1,52 @@
+{
+  "qid": "Q3881",
+  "label": "Lusaka",
+  "title": "Lusaka,_Zambia",
+  "description": "capital of Zambia",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Downtown_Lusaka.JPG?width=64",
+  "total": 59140,
+  "monthly": [
+    {
+      "period": "2016-12",
+      "views": 13458
+    },
+    {
+      "period": "2020-12",
+      "views": 12384
+    },
+    {
+      "period": "2024-12",
+      "views": 11201
+    },
+    {
+      "period": "2025-12",
+      "views": 12833
+    },
+    {
+      "period": "2026-12",
+      "views": 9264
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2016",
+      "views": 13458
+    },
+    {
+      "period": "2020",
+      "views": 12384
+    },
+    {
+      "period": "2024",
+      "views": 11201
+    },
+    {
+      "period": "2025",
+      "views": 12833
+    },
+    {
+      "period": "2026",
+      "views": 9264
+    }
+  ]
+}

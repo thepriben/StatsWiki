@@ -4,7 +4,7 @@
   "title": "Tim_Burton",
   "description": "American filmmaker and artist (born 1958)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tim_Burton-63605.jpg?width=64",
-  "total": 5171049,
+  "total": 5181228,
   "monthly": [
     {
       "period": "2015-10",
@@ -221,6 +221,10 @@
     {
       "period": "2026-11",
       "views": 23676
+    },
+    {
+      "period": "2026-12",
+      "views": 10179
     }
   ],
   "yearly": [
@@ -270,7 +274,7 @@
     },
     {
       "period": "2026",
-      "views": 152787
+      "views": 162966
     }
   ]
 }

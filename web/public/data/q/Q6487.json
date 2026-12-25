@@ -1,0 +1,52 @@
+{
+  "qid": "Q6487",
+  "label": "Antalya",
+  "title": "Antalya,_Turkey",
+  "description": "city in Turkey",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Antalya_city.jpg?width=64",
+  "total": 73696,
+  "monthly": [
+    {
+      "period": "2020-12",
+      "views": 17253
+    },
+    {
+      "period": "2023-12",
+      "views": 14193
+    },
+    {
+      "period": "2024-12",
+      "views": 13762
+    },
+    {
+      "period": "2025-12",
+      "views": 16587
+    },
+    {
+      "period": "2026-12",
+      "views": 11901
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2020",
+      "views": 17253
+    },
+    {
+      "period": "2023",
+      "views": 14193
+    },
+    {
+      "period": "2024",
+      "views": 13762
+    },
+    {
+      "period": "2025",
+      "views": 16587
+    },
+    {
+      "period": "2026",
+      "views": 11901
+    }
+  ]
+}

@@ -4,7 +4,7 @@
   "title": "Kinshasa",
   "description": "capital and the largest city of the Democratic Republic of the Congo having the status of a province",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Vue_Kinshasa.jpg?width=64",
-  "total": 81036,
+  "total": 90356,
   "monthly": [
     {
       "period": "2020-12",
@@ -29,6 +29,10 @@
     {
       "period": "2026-07",
       "views": 20588
+    },
+    {
+      "period": "2026-12",
+      "views": 9320
     }
   ],
   "yearly": [
@@ -46,7 +50,7 @@
     },
     {
       "period": "2026",
-      "views": 45546
+      "views": 54866
     }
   ]
 }

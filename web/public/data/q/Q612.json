@@ -4,7 +4,7 @@
   "title": "Dubai",
   "description": "most populous city in the United Arab Emirates and the capital of the Emirate of Dubai",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Dubai_Skyline_mit_Burj_Khalifa_%28cropped%29.jpg?width=64",
-  "total": 9547274,
+  "total": 9731936,
   "monthly": [
     {
       "period": "2015-07",
@@ -76,7 +76,7 @@
     },
     {
       "period": "2016-12",
-      "views": 300014
+      "views": 316915
     },
     {
       "period": "2017-01",
@@ -124,7 +124,7 @@
     },
     {
       "period": "2017-12",
-      "views": 159512
+      "views": 170058
     },
     {
       "period": "2018-01",
@@ -164,7 +164,7 @@
     },
     {
       "period": "2018-12",
-      "views": 89887
+      "views": 100784
     },
     {
       "period": "2019-02",
@@ -193,6 +193,10 @@
     {
       "period": "2020-02",
       "views": 10312
+    },
+    {
+      "period": "2020-12",
+      "views": 15995
     },
     {
       "period": "2021-02",
@@ -231,6 +235,10 @@
       "views": 281839
     },
     {
+      "period": "2022-12",
+      "views": 23894
+    },
+    {
       "period": "2023-01",
       "views": 10314
     },
@@ -264,7 +272,7 @@
     },
     {
       "period": "2023-12",
-      "views": 42649
+      "views": 71508
     },
     {
       "period": "2024-01",
@@ -295,6 +303,10 @@
       "views": 10297
     },
     {
+      "period": "2024-12",
+      "views": 26855
+    },
+    {
       "period": "2025-02",
       "views": 9934
     },
@@ -311,6 +323,10 @@
       "views": 11368
     },
     {
+      "period": "2025-12",
+      "views": 28723
+    },
+    {
       "period": "2026-02",
       "views": 41702
     },
@@ -321,6 +337,10 @@
     {
       "period": "2026-07",
       "views": 30971
+    },
+    {
+      "period": "2026-12",
+      "views": 21992
     }
   ],
   "yearly": [
@@ -330,15 +350,15 @@
     },
     {
       "period": "2016",
-      "views": 2927725
+      "views": 2944626
     },
     {
       "period": "2017",
-      "views": 2355123
+      "views": 2365669
     },
     {
       "period": "2018",
-      "views": 382251
+      "views": 393148
     },
     {
       "period": "2019",
@@ -346,7 +366,7 @@
     },
     {
       "period": "2020",
-      "views": 29286
+      "views": 45281
     },
     {
       "period": "2021",
@@ -354,23 +374,23 @@
     },
     {
       "period": "2022",
-      "views": 437676
+      "views": 461570
     },
     {
       "period": "2023",
-      "views": 285449
+      "views": 314308
     },
     {
       "period": "2024",
-      "views": 455501
+      "views": 482356
     },
     {
       "period": "2025",
-      "views": 38924
+      "views": 67647
     },
     {
       "period": "2026",
-      "views": 364884
+      "views": 386876
     }
   ]
 }

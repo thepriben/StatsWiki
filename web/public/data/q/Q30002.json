@@ -1,0 +1,60 @@
+{
+  "qid": "Q30002",
+  "label": "Chengdu",
+  "title": "Chengdu,_China",
+  "description": "capital of Sichuan Province, China",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%E9%9B%AA%E5%B1%B1%E4%B8%8B%E7%9A%84%E6%88%90%E9%83%BD%E5%B8%82%E5%A4%A9%E9%99%85%E7%BA%BF_Chengdu_skyline_with_snow_capped_mountains.jpg?width=64",
+  "total": 75869,
+  "monthly": [
+    {
+      "period": "2016-12",
+      "views": 15595
+    },
+    {
+      "period": "2019-12",
+      "views": 12534
+    },
+    {
+      "period": "2020-12",
+      "views": 13933
+    },
+    {
+      "period": "2024-12",
+      "views": 11105
+    },
+    {
+      "period": "2025-12",
+      "views": 12802
+    },
+    {
+      "period": "2026-12",
+      "views": 9900
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2016",
+      "views": 15595
+    },
+    {
+      "period": "2019",
+      "views": 12534
+    },
+    {
+      "period": "2020",
+      "views": 13933
+    },
+    {
+      "period": "2024",
+      "views": 11105
+    },
+    {
+      "period": "2025",
+      "views": 12802
+    },
+    {
+      "period": "2026",
+      "views": 9900
+    }
+  ]
+}

@@ -4,7 +4,7 @@
   "title": "Robert_Carradine",
   "description": "American actor (1954–2026)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/RobertCarradine1SecondFilm.jpg?width=64",
-  "total": 2297891,
+  "total": 2308543,
   "monthly": [
     {
       "period": "2015-09",
@@ -49,6 +49,10 @@
     {
       "period": "2026-09",
       "views": 11542
+    },
+    {
+      "period": "2026-12",
+      "views": 10652
     }
   ],
   "yearly": [
@@ -66,7 +70,7 @@
     },
     {
       "period": "2026",
-      "views": 2195657
+      "views": 2206309
     }
   ]
 }

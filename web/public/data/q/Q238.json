@@ -4,7 +4,7 @@
   "title": "San_Marino",
   "description": "sovereign state in southern Europe, enclaved within Italy",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/View_of_Mount_Titano_-_San_Marino.jpg?width=64",
-  "total": 2021162,
+  "total": 2032409,
   "monthly": [
     {
       "period": "2015-09",
@@ -209,6 +209,10 @@
     {
       "period": "2026-11",
       "views": 20160
+    },
+    {
+      "period": "2026-12",
+      "views": 11247
     }
   ],
   "yearly": [
@@ -258,7 +262,7 @@
     },
     {
       "period": "2026",
-      "views": 50878
+      "views": 62125
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Seoul",
   "description": "capital and largest city of South Korea",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%EB%8D%95%EC%88%98%EA%B6%81%EC%9D%98_%EA%B0%80%EC%9D%84.jpg?width=64",
-  "total": 1338110,
+  "total": 1429463,
   "monthly": [
     {
       "period": "2016-12",
@@ -43,6 +43,10 @@
       "views": 9282
     },
     {
+      "period": "2020-12",
+      "views": 12987
+    },
+    {
       "period": "2021-07",
       "views": 21258
     },
@@ -67,12 +71,28 @@
       "views": 62814
     },
     {
+      "period": "2023-12",
+      "views": 23272
+    },
+    {
       "period": "2024-03",
       "views": 14288
     },
     {
+      "period": "2024-12",
+      "views": 19776
+    },
+    {
+      "period": "2025-12",
+      "views": 19340
+    },
+    {
       "period": "2026-08",
       "views": 8951
+    },
+    {
+      "period": "2026-12",
+      "views": 15978
     }
   ],
   "yearly": [
@@ -94,7 +114,7 @@
     },
     {
       "period": "2020",
-      "views": 222796
+      "views": 235783
     },
     {
       "period": "2021",
@@ -105,12 +125,20 @@
       "views": 350991
     },
     {
+      "period": "2023",
+      "views": 23272
+    },
+    {
       "period": "2024",
-      "views": 14288
+      "views": 34064
+    },
+    {
+      "period": "2025",
+      "views": 19340
     },
     {
       "period": "2026",
-      "views": 8951
+      "views": 24929
     }
   ]
 }

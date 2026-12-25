@@ -1,0 +1,52 @@
+{
+  "qid": "Q3692",
+  "label": "Riyadh",
+  "title": "Riyadh,_Saudi_Arabia",
+  "description": "capital and largest city of Saudi Arabia",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Riyadh_Skyline.jpg?width=64",
+  "total": 61623,
+  "monthly": [
+    {
+      "period": "2016-12",
+      "views": 13231
+    },
+    {
+      "period": "2019-12",
+      "views": 12211
+    },
+    {
+      "period": "2020-12",
+      "views": 13973
+    },
+    {
+      "period": "2025-12",
+      "views": 12728
+    },
+    {
+      "period": "2026-12",
+      "views": 9480
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2016",
+      "views": 13231
+    },
+    {
+      "period": "2019",
+      "views": 12211
+    },
+    {
+      "period": "2020",
+      "views": 13973
+    },
+    {
+      "period": "2025",
+      "views": 12728
+    },
+    {
+      "period": "2026",
+      "views": 9480
+    }
+  ]
+}

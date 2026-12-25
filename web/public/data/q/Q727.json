@@ -1,0 +1,44 @@
+{
+  "qid": "Q727",
+  "label": "Amsterdam",
+  "title": "Amsterdam,_Netherlands",
+  "description": "capital and most populous city of the Netherlands",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Amsterdam_Photo_2020_Copernicus_Sentinel-2.jpg?width=64",
+  "total": 49913,
+  "monthly": [
+    {
+      "period": "2020-12",
+      "views": 13738
+    },
+    {
+      "period": "2024-12",
+      "views": 12132
+    },
+    {
+      "period": "2025-12",
+      "views": 13912
+    },
+    {
+      "period": "2026-12",
+      "views": 10131
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2020",
+      "views": 13738
+    },
+    {
+      "period": "2024",
+      "views": 12132
+    },
+    {
+      "period": "2025",
+      "views": 13912
+    },
+    {
+      "period": "2026",
+      "views": 10131
+    }
+  ]
+}

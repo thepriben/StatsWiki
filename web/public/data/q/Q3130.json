@@ -1,0 +1,84 @@
+{
+  "qid": "Q3130",
+  "label": "Sydney",
+  "title": "Sydney,_Australia",
+  "description": "capital city of New South Wales, Australia",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/00_3178_Sydney%2C_Australia.jpg?width=64",
+  "total": 172135,
+  "monthly": [
+    {
+      "period": "2016-12",
+      "views": 47654
+    },
+    {
+      "period": "2018-12",
+      "views": 14009
+    },
+    {
+      "period": "2019-12",
+      "views": 13751
+    },
+    {
+      "period": "2020-12",
+      "views": 18137
+    },
+    {
+      "period": "2022-12",
+      "views": 14961
+    },
+    {
+      "period": "2023-12",
+      "views": 17233
+    },
+    {
+      "period": "2024-12",
+      "views": 16254
+    },
+    {
+      "period": "2025-12",
+      "views": 16562
+    },
+    {
+      "period": "2026-12",
+      "views": 13574
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2016",
+      "views": 47654
+    },
+    {
+      "period": "2018",
+      "views": 14009
+    },
+    {
+      "period": "2019",
+      "views": 13751
+    },
+    {
+      "period": "2020",
+      "views": 18137
+    },
+    {
+      "period": "2022",
+      "views": 14961
+    },
+    {
+      "period": "2023",
+      "views": 17233
+    },
+    {
+      "period": "2024",
+      "views": 16254
+    },
+    {
+      "period": "2025",
+      "views": 16562
+    },
+    {
+      "period": "2026",
+      "views": 13574
+    }
+  ]
+}

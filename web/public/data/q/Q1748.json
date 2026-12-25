@@ -1,0 +1,84 @@
+{
+  "qid": "Q1748",
+  "label": "Copenhagen",
+  "title": "Copenhagen,_Denmark",
+  "description": "capital and largest city of Denmark",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Copenhagen_-_view_from_Christiansborg_castle.jpg?width=64",
+  "total": 134018,
+  "monthly": [
+    {
+      "period": "2016-12",
+      "views": 14259
+    },
+    {
+      "period": "2018-12",
+      "views": 11311
+    },
+    {
+      "period": "2019-12",
+      "views": 12292
+    },
+    {
+      "period": "2020-12",
+      "views": 19232
+    },
+    {
+      "period": "2022-12",
+      "views": 12691
+    },
+    {
+      "period": "2023-12",
+      "views": 16201
+    },
+    {
+      "period": "2024-12",
+      "views": 16191
+    },
+    {
+      "period": "2025-12",
+      "views": 18372
+    },
+    {
+      "period": "2026-12",
+      "views": 13469
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2016",
+      "views": 14259
+    },
+    {
+      "period": "2018",
+      "views": 11311
+    },
+    {
+      "period": "2019",
+      "views": 12292
+    },
+    {
+      "period": "2020",
+      "views": 19232
+    },
+    {
+      "period": "2022",
+      "views": 12691
+    },
+    {
+      "period": "2023",
+      "views": 16201
+    },
+    {
+      "period": "2024",
+      "views": 16191
+    },
+    {
+      "period": "2025",
+      "views": 18372
+    },
+    {
+      "period": "2026",
+      "views": 13469
+    }
+  ]
+}

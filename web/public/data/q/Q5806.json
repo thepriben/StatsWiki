@@ -4,7 +4,7 @@
   "title": "Mecca",
   "description": "Saudi Arabian city and capital of the Makkah province",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Makkah_Montage.jpg?width=64",
-  "total": 580716,
+  "total": 783439,
   "monthly": [
     {
       "period": "2015-07",
@@ -19,6 +19,10 @@
       "views": 13245
     },
     {
+      "period": "2016-12",
+      "views": 22576
+    },
+    {
       "period": "2017-03",
       "views": 26365
     },
@@ -27,16 +31,44 @@
       "views": 13517
     },
     {
+      "period": "2017-12",
+      "views": 14719
+    },
+    {
+      "period": "2018-12",
+      "views": 17232
+    },
+    {
       "period": "2019-03",
       "views": 14718
+    },
+    {
+      "period": "2019-12",
+      "views": 19078
+    },
+    {
+      "period": "2020-12",
+      "views": 25283
+    },
+    {
+      "period": "2022-12",
+      "views": 16405
     },
     {
       "period": "2023-06",
       "views": 10571
     },
     {
+      "period": "2023-12",
+      "views": 22749
+    },
+    {
       "period": "2024-06",
       "views": 80374
+    },
+    {
+      "period": "2024-12",
+      "views": 21150
     },
     {
       "period": "2025-03",
@@ -47,12 +79,20 @@
       "views": 10485
     },
     {
+      "period": "2025-12",
+      "views": 24951
+    },
+    {
       "period": "2026-02",
       "views": 10792
     },
     {
       "period": "2026-09",
       "views": 13526
+    },
+    {
+      "period": "2026-12",
+      "views": 18580
     }
   ],
   "yearly": [
@@ -62,31 +102,43 @@
     },
     {
       "period": "2016",
-      "views": 13245
+      "views": 35821
     },
     {
       "period": "2017",
-      "views": 39882
+      "views": 54601
+    },
+    {
+      "period": "2018",
+      "views": 17232
     },
     {
       "period": "2019",
-      "views": 14718
+      "views": 33796
+    },
+    {
+      "period": "2020",
+      "views": 25283
+    },
+    {
+      "period": "2022",
+      "views": 16405
     },
     {
       "period": "2023",
-      "views": 10571
+      "views": 33320
     },
     {
       "period": "2024",
-      "views": 80374
+      "views": 101524
     },
     {
       "period": "2025",
-      "views": 25632
+      "views": 50583
     },
     {
       "period": "2026",
-      "views": 24318
+      "views": 42898
     }
   ]
 }

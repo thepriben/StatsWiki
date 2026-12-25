@@ -1,0 +1,92 @@
+{
+  "qid": "Q3624",
+  "label": "Addis Ababa",
+  "title": "Addis_Ababa,_Ethiopia",
+  "description": "capital city of Ethiopia",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/AddisView.jpg?width=64",
+  "total": 195465,
+  "monthly": [
+    {
+      "period": "2016-12",
+      "views": 23423
+    },
+    {
+      "period": "2017-12",
+      "views": 14963
+    },
+    {
+      "period": "2018-12",
+      "views": 17602
+    },
+    {
+      "period": "2019-12",
+      "views": 21460
+    },
+    {
+      "period": "2020-12",
+      "views": 26112
+    },
+    {
+      "period": "2022-12",
+      "views": 15602
+    },
+    {
+      "period": "2023-12",
+      "views": 20137
+    },
+    {
+      "period": "2024-12",
+      "views": 18948
+    },
+    {
+      "period": "2025-12",
+      "views": 21294
+    },
+    {
+      "period": "2026-12",
+      "views": 15924
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2016",
+      "views": 23423
+    },
+    {
+      "period": "2017",
+      "views": 14963
+    },
+    {
+      "period": "2018",
+      "views": 17602
+    },
+    {
+      "period": "2019",
+      "views": 21460
+    },
+    {
+      "period": "2020",
+      "views": 26112
+    },
+    {
+      "period": "2022",
+      "views": 15602
+    },
+    {
+      "period": "2023",
+      "views": 20137
+    },
+    {
+      "period": "2024",
+      "views": 18948
+    },
+    {
+      "period": "2025",
+      "views": 21294
+    },
+    {
+      "period": "2026",
+      "views": 15924
+    }
+  ]
+}

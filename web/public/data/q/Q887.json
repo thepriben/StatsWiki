@@ -1,0 +1,84 @@
+{
+  "qid": "Q887",
+  "label": "Yekaterinburg",
+  "title": "Yekaterinburg",
+  "description": "forth-largest city in Russia, administrative center of Ural Federal District",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Views_of_Yekaterinburg_from_Vysotsky_viewpoint_-_12.jpg?width=64",
+  "total": 204121,
+  "monthly": [
+    {
+      "period": "2017-12",
+      "views": 9273
+    },
+    {
+      "period": "2018-06",
+      "views": 62942
+    },
+    {
+      "period": "2019-12",
+      "views": 20212
+    },
+    {
+      "period": "2020-12",
+      "views": 23588
+    },
+    {
+      "period": "2022-12",
+      "views": 14739
+    },
+    {
+      "period": "2023-12",
+      "views": 18906
+    },
+    {
+      "period": "2024-12",
+      "views": 18429
+    },
+    {
+      "period": "2025-12",
+      "views": 20278
+    },
+    {
+      "period": "2026-12",
+      "views": 15754
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2017",
+      "views": 9273
+    },
+    {
+      "period": "2018",
+      "views": 62942
+    },
+    {
+      "period": "2019",
+      "views": 20212
+    },
+    {
+      "period": "2020",
+      "views": 23588
+    },
+    {
+      "period": "2022",
+      "views": 14739
+    },
+    {
+      "period": "2023",
+      "views": 18906
+    },
+    {
+      "period": "2024",
+      "views": 18429
+    },
+    {
+      "period": "2025",
+      "views": 20278
+    },
+    {
+      "period": "2026",
+      "views": 15754
+    }
+  ]
+}

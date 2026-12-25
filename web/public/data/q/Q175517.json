@@ -4,7 +4,7 @@
   "title": "Norilsk",
   "description": "city in Russia",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Norilsk_2019.jpg?width=64",
-  "total": 338969,
+  "total": 357768,
   "monthly": [
     {
       "period": "2016-02",
@@ -65,6 +65,10 @@
     {
       "period": "2026-11",
       "views": 24717
+    },
+    {
+      "period": "2026-12",
+      "views": 18799
     }
   ],
   "yearly": [
@@ -110,7 +114,7 @@
     },
     {
       "period": "2026",
-      "views": 24717
+      "views": 43516
     }
   ]
 }

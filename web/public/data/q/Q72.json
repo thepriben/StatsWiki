@@ -1,0 +1,76 @@
+{
+  "qid": "Q72",
+  "label": "Zurich",
+  "title": "Zurich,_Switzerland",
+  "description": "most populous city in Switzerland and capital of the canton of Zurich",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Zuerich_Fraumuenster_St_Peter.jpg?width=64",
+  "total": 112589,
+  "monthly": [
+    {
+      "period": "2016-12",
+      "views": 15887
+    },
+    {
+      "period": "2018-12",
+      "views": 12056
+    },
+    {
+      "period": "2019-12",
+      "views": 12788
+    },
+    {
+      "period": "2020-12",
+      "views": 14674
+    },
+    {
+      "period": "2023-12",
+      "views": 14482
+    },
+    {
+      "period": "2024-12",
+      "views": 14545
+    },
+    {
+      "period": "2025-12",
+      "views": 16631
+    },
+    {
+      "period": "2026-12",
+      "views": 11526
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2016",
+      "views": 15887
+    },
+    {
+      "period": "2018",
+      "views": 12056
+    },
+    {
+      "period": "2019",
+      "views": 12788
+    },
+    {
+      "period": "2020",
+      "views": 14674
+    },
+    {
+      "period": "2023",
+      "views": 14482
+    },
+    {
+      "period": "2024",
+      "views": 14545
+    },
+    {
+      "period": "2025",
+      "views": 16631
+    },
+    {
+      "period": "2026",
+      "views": 11526
+    }
+  ]
+}

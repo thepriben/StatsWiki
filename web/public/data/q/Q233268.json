@@ -4,7 +4,7 @@
   "title": "Mutya_Buena",
   "description": "English singer and songwriter",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Pride_Amsterdam_2019_Mutya_Buena_01.jpg?width=64",
-  "total": 279358,
+  "total": 295430,
   "monthly": [
     {
       "period": "2016-05",
@@ -49,6 +49,10 @@
     {
       "period": "2026-10",
       "views": 12062
+    },
+    {
+      "period": "2026-12",
+      "views": 16072
     }
   ],
   "yearly": [
@@ -78,7 +82,7 @@
     },
     {
       "period": "2026",
-      "views": 12062
+      "views": 28134
     }
   ]
 }

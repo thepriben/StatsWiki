@@ -1,0 +1,76 @@
+{
+  "qid": "Q1010",
+  "label": "Maribor",
+  "title": "Maribor,_Slovenia",
+  "description": "city in Slovenia",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/19-03-03-Maribor-RalfR-DJI_0444.jpg?width=64",
+  "total": 111666,
+  "monthly": [
+    {
+      "period": "2016-12",
+      "views": 11591
+    },
+    {
+      "period": "2019-12",
+      "views": 11756
+    },
+    {
+      "period": "2020-12",
+      "views": 17289
+    },
+    {
+      "period": "2022-12",
+      "views": 11441
+    },
+    {
+      "period": "2023-12",
+      "views": 14914
+    },
+    {
+      "period": "2024-12",
+      "views": 15325
+    },
+    {
+      "period": "2025-12",
+      "views": 16834
+    },
+    {
+      "period": "2026-12",
+      "views": 12516
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2016",
+      "views": 11591
+    },
+    {
+      "period": "2019",
+      "views": 11756
+    },
+    {
+      "period": "2020",
+      "views": 17289
+    },
+    {
+      "period": "2022",
+      "views": 11441
+    },
+    {
+      "period": "2023",
+      "views": 14914
+    },
+    {
+      "period": "2024",
+      "views": 15325
+    },
+    {
+      "period": "2025",
+      "views": 16834
+    },
+    {
+      "period": "2026",
+      "views": 12516
+    }
+  ]
+}

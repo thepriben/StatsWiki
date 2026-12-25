@@ -4,7 +4,7 @@
   "title": "Marcus_Mumford",
   "description": "British musician (born 1987)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Marcus_Mumford%2C_Pryzm%2C_Kingston_%2852538815849%29.jpg?width=64",
-  "total": 945779,
+  "total": 957995,
   "monthly": [
     {
       "period": "2015-10",
@@ -113,6 +113,10 @@
     {
       "period": "2026-10",
       "views": 43978
+    },
+    {
+      "period": "2026-12",
+      "views": 12216
     }
   ],
   "yearly": [
@@ -150,7 +154,7 @@
     },
     {
       "period": "2026",
-      "views": 200786
+      "views": 213002
     }
   ]
 }

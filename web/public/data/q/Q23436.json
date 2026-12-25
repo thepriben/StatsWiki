@@ -1,0 +1,92 @@
+{
+  "qid": "Q23436",
+  "label": "Edinburgh",
+  "title": "Edinburgh,_Scotland",
+  "description": "capital city of Scotland, United Kingdom",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Edinburgh_cityscapes_-_aerial_-_2025-04-19_20.jpg?width=64",
+  "total": 213735,
+  "monthly": [
+    {
+      "period": "2016-12",
+      "views": 33466
+    },
+    {
+      "period": "2017-12",
+      "views": 21671
+    },
+    {
+      "period": "2018-12",
+      "views": 27494
+    },
+    {
+      "period": "2019-12",
+      "views": 26278
+    },
+    {
+      "period": "2020-12",
+      "views": 18821
+    },
+    {
+      "period": "2022-12",
+      "views": 14560
+    },
+    {
+      "period": "2023-12",
+      "views": 17693
+    },
+    {
+      "period": "2024-12",
+      "views": 17618
+    },
+    {
+      "period": "2025-12",
+      "views": 21522
+    },
+    {
+      "period": "2026-12",
+      "views": 14612
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2016",
+      "views": 33466
+    },
+    {
+      "period": "2017",
+      "views": 21671
+    },
+    {
+      "period": "2018",
+      "views": 27494
+    },
+    {
+      "period": "2019",
+      "views": 26278
+    },
+    {
+      "period": "2020",
+      "views": 18821
+    },
+    {
+      "period": "2022",
+      "views": 14560
+    },
+    {
+      "period": "2023",
+      "views": 17693
+    },
+    {
+      "period": "2024",
+      "views": 17618
+    },
+    {
+      "period": "2025",
+      "views": 21522
+    },
+    {
+      "period": "2026",
+      "views": 14612
+    }
+  ]
+}

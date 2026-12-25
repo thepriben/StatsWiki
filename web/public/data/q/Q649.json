@@ -1,0 +1,92 @@
+{
+  "qid": "Q649",
+  "label": "Moscow",
+  "title": "Moscow,_Russia",
+  "description": "capital and most populous city of Russia",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Saint_Basil%27s_Cathedral_and_the_Red_Square.jpg?width=64",
+  "total": 432967,
+  "monthly": [
+    {
+      "period": "2016-12",
+      "views": 92573
+    },
+    {
+      "period": "2017-12",
+      "views": 61913
+    },
+    {
+      "period": "2018-12",
+      "views": 45080
+    },
+    {
+      "period": "2019-12",
+      "views": 43860
+    },
+    {
+      "period": "2020-12",
+      "views": 53460
+    },
+    {
+      "period": "2022-12",
+      "views": 40731
+    },
+    {
+      "period": "2023-12",
+      "views": 23949
+    },
+    {
+      "period": "2024-12",
+      "views": 24302
+    },
+    {
+      "period": "2025-12",
+      "views": 27307
+    },
+    {
+      "period": "2026-12",
+      "views": 19792
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2016",
+      "views": 92573
+    },
+    {
+      "period": "2017",
+      "views": 61913
+    },
+    {
+      "period": "2018",
+      "views": 45080
+    },
+    {
+      "period": "2019",
+      "views": 43860
+    },
+    {
+      "period": "2020",
+      "views": 53460
+    },
+    {
+      "period": "2022",
+      "views": 40731
+    },
+    {
+      "period": "2023",
+      "views": 23949
+    },
+    {
+      "period": "2024",
+      "views": 24302
+    },
+    {
+      "period": "2025",
+      "views": 27307
+    },
+    {
+      "period": "2026",
+      "views": 19792
+    }
+  ]
+}

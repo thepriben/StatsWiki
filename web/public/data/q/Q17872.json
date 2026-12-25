@@ -1,0 +1,84 @@
+{
+  "qid": "Q17872",
+  "label": "Alice Springs",
+  "title": "Alice_Springs,_Australia",
+  "description": "city in the Northern Territory, Australia",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Alice_Springs_ridge.jpeg?width=64",
+  "total": 159526,
+  "monthly": [
+    {
+      "period": "2016-12",
+      "views": 24405
+    },
+    {
+      "period": "2018-12",
+      "views": 12837
+    },
+    {
+      "period": "2019-12",
+      "views": 16730
+    },
+    {
+      "period": "2020-12",
+      "views": 19944
+    },
+    {
+      "period": "2022-12",
+      "views": 15879
+    },
+    {
+      "period": "2023-12",
+      "views": 17816
+    },
+    {
+      "period": "2024-12",
+      "views": 17428
+    },
+    {
+      "period": "2025-12",
+      "views": 19176
+    },
+    {
+      "period": "2026-12",
+      "views": 15311
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2016",
+      "views": 24405
+    },
+    {
+      "period": "2018",
+      "views": 12837
+    },
+    {
+      "period": "2019",
+      "views": 16730
+    },
+    {
+      "period": "2020",
+      "views": 19944
+    },
+    {
+      "period": "2022",
+      "views": 15879
+    },
+    {
+      "period": "2023",
+      "views": 17816
+    },
+    {
+      "period": "2024",
+      "views": 17428
+    },
+    {
+      "period": "2025",
+      "views": 19176
+    },
+    {
+      "period": "2026",
+      "views": 15311
+    }
+  ]
+}

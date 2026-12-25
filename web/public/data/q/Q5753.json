@@ -4,33 +4,89 @@
   "title": "Samarkand",
   "description": "city in southeastern Uzbekistan",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Sherdor_madrasah_3.jpg?width=64",
-  "total": 60317,
+  "total": 163379,
   "monthly": [
     {
       "period": "2016-09",
       "views": 9023
     },
     {
+      "period": "2016-12",
+      "views": 15896
+    },
+    {
+      "period": "2017-12",
+      "views": 11544
+    },
+    {
+      "period": "2018-12",
+      "views": 11316
+    },
+    {
+      "period": "2019-12",
+      "views": 13139
+    },
+    {
+      "period": "2020-12",
+      "views": 14498
+    },
+    {
       "period": "2022-09",
       "views": 42389
     },
     {
+      "period": "2024-12",
+      "views": 11718
+    },
+    {
+      "period": "2025-12",
+      "views": 14028
+    },
+    {
       "period": "2026-08",
       "views": 8905
+    },
+    {
+      "period": "2026-12",
+      "views": 10923
     }
   ],
   "yearly": [
     {
       "period": "2016",
-      "views": 9023
+      "views": 24919
+    },
+    {
+      "period": "2017",
+      "views": 11544
+    },
+    {
+      "period": "2018",
+      "views": 11316
+    },
+    {
+      "period": "2019",
+      "views": 13139
+    },
+    {
+      "period": "2020",
+      "views": 14498
     },
     {
       "period": "2022",
       "views": 42389
     },
     {
+      "period": "2024",
+      "views": 11718
+    },
+    {
+      "period": "2025",
+      "views": 14028
+    },
+    {
       "period": "2026",
-      "views": 8905
+      "views": 19828
     }
   ]
 }

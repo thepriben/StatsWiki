@@ -1,0 +1,112 @@
+{
+  "qid": "Q1022208",
+  "label": "NORAD Tracks Santa",
+  "title": "NORAD_Tracks_Santa",
+  "description": "annual program around Christmas",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/NORAD_-_Canada_-_Santa_Radar_Tracking.jpg?width=64",
+  "total": 807691,
+  "monthly": [
+    {
+      "period": "2015-12",
+      "views": 107759
+    },
+    {
+      "period": "2016-12",
+      "views": 48839
+    },
+    {
+      "period": "2017-12",
+      "views": 81166
+    },
+    {
+      "period": "2018-12",
+      "views": 76931
+    },
+    {
+      "period": "2019-12",
+      "views": 94037
+    },
+    {
+      "period": "2020-12",
+      "views": 53354
+    },
+    {
+      "period": "2021-12",
+      "views": 21183
+    },
+    {
+      "period": "2022-12",
+      "views": 50994
+    },
+    {
+      "period": "2023-12",
+      "views": 57549
+    },
+    {
+      "period": "2024-11",
+      "views": 43678
+    },
+    {
+      "period": "2024-12",
+      "views": 77694
+    },
+    {
+      "period": "2025-12",
+      "views": 73846
+    },
+    {
+      "period": "2026-12",
+      "views": 20661
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2015",
+      "views": 107759
+    },
+    {
+      "period": "2016",
+      "views": 48839
+    },
+    {
+      "period": "2017",
+      "views": 81166
+    },
+    {
+      "period": "2018",
+      "views": 76931
+    },
+    {
+      "period": "2019",
+      "views": 94037
+    },
+    {
+      "period": "2020",
+      "views": 53354
+    },
+    {
+      "period": "2021",
+      "views": 21183
+    },
+    {
+      "period": "2022",
+      "views": 50994
+    },
+    {
+      "period": "2023",
+      "views": 57549
+    },
+    {
+      "period": "2024",
+      "views": 121372
+    },
+    {
+      "period": "2025",
+      "views": 73846
+    },
+    {
+      "period": "2026",
+      "views": 20661
+    }
+  ]
+}

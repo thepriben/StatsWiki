@@ -1,0 +1,52 @@
+{
+  "qid": "Q3703",
+  "label": "Bamako",
+  "title": "Bamako,_Mali",
+  "description": "capital of Mali",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Bamako_ACI_2000_Aeriel.jpg?width=64",
+  "total": 61870,
+  "monthly": [
+    {
+      "period": "2020-12",
+      "views": 12897
+    },
+    {
+      "period": "2023-12",
+      "views": 12858
+    },
+    {
+      "period": "2024-12",
+      "views": 12242
+    },
+    {
+      "period": "2025-12",
+      "views": 14128
+    },
+    {
+      "period": "2026-12",
+      "views": 9745
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2020",
+      "views": 12897
+    },
+    {
+      "period": "2023",
+      "views": 12858
+    },
+    {
+      "period": "2024",
+      "views": 12242
+    },
+    {
+      "period": "2025",
+      "views": 14128
+    },
+    {
+      "period": "2026",
+      "views": 9745
+    }
+  ]
+}
