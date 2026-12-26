@@ -4,7 +4,7 @@
   "title": "New_York_City",
   "description": "most populous city in the United States",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/NYC_Downtown_Manhattan_Skyline_seen_from_Paulus_Hook_2019-12-20_IMG_7347_FRD_%28cropped%29.jpg?width=64",
-  "total": 66880420,
+  "total": 67602376,
   "monthly": [
     {
       "period": "2015-07",
@@ -76,7 +76,7 @@
     },
     {
       "period": "2016-12",
-      "views": 456429
+      "views": 493574
     },
     {
       "period": "2017-01",
@@ -124,7 +124,7 @@
     },
     {
       "period": "2017-12",
-      "views": 477101
+      "views": 522603
     },
     {
       "period": "2018-01",
@@ -172,7 +172,7 @@
     },
     {
       "period": "2018-12",
-      "views": 460284
+      "views": 516410
     },
     {
       "period": "2019-01",
@@ -220,7 +220,7 @@
     },
     {
       "period": "2019-12",
-      "views": 515466
+      "views": 569809
     },
     {
       "period": "2020-01",
@@ -268,7 +268,7 @@
     },
     {
       "period": "2020-12",
-      "views": 547772
+      "views": 630711
     },
     {
       "period": "2021-01",
@@ -316,7 +316,7 @@
     },
     {
       "period": "2021-12",
-      "views": 571336
+      "views": 642663
     },
     {
       "period": "2022-01",
@@ -364,7 +364,7 @@
     },
     {
       "period": "2022-12",
-      "views": 540976
+      "views": 608437
     },
     {
       "period": "2023-01",
@@ -412,7 +412,7 @@
     },
     {
       "period": "2023-12",
-      "views": 467317
+      "views": 553666
     },
     {
       "period": "2024-01",
@@ -460,7 +460,7 @@
     },
     {
       "period": "2024-12",
-      "views": 421768
+      "views": 505725
     },
     {
       "period": "2025-01",
@@ -508,7 +508,7 @@
     },
     {
       "period": "2025-12",
-      "views": 426809
+      "views": 495458
     },
     {
       "period": "2026-01",
@@ -556,7 +556,7 @@
     },
     {
       "period": "2026-12",
-      "views": 231927
+      "views": 300085
     }
   ],
   "yearly": [
@@ -566,47 +566,47 @@
     },
     {
       "period": "2016",
-      "views": 5653816
+      "views": 5690961
     },
     {
       "period": "2017",
-      "views": 5806941
+      "views": 5852443
     },
     {
       "period": "2018",
-      "views": 5546220
+      "views": 5602346
     },
     {
       "period": "2019",
-      "views": 5492370
+      "views": 5546713
     },
     {
       "period": "2020",
-      "views": 6577205
+      "views": 6660144
     },
     {
       "period": "2021",
-      "views": 6326403
+      "views": 6397730
     },
     {
       "period": "2022",
-      "views": 6875344
+      "views": 6942805
     },
     {
       "period": "2023",
-      "views": 6489066
+      "views": 6575415
     },
     {
       "period": "2024",
-      "views": 5607129
+      "views": 5691086
     },
     {
       "period": "2025",
-      "views": 5383974
+      "views": 5452623
     },
     {
       "period": "2026",
-      "views": 4290146
+      "views": 4358304
     }
   ]
 }

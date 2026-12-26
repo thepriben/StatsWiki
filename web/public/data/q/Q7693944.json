@@ -4,7 +4,7 @@
   "title": "Tedde_Moore",
   "description": "Canadian actress",
   "image": "",
-  "total": 171454,
+  "total": 184436,
   "monthly": [
     {
       "period": "2015-12",
@@ -45,6 +45,10 @@
     {
       "period": "2026-08",
       "views": 25171
+    },
+    {
+      "period": "2026-12",
+      "views": 12982
     }
   ],
   "yearly": [
@@ -86,7 +90,7 @@
     },
     {
       "period": "2026",
-      "views": 25171
+      "views": 38153
     }
   ]
 }

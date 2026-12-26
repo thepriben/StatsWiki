@@ -1,0 +1,76 @@
+{
+  "qid": "Q1019496",
+  "label": "Moose Jaw",
+  "title": "Moose_Jaw",
+  "description": "city in Saskatchewan, Canada",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/City_Hall_Moose_Jaw.jpg?width=64",
+  "total": 117094,
+  "monthly": [
+    {
+      "period": "2019-12",
+      "views": 13803
+    },
+    {
+      "period": "2020-12",
+      "views": 15447
+    },
+    {
+      "period": "2021-12",
+      "views": 12411
+    },
+    {
+      "period": "2022-12",
+      "views": 13103
+    },
+    {
+      "period": "2023-12",
+      "views": 15423
+    },
+    {
+      "period": "2024-12",
+      "views": 16082
+    },
+    {
+      "period": "2025-12",
+      "views": 17105
+    },
+    {
+      "period": "2026-12",
+      "views": 13720
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2019",
+      "views": 13803
+    },
+    {
+      "period": "2020",
+      "views": 15447
+    },
+    {
+      "period": "2021",
+      "views": 12411
+    },
+    {
+      "period": "2022",
+      "views": 13103
+    },
+    {
+      "period": "2023",
+      "views": 15423
+    },
+    {
+      "period": "2024",
+      "views": 16082
+    },
+    {
+      "period": "2025",
+      "views": 17105
+    },
+    {
+      "period": "2026",
+      "views": 13720
+    }
+  ]
+}

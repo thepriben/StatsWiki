@@ -4,7 +4,7 @@
   "title": "Dakhla,_Western_Sahara",
   "description": "city in Western Sahara",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Dakhla%2C_Western_Sahara_%2811%29.jpg?width=64",
-  "total": 197283,
+  "total": 209071,
   "monthly": [
     {
       "period": "2016-12",
@@ -41,6 +41,10 @@
     {
       "period": "2026-07",
       "views": 30957
+    },
+    {
+      "period": "2026-12",
+      "views": 11788
     }
   ],
   "yearly": [
@@ -78,7 +82,7 @@
     },
     {
       "period": "2026",
-      "views": 30957
+      "views": 42745
     }
   ]
 }

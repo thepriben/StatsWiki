@@ -4,17 +4,21 @@
   "title": "Jimmy_(2026_film)",
   "description": "upcoming film directed by Aaron Burns",
   "image": "",
-  "total": 79533,
+  "total": 89652,
   "monthly": [
     {
       "period": "2026-11",
       "views": 79533
+    },
+    {
+      "period": "2026-12",
+      "views": 10119
     }
   ],
   "yearly": [
     {
       "period": "2026",
-      "views": 79533
+      "views": 89652
     }
   ]
 }

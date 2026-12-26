@@ -4,7 +4,7 @@
   "title": "Malia_Baker",
   "description": "Canadian actress",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Malia_Baker_03_%28cropped%29.jpg?width=64",
-  "total": 33360,
+  "total": 44882,
   "monthly": [
     {
       "period": "2024-07",
@@ -13,6 +13,10 @@
     {
       "period": "2026-07",
       "views": 18787
+    },
+    {
+      "period": "2026-12",
+      "views": 11522
     }
   ],
   "yearly": [
@@ -22,7 +26,7 @@
     },
     {
       "period": "2026",
-      "views": 18787
+      "views": 30309
     }
   ]
 }

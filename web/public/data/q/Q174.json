@@ -1,0 +1,100 @@
+{
+  "qid": "Q174",
+  "label": "São Paulo",
+  "title": "São_Paulo,_Brazil",
+  "description": "largest city of Brazil, and capital of the State of São Paulo",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Sao_Paulo_Skyline_in_Brazil.jpg?width=64",
+  "total": 207421,
+  "monthly": [
+    {
+      "period": "2016-12",
+      "views": 19348
+    },
+    {
+      "period": "2017-12",
+      "views": 11623
+    },
+    {
+      "period": "2018-12",
+      "views": 16430
+    },
+    {
+      "period": "2019-12",
+      "views": 18849
+    },
+    {
+      "period": "2020-12",
+      "views": 21594
+    },
+    {
+      "period": "2021-12",
+      "views": 19831
+    },
+    {
+      "period": "2022-12",
+      "views": 16052
+    },
+    {
+      "period": "2023-12",
+      "views": 19742
+    },
+    {
+      "period": "2024-12",
+      "views": 21321
+    },
+    {
+      "period": "2025-12",
+      "views": 23518
+    },
+    {
+      "period": "2026-12",
+      "views": 19113
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2016",
+      "views": 19348
+    },
+    {
+      "period": "2017",
+      "views": 11623
+    },
+    {
+      "period": "2018",
+      "views": 16430
+    },
+    {
+      "period": "2019",
+      "views": 18849
+    },
+    {
+      "period": "2020",
+      "views": 21594
+    },
+    {
+      "period": "2021",
+      "views": 19831
+    },
+    {
+      "period": "2022",
+      "views": 16052
+    },
+    {
+      "period": "2023",
+      "views": 19742
+    },
+    {
+      "period": "2024",
+      "views": 21321
+    },
+    {
+      "period": "2025",
+      "views": 23518
+    },
+    {
+      "period": "2026",
+      "views": 19113
+    }
+  ]
+}

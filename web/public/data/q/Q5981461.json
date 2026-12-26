@@ -4,7 +4,7 @@
   "title": "Ian_Eagle",
   "description": "American sports announcer",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ian_Eagle_in_2021.png?width=64",
-  "total": 83047,
+  "total": 97579,
   "monthly": [
     {
       "period": "2024-12",
@@ -21,6 +21,10 @@
     {
       "period": "2026-11",
       "views": 35184
+    },
+    {
+      "period": "2026-12",
+      "views": 14532
     }
   ],
   "yearly": [
@@ -34,7 +38,7 @@
     },
     {
       "period": "2026",
-      "views": 44048
+      "views": 58580
     }
   ]
 }

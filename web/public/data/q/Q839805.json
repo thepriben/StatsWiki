@@ -1,0 +1,80 @@
+{
+  "qid": "Q839805",
+  "label": "Myrtle Beach",
+  "title": "Myrtle_Beach,_South_Carolina",
+  "description": "coastal city in Horry County, South Carolina, United States",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Myrtle_Beach_ferris_wheel.jpg?width=64",
+  "total": 289119,
+  "monthly": [
+    {
+      "period": "2019-12",
+      "views": 30421
+    },
+    {
+      "period": "2020-12",
+      "views": 37528
+    },
+    {
+      "period": "2021-12",
+      "views": 31729
+    },
+    {
+      "period": "2022-12",
+      "views": 27741
+    },
+    {
+      "period": "2023-12",
+      "views": 33187
+    },
+    {
+      "period": "2024-12",
+      "views": 34692
+    },
+    {
+      "period": "2025-03",
+      "views": 27934
+    },
+    {
+      "period": "2025-12",
+      "views": 38350
+    },
+    {
+      "period": "2026-12",
+      "views": 27537
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2019",
+      "views": 30421
+    },
+    {
+      "period": "2020",
+      "views": 37528
+    },
+    {
+      "period": "2021",
+      "views": 31729
+    },
+    {
+      "period": "2022",
+      "views": 27741
+    },
+    {
+      "period": "2023",
+      "views": 33187
+    },
+    {
+      "period": "2024",
+      "views": 34692
+    },
+    {
+      "period": "2025",
+      "views": 66284
+    },
+    {
+      "period": "2026",
+      "views": 27537
+    }
+  ]
+}

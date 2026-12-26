@@ -4,7 +4,7 @@
   "title": "Lucas_Bravo",
   "description": "French actor and model",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Lucas_Bravo.png?width=64",
-  "total": 917874,
+  "total": 934091,
   "monthly": [
     {
       "period": "2021-12",
@@ -41,6 +41,10 @@
     {
       "period": "2026-09",
       "views": 115767
+    },
+    {
+      "period": "2026-12",
+      "views": 16217
     }
   ],
   "yearly": [
@@ -66,7 +70,7 @@
     },
     {
       "period": "2026",
-      "views": 115767
+      "views": 131984
     }
   ]
 }

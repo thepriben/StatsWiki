@@ -1,0 +1,100 @@
+{
+  "qid": "Q1333903",
+  "label": "Palmer Station",
+  "title": "Palmer_Station",
+  "description": "USA polar research station on the Anvers Island",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Palmer_Station_Antarctica_seaside.jpg?width=64",
+  "total": 380002,
+  "monthly": [
+    {
+      "period": "2016-12",
+      "views": 37988
+    },
+    {
+      "period": "2017-12",
+      "views": 25951
+    },
+    {
+      "period": "2018-12",
+      "views": 27961
+    },
+    {
+      "period": "2019-12",
+      "views": 31735
+    },
+    {
+      "period": "2020-12",
+      "views": 39448
+    },
+    {
+      "period": "2021-12",
+      "views": 35043
+    },
+    {
+      "period": "2022-12",
+      "views": 30176
+    },
+    {
+      "period": "2023-12",
+      "views": 39132
+    },
+    {
+      "period": "2024-12",
+      "views": 38421
+    },
+    {
+      "period": "2025-12",
+      "views": 41325
+    },
+    {
+      "period": "2026-12",
+      "views": 32822
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2016",
+      "views": 37988
+    },
+    {
+      "period": "2017",
+      "views": 25951
+    },
+    {
+      "period": "2018",
+      "views": 27961
+    },
+    {
+      "period": "2019",
+      "views": 31735
+    },
+    {
+      "period": "2020",
+      "views": 39448
+    },
+    {
+      "period": "2021",
+      "views": 35043
+    },
+    {
+      "period": "2022",
+      "views": 30176
+    },
+    {
+      "period": "2023",
+      "views": 39132
+    },
+    {
+      "period": "2024",
+      "views": 38421
+    },
+    {
+      "period": "2025",
+      "views": 41325
+    },
+    {
+      "period": "2026",
+      "views": 32822
+    }
+  ]
+}

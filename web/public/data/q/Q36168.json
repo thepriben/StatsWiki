@@ -1,0 +1,52 @@
+{
+  "qid": "Q36168",
+  "label": "Bridgetown",
+  "title": "Bridgetown,_Barbados",
+  "description": "capital of Barbados",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Bridgetown_aerial.JPG?width=64",
+  "total": 60929,
+  "monthly": [
+    {
+      "period": "2016-12",
+      "views": 13406
+    },
+    {
+      "period": "2019-12",
+      "views": 11607
+    },
+    {
+      "period": "2020-12",
+      "views": 12582
+    },
+    {
+      "period": "2025-12",
+      "views": 12947
+    },
+    {
+      "period": "2026-12",
+      "views": 10387
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2016",
+      "views": 13406
+    },
+    {
+      "period": "2019",
+      "views": 11607
+    },
+    {
+      "period": "2020",
+      "views": 12582
+    },
+    {
+      "period": "2025",
+      "views": 12947
+    },
+    {
+      "period": "2026",
+      "views": 10387
+    }
+  ]
+}

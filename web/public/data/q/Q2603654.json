@@ -4,7 +4,7 @@
   "title": "Felicity_Kendal",
   "description": "British actress (born 1946)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Felicity_Kendal_on_Thomas_Murphy_Presents.jpg?width=64",
-  "total": 436662,
+  "total": 451706,
   "monthly": [
     {
       "period": "2017-12",
@@ -49,6 +49,10 @@
     {
       "period": "2026-06",
       "views": 67904
+    },
+    {
+      "period": "2026-12",
+      "views": 15044
     }
   ],
   "yearly": [
@@ -78,7 +82,7 @@
     },
     {
       "period": "2026",
-      "views": 82379
+      "views": 97423
     }
   ]
 }

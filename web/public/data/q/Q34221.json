@@ -4,7 +4,7 @@
   "title": "Niagara_Falls",
   "description": "three waterfalls that straddle the international border between Canada and the United States",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Niagara_Falls_USA_Canada_from_Skylon_Tower_on_2002-05-28%2C_full_size.jpg?width=64",
-  "total": 219077,
+  "total": 236267,
   "monthly": [
     {
       "period": "2017-12",
@@ -53,6 +53,10 @@
     {
       "period": "2026-06",
       "views": 13077
+    },
+    {
+      "period": "2026-12",
+      "views": 17190
     }
   ],
   "yearly": [
@@ -94,7 +98,7 @@
     },
     {
       "period": "2026",
-      "views": 13077
+      "views": 30267
     }
   ]
 }

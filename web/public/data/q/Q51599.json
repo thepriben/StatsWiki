@@ -1,0 +1,76 @@
+{
+  "qid": "Q51599",
+  "label": "Punta Arenas",
+  "title": "Punta_Arenas,_Chile",
+  "description": "Chilean city beside the Strait of Magellan",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Punta_Arenas%2C_Cerro_de_la_Cruz_0798.jpg?width=64",
+  "total": 110335,
+  "monthly": [
+    {
+      "period": "2016-12",
+      "views": 13147
+    },
+    {
+      "period": "2019-12",
+      "views": 12236
+    },
+    {
+      "period": "2020-12",
+      "views": 15016
+    },
+    {
+      "period": "2021-12",
+      "views": 14649
+    },
+    {
+      "period": "2023-12",
+      "views": 15246
+    },
+    {
+      "period": "2024-12",
+      "views": 14611
+    },
+    {
+      "period": "2025-12",
+      "views": 14577
+    },
+    {
+      "period": "2026-12",
+      "views": 10853
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2016",
+      "views": 13147
+    },
+    {
+      "period": "2019",
+      "views": 12236
+    },
+    {
+      "period": "2020",
+      "views": 15016
+    },
+    {
+      "period": "2021",
+      "views": 14649
+    },
+    {
+      "period": "2023",
+      "views": 15246
+    },
+    {
+      "period": "2024",
+      "views": 14611
+    },
+    {
+      "period": "2025",
+      "views": 14577
+    },
+    {
+      "period": "2026",
+      "views": 10853
+    }
+  ]
+}

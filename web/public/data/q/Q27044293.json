@@ -4,7 +4,7 @@
   "title": "The_Lion_King_(2019_film)",
   "description": "2019 film directed by Jon Favreau",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Lion-king.png?width=64",
-  "total": 11312838,
+  "total": 11322792,
   "monthly": [
     {
       "period": "2017-08",
@@ -161,6 +161,10 @@
     {
       "period": "2025-03",
       "views": 20265
+    },
+    {
+      "period": "2026-12",
+      "views": 9954
     }
   ],
   "yearly": [
@@ -199,6 +203,10 @@
     {
       "period": "2025",
       "views": 111925
+    },
+    {
+      "period": "2026",
+      "views": 9954
     }
   ]
 }

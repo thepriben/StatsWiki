@@ -1,0 +1,52 @@
+{
+  "qid": "Q2145",
+  "label": "Quebec City",
+  "title": "Quebec_City,_Quebec",
+  "description": "capital city of the province of Quebec, Canada",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Buildings_and_Roads_of_Old_Quebec_City_14.jpg?width=64",
+  "total": 64055,
+  "monthly": [
+    {
+      "period": "2019-12",
+      "views": 11737
+    },
+    {
+      "period": "2020-12",
+      "views": 13695
+    },
+    {
+      "period": "2024-12",
+      "views": 12626
+    },
+    {
+      "period": "2025-12",
+      "views": 14556
+    },
+    {
+      "period": "2026-12",
+      "views": 11441
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2019",
+      "views": 11737
+    },
+    {
+      "period": "2020",
+      "views": 13695
+    },
+    {
+      "period": "2024",
+      "views": 12626
+    },
+    {
+      "period": "2025",
+      "views": 14556
+    },
+    {
+      "period": "2026",
+      "views": 11441
+    }
+  ]
+}

@@ -4,7 +4,7 @@
   "title": "Ann-Margret",
   "description": "actress",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ann_Margret_1968.JPG?width=64",
-  "total": 1733010,
+  "total": 1743812,
   "monthly": [
     {
       "period": "2015-08",
@@ -261,6 +261,10 @@
     {
       "period": "2026-06",
       "views": 11668
+    },
+    {
+      "period": "2026-12",
+      "views": 10802
     }
   ],
   "yearly": [
@@ -310,7 +314,7 @@
     },
     {
       "period": "2026",
-      "views": 69049
+      "views": 79851
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Rupert_Grint",
   "description": "English actor (born 1988)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Rupert_Grint_at_Berlin_Film_Festival_2026%2C_%28P1230675%29_%28cropped%29.jpg?width=64",
-  "total": 1629637,
+  "total": 1640433,
   "monthly": [
     {
       "period": "2015-12",
@@ -133,6 +133,10 @@
     {
       "period": "2026-11",
       "views": 60319
+    },
+    {
+      "period": "2026-12",
+      "views": 10796
     }
   ],
   "yearly": [
@@ -182,7 +186,7 @@
     },
     {
       "period": "2026",
-      "views": 88268
+      "views": 99064
     }
   ]
 }

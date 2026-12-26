@@ -1,0 +1,100 @@
+{
+  "qid": "Q1187041",
+  "label": "State College",
+  "title": "State_College,_Pennsylvania",
+  "description": "borough in Centre County, Pennsylvania, United States",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/State_College%2C_Pennsylvania_aerial_view.jpg?width=64",
+  "total": 637717,
+  "monthly": [
+    {
+      "period": "2016-12",
+      "views": 47990
+    },
+    {
+      "period": "2017-12",
+      "views": 33746
+    },
+    {
+      "period": "2018-12",
+      "views": 44202
+    },
+    {
+      "period": "2019-12",
+      "views": 51948
+    },
+    {
+      "period": "2020-12",
+      "views": 65423
+    },
+    {
+      "period": "2021-12",
+      "views": 60128
+    },
+    {
+      "period": "2022-12",
+      "views": 56247
+    },
+    {
+      "period": "2023-12",
+      "views": 69898
+    },
+    {
+      "period": "2024-12",
+      "views": 71609
+    },
+    {
+      "period": "2025-12",
+      "views": 76594
+    },
+    {
+      "period": "2026-12",
+      "views": 59932
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2016",
+      "views": 47990
+    },
+    {
+      "period": "2017",
+      "views": 33746
+    },
+    {
+      "period": "2018",
+      "views": 44202
+    },
+    {
+      "period": "2019",
+      "views": 51948
+    },
+    {
+      "period": "2020",
+      "views": 65423
+    },
+    {
+      "period": "2021",
+      "views": 60128
+    },
+    {
+      "period": "2022",
+      "views": 56247
+    },
+    {
+      "period": "2023",
+      "views": 69898
+    },
+    {
+      "period": "2024",
+      "views": 71609
+    },
+    {
+      "period": "2025",
+      "views": 76594
+    },
+    {
+      "period": "2026",
+      "views": 59932
+    }
+  ]
+}

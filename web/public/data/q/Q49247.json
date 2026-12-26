@@ -1,0 +1,48 @@
+{
+  "qid": "Q49247",
+  "label": "Anaheim",
+  "title": "Anaheim,_California",
+  "description": "most populous city in Orange County, California, United States",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Anaheimcityhall.jpg?width=64",
+  "total": 74701,
+  "monthly": [
+    {
+      "period": "2021-12",
+      "views": 15691
+    },
+    {
+      "period": "2024-12",
+      "views": 14148
+    },
+    {
+      "period": "2025-12",
+      "views": 14694
+    },
+    {
+      "period": "2026-05",
+      "views": 18144
+    },
+    {
+      "period": "2026-12",
+      "views": 12024
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2021",
+      "views": 15691
+    },
+    {
+      "period": "2024",
+      "views": 14148
+    },
+    {
+      "period": "2025",
+      "views": 14694
+    },
+    {
+      "period": "2026",
+      "views": 30168
+    }
+  ]
+}

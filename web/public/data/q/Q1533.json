@@ -4,11 +4,51 @@
   "title": "Caracas",
   "description": "capital and largest city of Venezuela",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Caracas_desde_el_%C3%A1vila.jpg?width=64",
-  "total": 217284,
+  "total": 405459,
   "monthly": [
+    {
+      "period": "2016-12",
+      "views": 20375
+    },
+    {
+      "period": "2017-12",
+      "views": 11234
+    },
+    {
+      "period": "2018-12",
+      "views": 17540
+    },
+    {
+      "period": "2019-12",
+      "views": 21010
+    },
     {
       "period": "2020-03",
       "views": 11313
+    },
+    {
+      "period": "2020-12",
+      "views": 16836
+    },
+    {
+      "period": "2021-12",
+      "views": 16118
+    },
+    {
+      "period": "2022-12",
+      "views": 13305
+    },
+    {
+      "period": "2023-12",
+      "views": 17080
+    },
+    {
+      "period": "2024-12",
+      "views": 17095
+    },
+    {
+      "period": "2025-12",
+      "views": 21376
     },
     {
       "period": "2026-01",
@@ -17,16 +57,56 @@
     {
       "period": "2026-06",
       "views": 33873
+    },
+    {
+      "period": "2026-12",
+      "views": 16206
     }
   ],
   "yearly": [
     {
+      "period": "2016",
+      "views": 20375
+    },
+    {
+      "period": "2017",
+      "views": 11234
+    },
+    {
+      "period": "2018",
+      "views": 17540
+    },
+    {
+      "period": "2019",
+      "views": 21010
+    },
+    {
       "period": "2020",
-      "views": 11313
+      "views": 28149
+    },
+    {
+      "period": "2021",
+      "views": 16118
+    },
+    {
+      "period": "2022",
+      "views": 13305
+    },
+    {
+      "period": "2023",
+      "views": 17080
+    },
+    {
+      "period": "2024",
+      "views": 17095
+    },
+    {
+      "period": "2025",
+      "views": 21376
     },
     {
       "period": "2026",
-      "views": 205971
+      "views": 222177
     }
   ]
 }

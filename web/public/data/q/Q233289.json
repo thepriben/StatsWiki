@@ -4,7 +4,7 @@
   "title": "Atal_Bihari_Vajpayee",
   "description": "Prime Minister of India (1996, 1988-2004)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Atal_Bihari_Vajpayee_%28crop_2%29.jpg?width=64",
-  "total": 6259984,
+  "total": 6278096,
   "monthly": [
     {
       "period": "2015-07",
@@ -137,6 +137,10 @@
     {
       "period": "2026-08",
       "views": 17730
+    },
+    {
+      "period": "2026-12",
+      "views": 18112
     }
   ],
   "yearly": [
@@ -186,7 +190,7 @@
     },
     {
       "period": "2026",
-      "views": 17730
+      "views": 35842
     }
   ]
 }

@@ -1,0 +1,100 @@
+{
+  "qid": "Q2631643",
+  "label": "Southampton",
+  "title": "Southampton,_New_York",
+  "description": "town in Suffolk County, New York, partly on the South Fork of Long Island, USA",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Southampton_Station.jpg?width=64",
+  "total": 213282,
+  "monthly": [
+    {
+      "period": "2016-12",
+      "views": 18097
+    },
+    {
+      "period": "2017-12",
+      "views": 13138
+    },
+    {
+      "period": "2018-12",
+      "views": 16730
+    },
+    {
+      "period": "2019-12",
+      "views": 18222
+    },
+    {
+      "period": "2020-12",
+      "views": 21618
+    },
+    {
+      "period": "2021-12",
+      "views": 19181
+    },
+    {
+      "period": "2022-12",
+      "views": 18740
+    },
+    {
+      "period": "2023-12",
+      "views": 23496
+    },
+    {
+      "period": "2024-12",
+      "views": 23344
+    },
+    {
+      "period": "2025-12",
+      "views": 22183
+    },
+    {
+      "period": "2026-12",
+      "views": 18533
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2016",
+      "views": 18097
+    },
+    {
+      "period": "2017",
+      "views": 13138
+    },
+    {
+      "period": "2018",
+      "views": 16730
+    },
+    {
+      "period": "2019",
+      "views": 18222
+    },
+    {
+      "period": "2020",
+      "views": 21618
+    },
+    {
+      "period": "2021",
+      "views": 19181
+    },
+    {
+      "period": "2022",
+      "views": 18740
+    },
+    {
+      "period": "2023",
+      "views": 23496
+    },
+    {
+      "period": "2024",
+      "views": 23344
+    },
+    {
+      "period": "2025",
+      "views": 22183
+    },
+    {
+      "period": "2026",
+      "views": 18533
+    }
+  ]
+}

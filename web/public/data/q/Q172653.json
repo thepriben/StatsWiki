@@ -4,7 +4,7 @@
   "title": "Maggie_Smith",
   "description": "British actress (1934–2024)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Maggie_Smith_-_Vintage_%28trim%29.jpg?width=64",
-  "total": 7553505,
+  "total": 7569481,
   "monthly": [
     {
       "period": "2015-10",
@@ -253,6 +253,10 @@
     {
       "period": "2026-09",
       "views": 9129
+    },
+    {
+      "period": "2026-12",
+      "views": 15976
     }
   ],
   "yearly": [
@@ -302,7 +306,7 @@
     },
     {
       "period": "2026",
-      "views": 27961
+      "views": 43937
     }
   ]
 }

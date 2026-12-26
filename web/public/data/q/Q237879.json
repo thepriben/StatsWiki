@@ -4,7 +4,7 @@
   "title": "Kalpana_Chawla",
   "description": "American astronaut",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Kalpana_Chawla%2C_NASA_photo_portrait_in_orange_suit.jpg?width=64",
-  "total": 1630328,
+  "total": 1643257,
   "monthly": [
     {
       "period": "2016-01",
@@ -121,6 +121,10 @@
     {
       "period": "2026-09",
       "views": 30397
+    },
+    {
+      "period": "2026-12",
+      "views": 12929
     }
   ],
   "yearly": [
@@ -166,7 +170,7 @@
     },
     {
       "period": "2026",
-      "views": 58309
+      "views": 71238
     }
   ]
 }

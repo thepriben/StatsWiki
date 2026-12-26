@@ -1,0 +1,52 @@
+{
+  "qid": "Q170688",
+  "label": "Santa Cruz de la Sierra",
+  "title": "Santa_Cruz_de_la_Sierra,_Bolivia",
+  "description": "city in eastern Bolivia",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Northern_Skyline_Santa_Cruz.jpg?width=64",
+  "total": 62802,
+  "monthly": [
+    {
+      "period": "2016-12",
+      "views": 12982
+    },
+    {
+      "period": "2018-12",
+      "views": 11698
+    },
+    {
+      "period": "2019-12",
+      "views": 13908
+    },
+    {
+      "period": "2025-12",
+      "views": 14213
+    },
+    {
+      "period": "2026-12",
+      "views": 10001
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2016",
+      "views": 12982
+    },
+    {
+      "period": "2018",
+      "views": 11698
+    },
+    {
+      "period": "2019",
+      "views": 13908
+    },
+    {
+      "period": "2025",
+      "views": 14213
+    },
+    {
+      "period": "2026",
+      "views": 10001
+    }
+  ]
+}

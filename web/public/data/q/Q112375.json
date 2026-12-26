@@ -1,0 +1,68 @@
+{
+  "qid": "Q112375",
+  "label": "Galápagos National Park",
+  "title": "Galápagos_National_Park",
+  "description": "national park and UNESCO World Heritage Site in Ecuador",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Cerro_Dragon_1.jpg?width=64",
+  "total": 122060,
+  "monthly": [
+    {
+      "period": "2020-12",
+      "views": 15477
+    },
+    {
+      "period": "2021-12",
+      "views": 14044
+    },
+    {
+      "period": "2022-12",
+      "views": 13320
+    },
+    {
+      "period": "2023-12",
+      "views": 16562
+    },
+    {
+      "period": "2024-12",
+      "views": 16718
+    },
+    {
+      "period": "2025-12",
+      "views": 32814
+    },
+    {
+      "period": "2026-12",
+      "views": 13125
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2020",
+      "views": 15477
+    },
+    {
+      "period": "2021",
+      "views": 14044
+    },
+    {
+      "period": "2022",
+      "views": 13320
+    },
+    {
+      "period": "2023",
+      "views": 16562
+    },
+    {
+      "period": "2024",
+      "views": 16718
+    },
+    {
+      "period": "2025",
+      "views": 32814
+    },
+    {
+      "period": "2026",
+      "views": 13125
+    }
+  ]
+}

@@ -4,7 +4,7 @@
   "title": "Lucy_Punch",
   "description": "British actress",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Cast_%26_Crew_of_Amandaland_at_BAFTA_2026_%28Lucy_Punch%29.jpg?width=64",
-  "total": 401704,
+  "total": 416427,
   "monthly": [
     {
       "period": "2018-03",
@@ -33,6 +33,10 @@
     {
       "period": "2026-11",
       "views": 8698
+    },
+    {
+      "period": "2026-12",
+      "views": 14723
     }
   ],
   "yearly": [
@@ -50,7 +54,7 @@
     },
     {
       "period": "2026",
-      "views": 141900
+      "views": 156623
     }
   ]
 }

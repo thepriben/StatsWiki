@@ -4,7 +4,7 @@
   "title": "Toronto",
   "description": "capital and largest city of the province of Ontario, Canada",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Sunset_Toronto_Skyline_Panorama_Crop_from_Snake_Island.jpg?width=64",
-  "total": 482304,
+  "total": 880084,
   "monthly": [
     {
       "period": "2015-10",
@@ -27,8 +27,16 @@
       "views": 61759
     },
     {
+      "period": "2016-12",
+      "views": 24344
+    },
+    {
       "period": "2017-07",
       "views": 8660
+    },
+    {
+      "period": "2017-12",
+      "views": 37787
     },
     {
       "period": "2018-02",
@@ -47,12 +55,28 @@
       "views": 26012
     },
     {
+      "period": "2018-12",
+      "views": 35441
+    },
+    {
       "period": "2019-05",
       "views": 29818
     },
     {
       "period": "2019-06",
       "views": 77324
+    },
+    {
+      "period": "2019-12",
+      "views": 30944
+    },
+    {
+      "period": "2020-12",
+      "views": 44405
+    },
+    {
+      "period": "2021-12",
+      "views": 33961
     },
     {
       "period": "2022-06",
@@ -63,8 +87,20 @@
       "views": 10482
     },
     {
+      "period": "2022-12",
+      "views": 31400
+    },
+    {
       "period": "2023-06",
       "views": 11541
+    },
+    {
+      "period": "2023-12",
+      "views": 40213
+    },
+    {
+      "period": "2024-12",
+      "views": 40710
     },
     {
       "period": "2025-10",
@@ -73,6 +109,10 @@
     {
       "period": "2025-11",
       "views": 10885
+    },
+    {
+      "period": "2025-12",
+      "views": 42499
     },
     {
       "period": "2026-03",
@@ -85,6 +125,10 @@
     {
       "period": "2026-09",
       "views": 20406
+    },
+    {
+      "period": "2026-12",
+      "views": 36076
     }
   ],
   "yearly": [
@@ -94,35 +138,47 @@
     },
     {
       "period": "2016",
-      "views": 83878
+      "views": 108222
     },
     {
       "period": "2017",
-      "views": 8660
+      "views": 46447
     },
     {
       "period": "2018",
-      "views": 92127
+      "views": 127568
     },
     {
       "period": "2019",
-      "views": 107142
+      "views": 138086
+    },
+    {
+      "period": "2020",
+      "views": 44405
+    },
+    {
+      "period": "2021",
+      "views": 33961
     },
     {
       "period": "2022",
-      "views": 66754
+      "views": 98154
     },
     {
       "period": "2023",
-      "views": 11541
+      "views": 51754
+    },
+    {
+      "period": "2024",
+      "views": 40710
     },
     {
       "period": "2025",
-      "views": 29887
+      "views": 72386
     },
     {
       "period": "2026",
-      "views": 46667
+      "views": 82743
     }
   ]
 }

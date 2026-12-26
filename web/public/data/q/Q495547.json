@@ -4,17 +4,101 @@
   "title": "Mindelo",
   "description": "second largest city of Cape Verde",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mindelo_%28S_Vicente%2C_Cabo_Verde%29.JPG?width=64",
-  "total": 13464,
+  "total": 315933,
   "monthly": [
+    {
+      "period": "2016-12",
+      "views": 30211
+    },
+    {
+      "period": "2017-12",
+      "views": 19348
+    },
+    {
+      "period": "2018-12",
+      "views": 22925
+    },
+    {
+      "period": "2019-12",
+      "views": 24119
+    },
+    {
+      "period": "2020-12",
+      "views": 32847
+    },
+    {
+      "period": "2021-12",
+      "views": 27693
+    },
+    {
+      "period": "2022-12",
+      "views": 25073
+    },
+    {
+      "period": "2023-12",
+      "views": 30783
+    },
+    {
+      "period": "2024-12",
+      "views": 30214
+    },
+    {
+      "period": "2025-12",
+      "views": 31906
+    },
     {
       "period": "2026-07",
       "views": 13464
+    },
+    {
+      "period": "2026-12",
+      "views": 27350
     }
   ],
   "yearly": [
     {
+      "period": "2016",
+      "views": 30211
+    },
+    {
+      "period": "2017",
+      "views": 19348
+    },
+    {
+      "period": "2018",
+      "views": 22925
+    },
+    {
+      "period": "2019",
+      "views": 24119
+    },
+    {
+      "period": "2020",
+      "views": 32847
+    },
+    {
+      "period": "2021",
+      "views": 27693
+    },
+    {
+      "period": "2022",
+      "views": 25073
+    },
+    {
+      "period": "2023",
+      "views": 30783
+    },
+    {
+      "period": "2024",
+      "views": 30214
+    },
+    {
+      "period": "2025",
+      "views": 31906
+    },
+    {
       "period": "2026",
-      "views": 13464
+      "views": 40814
     }
   ]
 }

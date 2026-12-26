@@ -1,0 +1,100 @@
+{
+  "qid": "Q501744",
+  "label": "Alert",
+  "title": "Alert,_Nunavut",
+  "description": "settlement in Nunavut, Canada, the northernmost permanently inhabited place on Earth",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/NOAA_-_Alert_observatory.jpg?width=64",
+  "total": 414626,
+  "monthly": [
+    {
+      "period": "2016-12",
+      "views": 34452
+    },
+    {
+      "period": "2017-12",
+      "views": 22903
+    },
+    {
+      "period": "2018-12",
+      "views": 26343
+    },
+    {
+      "period": "2019-12",
+      "views": 34019
+    },
+    {
+      "period": "2020-12",
+      "views": 47490
+    },
+    {
+      "period": "2021-12",
+      "views": 41163
+    },
+    {
+      "period": "2022-12",
+      "views": 33742
+    },
+    {
+      "period": "2023-12",
+      "views": 44285
+    },
+    {
+      "period": "2024-12",
+      "views": 41633
+    },
+    {
+      "period": "2025-12",
+      "views": 48282
+    },
+    {
+      "period": "2026-12",
+      "views": 40314
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2016",
+      "views": 34452
+    },
+    {
+      "period": "2017",
+      "views": 22903
+    },
+    {
+      "period": "2018",
+      "views": 26343
+    },
+    {
+      "period": "2019",
+      "views": 34019
+    },
+    {
+      "period": "2020",
+      "views": 47490
+    },
+    {
+      "period": "2021",
+      "views": 41163
+    },
+    {
+      "period": "2022",
+      "views": 33742
+    },
+    {
+      "period": "2023",
+      "views": 44285
+    },
+    {
+      "period": "2024",
+      "views": 41633
+    },
+    {
+      "period": "2025",
+      "views": 48282
+    },
+    {
+      "period": "2026",
+      "views": 40314
+    }
+  ]
+}

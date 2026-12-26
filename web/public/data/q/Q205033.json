@@ -4,7 +4,7 @@
   "title": "Chicago_Bears",
   "description": "American football team",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Chicago_Bears_logo.svg?width=64",
-  "total": 1148459,
+  "total": 1159417,
   "monthly": [
     {
       "period": "2015-09",
@@ -165,6 +165,10 @@
     {
       "period": "2026-11",
       "views": 29820
+    },
+    {
+      "period": "2026-12",
+      "views": 10958
     }
   ],
   "yearly": [
@@ -214,7 +218,7 @@
     },
     {
       "period": "2026",
-      "views": 264787
+      "views": 275745
     }
   ]
 }

@@ -1,0 +1,100 @@
+{
+  "qid": "Q2141",
+  "label": "Halifax",
+  "title": "Halifax_Regional_Municipality",
+  "description": "municipality in the province of Nova Scotia, Canada",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Halifax_City_Hall%2C_summer_2014.jpg?width=64",
+  "total": 433379,
+  "monthly": [
+    {
+      "period": "2016-12",
+      "views": 31886
+    },
+    {
+      "period": "2017-12",
+      "views": 18255
+    },
+    {
+      "period": "2018-12",
+      "views": 25499
+    },
+    {
+      "period": "2019-12",
+      "views": 35942
+    },
+    {
+      "period": "2020-12",
+      "views": 47483
+    },
+    {
+      "period": "2021-12",
+      "views": 43412
+    },
+    {
+      "period": "2022-12",
+      "views": 37836
+    },
+    {
+      "period": "2023-12",
+      "views": 47647
+    },
+    {
+      "period": "2024-12",
+      "views": 47982
+    },
+    {
+      "period": "2025-12",
+      "views": 54256
+    },
+    {
+      "period": "2026-12",
+      "views": 43181
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2016",
+      "views": 31886
+    },
+    {
+      "period": "2017",
+      "views": 18255
+    },
+    {
+      "period": "2018",
+      "views": 25499
+    },
+    {
+      "period": "2019",
+      "views": 35942
+    },
+    {
+      "period": "2020",
+      "views": 47483
+    },
+    {
+      "period": "2021",
+      "views": 43412
+    },
+    {
+      "period": "2022",
+      "views": 37836
+    },
+    {
+      "period": "2023",
+      "views": 47647
+    },
+    {
+      "period": "2024",
+      "views": 47982
+    },
+    {
+      "period": "2025",
+      "views": 54256
+    },
+    {
+      "period": "2026",
+      "views": 43181
+    }
+  ]
+}

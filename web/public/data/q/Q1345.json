@@ -4,7 +4,7 @@
   "title": "Philadelphia",
   "description": "largest city in the U.S. state of Pennsylvania and seat of Philadelphia County",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Philadelphia_skyline_20240528_%28cropped%29.jpg?width=64",
-  "total": 493462,
+  "total": 902407,
   "monthly": [
     {
       "period": "2015-09",
@@ -19,6 +19,14 @@
       "views": 10471
     },
     {
+      "period": "2016-12",
+      "views": 33156
+    },
+    {
+      "period": "2017-12",
+      "views": 22173
+    },
+    {
       "period": "2018-01",
       "views": 13366
     },
@@ -31,12 +39,20 @@
       "views": 13437
     },
     {
+      "period": "2018-12",
+      "views": 31453
+    },
+    {
       "period": "2019-07",
       "views": 10991
     },
     {
       "period": "2019-08",
       "views": 12302
+    },
+    {
+      "period": "2019-12",
+      "views": 34889
     },
     {
       "period": "2020-01",
@@ -51,16 +67,36 @@
       "views": 97227
     },
     {
+      "period": "2020-12",
+      "views": 40595
+    },
+    {
+      "period": "2021-12",
+      "views": 35484
+    },
+    {
       "period": "2022-06",
       "views": 11791
+    },
+    {
+      "period": "2022-12",
+      "views": 35167
     },
     {
       "period": "2023-02",
       "views": 17130
     },
     {
+      "period": "2023-12",
+      "views": 44525
+    },
+    {
       "period": "2024-11",
       "views": 32920
+    },
+    {
+      "period": "2024-12",
+      "views": 44464
     },
     {
       "period": "2025-02",
@@ -71,8 +107,16 @@
       "views": 74560
     },
     {
+      "period": "2025-12",
+      "views": 48151
+    },
+    {
       "period": "2026-07",
       "views": 15074
+    },
+    {
+      "period": "2026-12",
+      "views": 38888
     }
   ],
   "yearly": [
@@ -82,39 +126,47 @@
     },
     {
       "period": "2016",
-      "views": 29495
+      "views": 62651
+    },
+    {
+      "period": "2017",
+      "views": 22173
     },
     {
       "period": "2018",
-      "views": 100170
+      "views": 131623
     },
     {
       "period": "2019",
-      "views": 23293
+      "views": 58182
     },
     {
       "period": "2020",
-      "views": 134555
+      "views": 175150
+    },
+    {
+      "period": "2021",
+      "views": 35484
     },
     {
       "period": "2022",
-      "views": 11791
+      "views": 46958
     },
     {
       "period": "2023",
-      "views": 17130
+      "views": 61655
     },
     {
       "period": "2024",
-      "views": 32920
+      "views": 77384
     },
     {
       "period": "2025",
-      "views": 116297
+      "views": 164448
     },
     {
       "period": "2026",
-      "views": 15074
+      "views": 53962
     }
   ]
 }

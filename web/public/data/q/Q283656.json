@@ -1,0 +1,60 @@
+{
+  "qid": "Q283656",
+  "label": "dilated cardiomyopathy",
+  "title": "Dilated_cardiomyopathy",
+  "description": "disease characterized by an enlarged heart",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Myocardiopathy_dilated2.JPG?width=64",
+  "total": 82829,
+  "monthly": [
+    {
+      "period": "2017-03",
+      "views": 11143
+    },
+    {
+      "period": "2017-10",
+      "views": 9720
+    },
+    {
+      "period": "2019-12",
+      "views": 15434
+    },
+    {
+      "period": "2020-12",
+      "views": 13435
+    },
+    {
+      "period": "2023-06",
+      "views": 11152
+    },
+    {
+      "period": "2023-07",
+      "views": 11046
+    },
+    {
+      "period": "2026-12",
+      "views": 10899
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2017",
+      "views": 20863
+    },
+    {
+      "period": "2019",
+      "views": 15434
+    },
+    {
+      "period": "2020",
+      "views": 13435
+    },
+    {
+      "period": "2023",
+      "views": 22198
+    },
+    {
+      "period": "2026",
+      "views": 10899
+    }
+  ]
+}

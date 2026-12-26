@@ -1,0 +1,36 @@
+{
+  "qid": "Q40821",
+  "label": "surgery",
+  "title": "Surgery",
+  "description": "medical specialty",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Marcelletti_SO2.jpg?width=64",
+  "total": 60857,
+  "monthly": [
+    {
+      "period": "2018-02",
+      "views": 19654
+    },
+    {
+      "period": "2025-12",
+      "views": 31114
+    },
+    {
+      "period": "2026-12",
+      "views": 10089
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2018",
+      "views": 19654
+    },
+    {
+      "period": "2025",
+      "views": 31114
+    },
+    {
+      "period": "2026",
+      "views": 10089
+    }
+  ]
+}

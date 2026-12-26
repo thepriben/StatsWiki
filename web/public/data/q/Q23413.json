@@ -1,0 +1,52 @@
+{
+  "qid": "Q23413",
+  "label": "castle",
+  "title": "Castle",
+  "description": "type of fortified structure built in Europe, Asia and the Middle East during the Middle Ages by nobility",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Castell_Caerffili_o%27r_awyr_-_aerial_%28drone%29_view_of_Caerphilly_Castle_-_2023_34.jpg?width=64",
+  "total": 348453,
+  "monthly": [
+    {
+      "period": "2017-07",
+      "views": 63556
+    },
+    {
+      "period": "2023-12",
+      "views": 38383
+    },
+    {
+      "period": "2024-12",
+      "views": 48403
+    },
+    {
+      "period": "2025-12",
+      "views": 160207
+    },
+    {
+      "period": "2026-12",
+      "views": 37904
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2017",
+      "views": 63556
+    },
+    {
+      "period": "2023",
+      "views": 38383
+    },
+    {
+      "period": "2024",
+      "views": 48403
+    },
+    {
+      "period": "2025",
+      "views": 160207
+    },
+    {
+      "period": "2026",
+      "views": 37904
+    }
+  ]
+}

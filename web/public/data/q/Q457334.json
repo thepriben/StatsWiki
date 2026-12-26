@@ -1,0 +1,76 @@
+{
+  "qid": "Q457334",
+  "label": "Moncton",
+  "title": "Moncton",
+  "description": "city in New Brunswick, Canada",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Moncton_Montage_b.png?width=64",
+  "total": 228415,
+  "monthly": [
+    {
+      "period": "2019-12",
+      "views": 25018
+    },
+    {
+      "period": "2020-12",
+      "views": 30473
+    },
+    {
+      "period": "2021-12",
+      "views": 26932
+    },
+    {
+      "period": "2022-12",
+      "views": 24568
+    },
+    {
+      "period": "2023-12",
+      "views": 30067
+    },
+    {
+      "period": "2024-12",
+      "views": 30489
+    },
+    {
+      "period": "2025-12",
+      "views": 33335
+    },
+    {
+      "period": "2026-12",
+      "views": 27533
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2019",
+      "views": 25018
+    },
+    {
+      "period": "2020",
+      "views": 30473
+    },
+    {
+      "period": "2021",
+      "views": 26932
+    },
+    {
+      "period": "2022",
+      "views": 24568
+    },
+    {
+      "period": "2023",
+      "views": 30067
+    },
+    {
+      "period": "2024",
+      "views": 30489
+    },
+    {
+      "period": "2025",
+      "views": 33335
+    },
+    {
+      "period": "2026",
+      "views": 27533
+    }
+  ]
+}

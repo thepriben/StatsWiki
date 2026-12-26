@@ -4,7 +4,7 @@
   "title": "NORAD_Tracks_Santa",
   "description": "annual program around Christmas",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/NORAD_-_Canada_-_Santa_Radar_Tracking.jpg?width=64",
-  "total": 807691,
+  "total": 831610,
   "monthly": [
     {
       "period": "2015-12",
@@ -56,7 +56,7 @@
     },
     {
       "period": "2026-12",
-      "views": 20661
+      "views": 44580
     }
   ],
   "yearly": [
@@ -106,7 +106,7 @@
     },
     {
       "period": "2026",
-      "views": 20661
+      "views": 44580
     }
   ]
 }

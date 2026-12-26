@@ -1,0 +1,76 @@
+{
+  "qid": "Q43361",
+  "label": "Harry Potter and the Philosopher's Stone",
+  "title": "Harry_Potter_and_the_Philosopher's_Stone",
+  "description": "1997 novel by J. K. Rowling",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Harry-potter-and-the-sorcerers-stone-logo.svg?width=64",
+  "total": 201299,
+  "monthly": [
+    {
+      "period": "2016-07",
+      "views": 14587
+    },
+    {
+      "period": "2016-08",
+      "views": 11760
+    },
+    {
+      "period": "2016-11",
+      "views": 9638
+    },
+    {
+      "period": "2017-06",
+      "views": 69831
+    },
+    {
+      "period": "2022-01",
+      "views": 30303
+    },
+    {
+      "period": "2022-06",
+      "views": 12503
+    },
+    {
+      "period": "2024-06",
+      "views": 9945
+    },
+    {
+      "period": "2025-01",
+      "views": 15263
+    },
+    {
+      "period": "2026-03",
+      "views": 8994
+    },
+    {
+      "period": "2026-12",
+      "views": 18475
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2016",
+      "views": 35985
+    },
+    {
+      "period": "2017",
+      "views": 69831
+    },
+    {
+      "period": "2022",
+      "views": 42806
+    },
+    {
+      "period": "2024",
+      "views": 9945
+    },
+    {
+      "period": "2025",
+      "views": 15263
+    },
+    {
+      "period": "2026",
+      "views": 27469
+    }
+  ]
+}

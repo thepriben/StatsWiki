@@ -4,7 +4,7 @@
   "title": "Jeffery_Simmons",
   "description": "American football player (born 1997)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/2026_Tennessee_Titans_New_Jersey_Photo_Shoot_-_Jeffery_Simmons_%28cropped%29.png?width=64",
-  "total": 419710,
+  "total": 432140,
   "monthly": [
     {
       "period": "2019-04",
@@ -21,6 +21,10 @@
     {
       "period": "2026-11",
       "views": 184595
+    },
+    {
+      "period": "2026-12",
+      "views": 12430
     }
   ],
   "yearly": [
@@ -34,7 +38,7 @@
     },
     {
       "period": "2026",
-      "views": 376970
+      "views": 389400
     }
   ]
 }

@@ -1,0 +1,44 @@
+{
+  "qid": "Q1491",
+  "label": "La Paz",
+  "title": "La_Paz,_Bolivia",
+  "description": "Large city and seat of government of Bolivia",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/La_Paz-center.jpg?width=64",
+  "total": 53467,
+  "monthly": [
+    {
+      "period": "2020-12",
+      "views": 13513
+    },
+    {
+      "period": "2024-12",
+      "views": 13073
+    },
+    {
+      "period": "2025-12",
+      "views": 15501
+    },
+    {
+      "period": "2026-12",
+      "views": 11380
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2020",
+      "views": 13513
+    },
+    {
+      "period": "2024",
+      "views": 13073
+    },
+    {
+      "period": "2025",
+      "views": 15501
+    },
+    {
+      "period": "2026",
+      "views": 11380
+    }
+  ]
+}

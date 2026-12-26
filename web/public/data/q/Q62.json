@@ -1,0 +1,92 @@
+{
+  "qid": "Q62",
+  "label": "San Francisco",
+  "title": "San_Francisco,_California",
+  "description": "city and county in California, United States",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/San_Francisco_from_the_Marin_Headlands_in_March_2019.jpg?width=64",
+  "total": 220785,
+  "monthly": [
+    {
+      "period": "2017-12",
+      "views": 12584
+    },
+    {
+      "period": "2018-12",
+      "views": 14760
+    },
+    {
+      "period": "2019-12",
+      "views": 15997
+    },
+    {
+      "period": "2020-12",
+      "views": 27852
+    },
+    {
+      "period": "2021-12",
+      "views": 23310
+    },
+    {
+      "period": "2022-12",
+      "views": 23425
+    },
+    {
+      "period": "2023-12",
+      "views": 26903
+    },
+    {
+      "period": "2024-12",
+      "views": 27551
+    },
+    {
+      "period": "2025-12",
+      "views": 27840
+    },
+    {
+      "period": "2026-12",
+      "views": 20563
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2017",
+      "views": 12584
+    },
+    {
+      "period": "2018",
+      "views": 14760
+    },
+    {
+      "period": "2019",
+      "views": 15997
+    },
+    {
+      "period": "2020",
+      "views": 27852
+    },
+    {
+      "period": "2021",
+      "views": 23310
+    },
+    {
+      "period": "2022",
+      "views": 23425
+    },
+    {
+      "period": "2023",
+      "views": 26903
+    },
+    {
+      "period": "2024",
+      "views": 27551
+    },
+    {
+      "period": "2025",
+      "views": 27840
+    },
+    {
+      "period": "2026",
+      "views": 20563
+    }
+  ]
+}

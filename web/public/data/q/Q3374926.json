@@ -4,7 +4,7 @@
   "title": "Pentatonix",
   "description": "American a cappella group",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Pentatonix_2015.jpg?width=64",
-  "total": 6561942,
+  "total": 6573537,
   "monthly": [
     {
       "period": "2015-09",
@@ -157,6 +157,10 @@
     {
       "period": "2025-12",
       "views": 50186
+    },
+    {
+      "period": "2026-12",
+      "views": 11595
     }
   ],
   "yearly": [
@@ -203,6 +207,10 @@
     {
       "period": "2025",
       "views": 50186
+    },
+    {
+      "period": "2026",
+      "views": 11595
     }
   ]
 }

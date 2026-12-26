@@ -1,0 +1,68 @@
+{
+  "qid": "Q2127",
+  "label": "Charlottetown",
+  "title": "Charlottetown",
+  "description": "capital city of the province of Prince Edward Island, Canada",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Charlottetown-Stratford_%28aerial%29_02.jpg?width=64",
+  "total": 98661,
+  "monthly": [
+    {
+      "period": "2019-12",
+      "views": 13567
+    },
+    {
+      "period": "2020-12",
+      "views": 14639
+    },
+    {
+      "period": "2021-12",
+      "views": 13244
+    },
+    {
+      "period": "2023-12",
+      "views": 14167
+    },
+    {
+      "period": "2024-12",
+      "views": 14629
+    },
+    {
+      "period": "2025-12",
+      "views": 16196
+    },
+    {
+      "period": "2026-12",
+      "views": 12219
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2019",
+      "views": 13567
+    },
+    {
+      "period": "2020",
+      "views": 14639
+    },
+    {
+      "period": "2021",
+      "views": 13244
+    },
+    {
+      "period": "2023",
+      "views": 14167
+    },
+    {
+      "period": "2024",
+      "views": 14629
+    },
+    {
+      "period": "2025",
+      "views": 16196
+    },
+    {
+      "period": "2026",
+      "views": 12219
+    }
+  ]
+}

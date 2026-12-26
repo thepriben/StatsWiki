@@ -4,7 +4,7 @@
   "title": "Douglas_Booth",
   "description": "British actor",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Douglas_Booth_-_February_2011_-_crop.jpg?width=64",
-  "total": 483579,
+  "total": 498513,
   "monthly": [
     {
       "period": "2015-12",
@@ -29,6 +29,10 @@
     {
       "period": "2026-10",
       "views": 7810
+    },
+    {
+      "period": "2026-12",
+      "views": 14934
     }
   ],
   "yearly": [
@@ -46,7 +50,7 @@
     },
     {
       "period": "2026",
-      "views": 168793
+      "views": 183727
     }
   ]
 }

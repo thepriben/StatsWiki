@@ -4,8 +4,48 @@
   "title": "Asunción",
   "description": "capital of Paraguay",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Asunci%C3%B3n_Paraguay.jpg?width=64",
-  "total": 35488,
+  "total": 304470,
   "monthly": [
+    {
+      "period": "2016-12",
+      "views": 26383
+    },
+    {
+      "period": "2017-12",
+      "views": 15388
+    },
+    {
+      "period": "2018-12",
+      "views": 21678
+    },
+    {
+      "period": "2019-12",
+      "views": 23322
+    },
+    {
+      "period": "2020-12",
+      "views": 28715
+    },
+    {
+      "period": "2021-12",
+      "views": 25857
+    },
+    {
+      "period": "2022-12",
+      "views": 20922
+    },
+    {
+      "period": "2023-12",
+      "views": 26210
+    },
+    {
+      "period": "2024-12",
+      "views": 27309
+    },
+    {
+      "period": "2025-12",
+      "views": 30044
+    },
     {
       "period": "2026-06",
       "views": 23866
@@ -13,12 +53,56 @@
     {
       "period": "2026-07",
       "views": 11622
+    },
+    {
+      "period": "2026-12",
+      "views": 23154
     }
   ],
   "yearly": [
     {
+      "period": "2016",
+      "views": 26383
+    },
+    {
+      "period": "2017",
+      "views": 15388
+    },
+    {
+      "period": "2018",
+      "views": 21678
+    },
+    {
+      "period": "2019",
+      "views": 23322
+    },
+    {
+      "period": "2020",
+      "views": 28715
+    },
+    {
+      "period": "2021",
+      "views": 25857
+    },
+    {
+      "period": "2022",
+      "views": 20922
+    },
+    {
+      "period": "2023",
+      "views": 26210
+    },
+    {
+      "period": "2024",
+      "views": 27309
+    },
+    {
+      "period": "2025",
+      "views": 30044
+    },
+    {
       "period": "2026",
-      "views": 35488
+      "views": 58642
     }
   ]
 }

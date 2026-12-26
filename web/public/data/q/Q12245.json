@@ -4,7 +4,7 @@
   "title": "Stanley,_Falkland_Islands",
   "description": "capital of the Falkland Islands",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Street_in_Stanley%2C_Falkland_Islands.jpg?width=64",
-  "total": 272347,
+  "total": 292964,
   "monthly": [
     {
       "period": "2016-12",
@@ -49,6 +49,10 @@
     {
       "period": "2026-07",
       "views": 46635
+    },
+    {
+      "period": "2026-12",
+      "views": 20617
     }
   ],
   "yearly": [
@@ -94,7 +98,7 @@
     },
     {
       "period": "2026",
-      "views": 46635
+      "views": 67252
     }
   ]
 }

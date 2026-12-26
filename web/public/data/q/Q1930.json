@@ -1,0 +1,100 @@
+{
+  "qid": "Q1930",
+  "label": "Ottawa",
+  "title": "Ottawa,_Ontario",
+  "description": "capital city of Canada",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ottawa_Montage_2020.jpg?width=64",
+  "total": 216005,
+  "monthly": [
+    {
+      "period": "2016-12",
+      "views": 18857
+    },
+    {
+      "period": "2017-12",
+      "views": 15434
+    },
+    {
+      "period": "2018-12",
+      "views": 18455
+    },
+    {
+      "period": "2019-12",
+      "views": 19085
+    },
+    {
+      "period": "2020-12",
+      "views": 21077
+    },
+    {
+      "period": "2021-12",
+      "views": 17554
+    },
+    {
+      "period": "2022-12",
+      "views": 17245
+    },
+    {
+      "period": "2023-12",
+      "views": 21622
+    },
+    {
+      "period": "2024-12",
+      "views": 21951
+    },
+    {
+      "period": "2025-12",
+      "views": 24311
+    },
+    {
+      "period": "2026-12",
+      "views": 20414
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2016",
+      "views": 18857
+    },
+    {
+      "period": "2017",
+      "views": 15434
+    },
+    {
+      "period": "2018",
+      "views": 18455
+    },
+    {
+      "period": "2019",
+      "views": 19085
+    },
+    {
+      "period": "2020",
+      "views": 21077
+    },
+    {
+      "period": "2021",
+      "views": 17554
+    },
+    {
+      "period": "2022",
+      "views": 17245
+    },
+    {
+      "period": "2023",
+      "views": 21622
+    },
+    {
+      "period": "2024",
+      "views": 21951
+    },
+    {
+      "period": "2025",
+      "views": 24311
+    },
+    {
+      "period": "2026",
+      "views": 20414
+    }
+  ]
+}
