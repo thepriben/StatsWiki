@@ -4,17 +4,21 @@
   "title": "Pavan_Sadineni",
   "description": "Indian film director and screenwriter",
   "image": "",
-  "total": 19958,
+  "total": 29945,
   "monthly": [
     {
       "period": "2026-11",
       "views": 19958
+    },
+    {
+      "period": "2026-12",
+      "views": 9987
     }
   ],
   "yearly": [
     {
       "period": "2026",
-      "views": 19958
+      "views": 29945
     }
   ]
 }

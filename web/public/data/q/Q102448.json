@@ -1,0 +1,56 @@
+{
+  "qid": "Q102448",
+  "label": "Harry Potter and the Prisoner of Azkaban (film)",
+  "title": "Harry_Potter_and_the_Prisoner_of_Azkaban_(film)",
+  "description": "2004 film directed by Alfonso Cuarón",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Dumbledore%27s_Manikin.jpg?width=64",
+  "total": 137281,
+  "monthly": [
+    {
+      "period": "2016-09",
+      "views": 45104
+    },
+    {
+      "period": "2016-12",
+      "views": 12576
+    },
+    {
+      "period": "2019-02",
+      "views": 11852
+    },
+    {
+      "period": "2022-01",
+      "views": 48017
+    },
+    {
+      "period": "2023-09",
+      "views": 9926
+    },
+    {
+      "period": "2026-12",
+      "views": 9806
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2016",
+      "views": 57680
+    },
+    {
+      "period": "2019",
+      "views": 11852
+    },
+    {
+      "period": "2022",
+      "views": 48017
+    },
+    {
+      "period": "2023",
+      "views": 9926
+    },
+    {
+      "period": "2026",
+      "views": 9806
+    }
+  ]
+}

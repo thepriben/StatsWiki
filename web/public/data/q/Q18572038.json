@@ -4,7 +4,7 @@
   "title": "Samaje_Perine",
   "description": "American football player (born 1995)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Samaje_Perine.jpg?width=64",
-  "total": 191717,
+  "total": 209324,
   "monthly": [
     {
       "period": "2017-01",
@@ -45,6 +45,10 @@
     {
       "period": "2026-11",
       "views": 31976
+    },
+    {
+      "period": "2026-12",
+      "views": 17607
     }
   ],
   "yearly": [
@@ -74,7 +78,7 @@
     },
     {
       "period": "2026",
-      "views": 31976
+      "views": 49583
     }
   ]
 }

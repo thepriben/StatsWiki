@@ -4,7 +4,7 @@
   "title": "Internet_pornography",
   "description": "pornography that is accessible over the Internet",
   "image": "",
-  "total": 416438,
+  "total": 425916,
   "monthly": [
     {
       "period": "2024-10",
@@ -37,6 +37,10 @@
     {
       "period": "2026-10",
       "views": 29498
+    },
+    {
+      "period": "2026-12",
+      "views": 9478
     }
   ],
   "yearly": [
@@ -50,7 +54,7 @@
     },
     {
       "period": "2026",
-      "views": 52357
+      "views": 61835
     }
   ]
 }

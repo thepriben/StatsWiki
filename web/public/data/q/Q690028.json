@@ -4,7 +4,7 @@
   "title": "Matthias_Jaissle",
   "description": "German association football player and manager",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/FC_Salzburg_vs._AC_Mailand_%28UEFA_Championsleague_2022-09-06%29_15.jpg?width=64",
-  "total": 546837,
+  "total": 555927,
   "monthly": [
     {
       "period": "2022-02",
@@ -29,6 +29,10 @@
     {
       "period": "2026-11",
       "views": 7986
+    },
+    {
+      "period": "2026-12",
+      "views": 9090
     }
   ],
   "yearly": [
@@ -38,7 +42,7 @@
     },
     {
       "period": "2026",
-      "views": 536752
+      "views": 545842
     }
   ]
 }

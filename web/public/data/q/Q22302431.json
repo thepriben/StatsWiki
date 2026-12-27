@@ -4,7 +4,7 @@
   "title": "Bryce_James",
   "description": "American basketball player (born 2007)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Bryce_James.jpg?width=64",
-  "total": 156296,
+  "total": 165330,
   "monthly": [
     {
       "period": "2024-06",
@@ -29,6 +29,10 @@
     {
       "period": "2026-07",
       "views": 18448
+    },
+    {
+      "period": "2026-12",
+      "views": 9034
     }
   ],
   "yearly": [
@@ -42,7 +46,7 @@
     },
     {
       "period": "2026",
-      "views": 44315
+      "views": 53349
     }
   ]
 }

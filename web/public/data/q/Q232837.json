@@ -4,7 +4,7 @@
   "title": "Katharine_Ross",
   "description": "American actress",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Katharine_Ross_-_Buddwing.JPG?width=64",
-  "total": 1483702,
+  "total": 1498269,
   "monthly": [
     {
       "period": "2016-06",
@@ -185,6 +185,10 @@
     {
       "period": "2026-09",
       "views": 24377
+    },
+    {
+      "period": "2026-12",
+      "views": 14567
     }
   ],
   "yearly": [
@@ -230,7 +234,7 @@
     },
     {
       "period": "2026",
-      "views": 86126
+      "views": 100693
     }
   ]
 }

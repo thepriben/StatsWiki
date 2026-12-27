@@ -4,7 +4,7 @@
   "title": "Ty_Okada",
   "description": "American football player (born 1999)",
   "image": "",
-  "total": 23219,
+  "total": 32322,
   "monthly": [
     {
       "period": "2025-11",
@@ -13,6 +13,10 @@
     {
       "period": "2026-10",
       "views": 9699
+    },
+    {
+      "period": "2026-12",
+      "views": 9103
     }
   ],
   "yearly": [
@@ -22,7 +26,7 @@
     },
     {
       "period": "2026",
-      "views": 9699
+      "views": 18802
     }
   ]
 }

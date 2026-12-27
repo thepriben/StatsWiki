@@ -4,7 +4,7 @@
   "title": "John_Ritter",
   "description": "American actor (1948–2003)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/John_Ritter_at_the_1988_Emmy_Awards.jpg?width=64",
-  "total": 2940056,
+  "total": 2952414,
   "monthly": [
     {
       "period": "2015-07",
@@ -241,6 +241,10 @@
     {
       "period": "2026-11",
       "views": 59408
+    },
+    {
+      "period": "2026-12",
+      "views": 12358
     }
   ],
   "yearly": [
@@ -290,7 +294,7 @@
     },
     {
       "period": "2026",
-      "views": 268812
+      "views": 281170
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Terry_Bradshaw",
   "description": "American football player and sports analyst (born 1948)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Terry_Bradshaw.jpg?width=64",
-  "total": 5695767,
+  "total": 5704869,
   "monthly": [
     {
       "period": "2015-09",
@@ -305,6 +305,10 @@
     {
       "period": "2026-11",
       "views": 17720
+    },
+    {
+      "period": "2026-12",
+      "views": 9102
     }
   ],
   "yearly": [
@@ -354,7 +358,7 @@
     },
     {
       "period": "2026",
-      "views": 176697
+      "views": 185799
     }
   ]
 }

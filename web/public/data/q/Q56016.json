@@ -4,7 +4,7 @@
   "title": "Katharine_Hepburn",
   "description": "American actress (1907–2003)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Katharine_Hepburn_publicity_photograph.jpg?width=64",
-  "total": 2106056,
+  "total": 2115404,
   "monthly": [
     {
       "period": "2015-08",
@@ -281,6 +281,10 @@
     {
       "period": "2026-08",
       "views": 39384
+    },
+    {
+      "period": "2026-12",
+      "views": 9348
     }
   ],
   "yearly": [
@@ -330,7 +334,7 @@
     },
     {
       "period": "2026",
-      "views": 66922
+      "views": 76270
     }
   ]
 }

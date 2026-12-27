@@ -4,7 +4,7 @@
   "title": "Bronny_James",
   "description": "American basketball player (born 2004)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Bronny_James_Jr._%2855095342116%29_%28cropped%29.jpg?width=64",
-  "total": 3691790,
+  "total": 3724852,
   "monthly": [
     {
       "period": "2019-12",
@@ -189,6 +189,10 @@
     {
       "period": "2026-10",
       "views": 19649
+    },
+    {
+      "period": "2026-12",
+      "views": 33062
     }
   ],
   "yearly": [
@@ -222,7 +226,7 @@
     },
     {
       "period": "2026",
-      "views": 261365
+      "views": 294427
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Sophie_Willan",
   "description": "British comedian",
   "image": "",
-  "total": 192014,
+  "total": 205505,
   "monthly": [
     {
       "period": "2022-12",
@@ -37,6 +37,10 @@
     {
       "period": "2026-09",
       "views": 18944
+    },
+    {
+      "period": "2026-12",
+      "views": 13491
     }
   ],
   "yearly": [
@@ -54,7 +58,7 @@
     },
     {
       "period": "2026",
-      "views": 95238
+      "views": 108729
     }
   ]
 }

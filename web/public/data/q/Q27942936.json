@@ -4,7 +4,7 @@
   "title": "The_Greatest_Showman",
   "description": "2017 film directed by Michael Gracey",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Greatest_Showman_Japan_Premiere_Red_Carpet-_Hugh_Jackman_%26_Keala_Settle_%2825375350117%29.jpg?width=64",
-  "total": 12865815,
+  "total": 12880024,
   "monthly": [
     {
       "period": "2017-06",
@@ -189,6 +189,10 @@
     {
       "period": "2025-11",
       "views": 16247
+    },
+    {
+      "period": "2026-12",
+      "views": 14209
     }
   ],
   "yearly": [
@@ -227,6 +231,10 @@
     {
       "period": "2025",
       "views": 28536
+    },
+    {
+      "period": "2026",
+      "views": 14209
     }
   ]
 }

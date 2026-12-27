@@ -4,7 +4,7 @@
   "title": "Billy_Connolly",
   "description": "Scottish actor and comedian",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Billy_Connolly_Festival_Cine_Sidney.jpg?width=64",
-  "total": 2028787,
+  "total": 2042909,
   "monthly": [
     {
       "period": "2016-01",
@@ -189,6 +189,10 @@
     {
       "period": "2026-11",
       "views": 8391
+    },
+    {
+      "period": "2026-12",
+      "views": 14122
     }
   ],
   "yearly": [
@@ -234,7 +238,7 @@
     },
     {
       "period": "2026",
-      "views": 8391
+      "views": 22513
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Shailene_Woodley",
   "description": "American actress (born 1991)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Shailene_Woodley_2018_%28cropped%29.jpg?width=64",
-  "total": 12608893,
+  "total": 12621262,
   "monthly": [
     {
       "period": "2015-07",
@@ -389,6 +389,10 @@
     {
       "period": "2026-11",
       "views": 82130
+    },
+    {
+      "period": "2026-12",
+      "views": 12369
     }
   ],
   "yearly": [
@@ -438,7 +442,7 @@
     },
     {
       "period": "2026",
-      "views": 1461601
+      "views": 1473970
     }
   ]
 }

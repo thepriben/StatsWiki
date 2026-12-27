@@ -4,7 +4,7 @@
   "title": "Ghost_Soldier_(film)",
   "description": "2026 action film directed by William Eubank",
   "image": "",
-  "total": 193727,
+  "total": 205713,
   "monthly": [
     {
       "period": "2026-08",
@@ -13,12 +13,16 @@
     {
       "period": "2026-11",
       "views": 156082
+    },
+    {
+      "period": "2026-12",
+      "views": 11986
     }
   ],
   "yearly": [
     {
       "period": "2026",
-      "views": 193727
+      "views": 205713
     }
   ]
 }

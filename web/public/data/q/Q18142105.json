@@ -4,7 +4,7 @@
   "title": "Paddy_McNair",
   "description": "Northern Irish association football player (born 1995)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Paddy_McNair%2C_CZE-NIR_2019-10-14_%282%29.jpg?width=64",
-  "total": 70189,
+  "total": 81697,
   "monthly": [
     {
       "period": "2016-06",
@@ -21,6 +21,10 @@
     {
       "period": "2026-08",
       "views": 13223
+    },
+    {
+      "period": "2026-12",
+      "views": 11508
     }
   ],
   "yearly": [
@@ -34,7 +38,7 @@
     },
     {
       "period": "2026",
-      "views": 13223
+      "views": 24731
     }
   ]
 }
