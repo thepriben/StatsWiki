@@ -4,7 +4,7 @@
   "title": "Jonestown",
   "description": "former community established by the Peoples Temple, known for a mass death event on November 18, 1978",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Jonestown_Houses.jpg?width=64",
-  "total": 4564272,
+  "total": 4581474,
   "monthly": [
     {
       "period": "2015-07",
@@ -293,6 +293,10 @@
     {
       "period": "2026-11",
       "views": 121115
+    },
+    {
+      "period": "2026-12",
+      "views": 17202
     }
   ],
   "yearly": [
@@ -342,7 +346,7 @@
     },
     {
       "period": "2026",
-      "views": 451573
+      "views": 468775
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "The_X-Files",
   "description": "1993–2002 American science fiction-drama television series",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/The_X-Files_Office.jpg?width=64",
-  "total": 3359333,
+  "total": 3371838,
   "monthly": [
     {
       "period": "2015-07",
@@ -89,6 +89,10 @@
     {
       "period": "2026-08",
       "views": 21137
+    },
+    {
+      "period": "2026-12",
+      "views": 12505
     }
   ],
   "yearly": [
@@ -118,7 +122,7 @@
     },
     {
       "period": "2026",
-      "views": 21137
+      "views": 33642
     }
   ]
 }

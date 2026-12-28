@@ -4,7 +4,7 @@
   "title": "The_Great_Escape_(film)",
   "description": "1963 American film by John Sturges",
   "image": "",
-  "total": 512230,
+  "total": 535610,
   "monthly": [
     {
       "period": "2016-01",
@@ -109,6 +109,10 @@
     {
       "period": "2026-10",
       "views": 16307
+    },
+    {
+      "period": "2026-12",
+      "views": 23380
     }
   ],
   "yearly": [
@@ -150,7 +154,7 @@
     },
     {
       "period": "2026",
-      "views": 34402
+      "views": 57782
     }
   ]
 }

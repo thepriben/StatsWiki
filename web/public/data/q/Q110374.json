@@ -4,7 +4,7 @@
   "title": "Bill_Paxton",
   "description": "American actor and filmmaker (1955–2017)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Bill_Paxton_by_Gage_Skidmore.jpg?width=64",
-  "total": 12744203,
+  "total": 12752886,
   "monthly": [
     {
       "period": "2016-09",
@@ -353,6 +353,10 @@
     {
       "period": "2026-07",
       "views": 9004
+    },
+    {
+      "period": "2026-12",
+      "views": 8683
     }
   ],
   "yearly": [
@@ -398,7 +402,7 @@
     },
     {
       "period": "2026",
-      "views": 30257
+      "views": 38940
     }
   ]
 }

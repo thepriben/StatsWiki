@@ -4,7 +4,7 @@
   "title": "Leslie_Caron",
   "description": "French and American actress and dancer (born 1931)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Il_padre_di_famiglia_13.png?width=64",
-  "total": 403386,
+  "total": 415036,
   "monthly": [
     {
       "period": "2016-01",
@@ -77,6 +77,10 @@
     {
       "period": "2026-09",
       "views": 11527
+    },
+    {
+      "period": "2026-12",
+      "views": 11650
     }
   ],
   "yearly": [
@@ -114,7 +118,7 @@
     },
     {
       "period": "2026",
-      "views": 11527
+      "views": 23177
     }
   ]
 }

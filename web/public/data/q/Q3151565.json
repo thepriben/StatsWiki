@@ -1,0 +1,36 @@
+{
+  "qid": "Q3151565",
+  "label": "Cactus Bowl",
+  "title": "Cactus_Bowl",
+  "description": "college football bowl game",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/2002InsightBowlPittOSU.jpg?width=64",
+  "total": 48170,
+  "monthly": [
+    {
+      "period": "2016-01",
+      "views": 19022
+    },
+    {
+      "period": "2017-12",
+      "views": 18359
+    },
+    {
+      "period": "2026-12",
+      "views": 10789
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2016",
+      "views": 19022
+    },
+    {
+      "period": "2017",
+      "views": 18359
+    },
+    {
+      "period": "2026",
+      "views": 10789
+    }
+  ]
+}

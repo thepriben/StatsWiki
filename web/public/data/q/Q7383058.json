@@ -4,7 +4,7 @@
   "title": "Ruth_Jones",
   "description": "Welsh actress, script-writer and producer",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ruth_Jones_Little_Britain_Gavin_and_Stacey.jpg?width=64",
-  "total": 955888,
+  "total": 964881,
   "monthly": [
     {
       "period": "2019-12",
@@ -37,6 +37,10 @@
     {
       "period": "2026-10",
       "views": 15055
+    },
+    {
+      "period": "2026-12",
+      "views": 8993
     }
   ],
   "yearly": [
@@ -62,7 +66,7 @@
     },
     {
       "period": "2026",
-      "views": 101169
+      "views": 110162
     }
   ]
 }

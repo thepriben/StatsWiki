@@ -4,7 +4,7 @@
   "title": "Eric_Stoltz",
   "description": "American actor from California (born 1961)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Eric_Stoltz-2009_cropped.jpg?width=64",
-  "total": 239107,
+  "total": 251318,
   "monthly": [
     {
       "period": "2015-10",
@@ -45,6 +45,10 @@
     {
       "period": "2026-07",
       "views": 40754
+    },
+    {
+      "period": "2026-12",
+      "views": 12211
     }
   ],
   "yearly": [
@@ -74,7 +78,7 @@
     },
     {
       "period": "2026",
-      "views": 55548
+      "views": 67759
     }
   ]
 }

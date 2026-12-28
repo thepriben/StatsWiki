@@ -4,7 +4,7 @@
   "title": "Antonia_Thomas",
   "description": "British actress",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Antonia_Thomas_%28Cropped%29.jpg?width=64",
-  "total": 37562,
+  "total": 49201,
   "monthly": [
     {
       "period": "2018-01",
@@ -17,6 +17,10 @@
     {
       "period": "2026-11",
       "views": 16937
+    },
+    {
+      "period": "2026-12",
+      "views": 11639
     }
   ],
   "yearly": [
@@ -30,7 +34,7 @@
     },
     {
       "period": "2026",
-      "views": 16937
+      "views": 28576
     }
   ]
 }

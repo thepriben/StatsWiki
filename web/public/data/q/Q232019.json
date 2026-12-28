@@ -4,7 +4,7 @@
   "title": "Erin_Brockovich",
   "description": "American environmental activist",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Erin_Brockovich.jpg?width=64",
-  "total": 1659133,
+  "total": 1672084,
   "monthly": [
     {
       "period": "2015-07",
@@ -185,6 +185,10 @@
     {
       "period": "2026-08",
       "views": 56833
+    },
+    {
+      "period": "2026-12",
+      "views": 12951
     }
   ],
   "yearly": [
@@ -226,7 +230,7 @@
     },
     {
       "period": "2026",
-      "views": 176779
+      "views": 189730
     }
   ]
 }

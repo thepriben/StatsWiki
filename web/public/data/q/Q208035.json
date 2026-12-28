@@ -1,0 +1,56 @@
+{
+  "qid": "Q208035",
+  "label": "Guantánamo Bay",
+  "title": "Guantánamo_Bay",
+  "description": "Cuban bay",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Blue_sky_over_Guantanamo_Bay.jpg?width=64",
+  "total": 200361,
+  "monthly": [
+    {
+      "period": "2016-02",
+      "views": 31774
+    },
+    {
+      "period": "2016-03",
+      "views": 23282
+    },
+    {
+      "period": "2018-01",
+      "views": 13187
+    },
+    {
+      "period": "2023-09",
+      "views": 63752
+    },
+    {
+      "period": "2025-01",
+      "views": 58919
+    },
+    {
+      "period": "2026-12",
+      "views": 9447
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2016",
+      "views": 55056
+    },
+    {
+      "period": "2018",
+      "views": 13187
+    },
+    {
+      "period": "2023",
+      "views": 63752
+    },
+    {
+      "period": "2025",
+      "views": 58919
+    },
+    {
+      "period": "2026",
+      "views": 9447
+    }
+  ]
+}

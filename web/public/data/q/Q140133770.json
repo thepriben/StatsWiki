@@ -1,20 +1,24 @@
 {
   "qid": "Q140133770",
-  "label": "Next Serbian presidential election",
+  "label": "2026 Serbian presidential election",
   "title": "2026_Serbian_presidential_election",
   "description": "",
-  "image": "",
-  "total": 42300,
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Serbia.svg?width=64",
+  "total": 84419,
   "monthly": [
     {
       "period": "2026-10",
       "views": 42300
+    },
+    {
+      "period": "2026-12",
+      "views": 42119
     }
   ],
   "yearly": [
     {
       "period": "2026",
-      "views": 42300
+      "views": 84419
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Hoxne_Hoard",
   "description": "largest hoard of late Roman silver and gold discovered in Britain",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Hoxne_Hoard_1.jpg?width=64",
-  "total": 305804,
+  "total": 329112,
   "monthly": [
     {
       "period": "2016-11",
@@ -33,6 +33,10 @@
     {
       "period": "2026-11",
       "views": 19457
+    },
+    {
+      "period": "2026-12",
+      "views": 23308
     }
   ],
   "yearly": [
@@ -62,7 +66,7 @@
     },
     {
       "period": "2026",
-      "views": 19457
+      "views": 42765
     }
   ]
 }
