@@ -4,7 +4,7 @@
   "title": "Sikhism",
   "description": "monotheistic Indian religion",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Sikh_pilgrim_at_the_Golden_Temple_%28Harmandir_Sahib%29_in_Amritsar%2C_India.jpg?width=64",
-  "total": 793366,
+  "total": 804503,
   "monthly": [
     {
       "period": "2015-08",
@@ -93,6 +93,10 @@
     {
       "period": "2026-06",
       "views": 31792
+    },
+    {
+      "period": "2026-12",
+      "views": 11137
     }
   ],
   "yearly": [
@@ -142,7 +146,7 @@
     },
     {
       "period": "2026",
-      "views": 31792
+      "views": 42929
     }
   ]
 }

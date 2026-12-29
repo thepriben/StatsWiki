@@ -4,7 +4,7 @@
   "title": "Cam_Little",
   "description": "American football player",
   "image": "",
-  "total": 354552,
+  "total": 370123,
   "monthly": [
     {
       "period": "2025-08",
@@ -21,6 +21,10 @@
     {
       "period": "2026-10",
       "views": 50597
+    },
+    {
+      "period": "2026-12",
+      "views": 15571
     }
   ],
   "yearly": [
@@ -30,7 +34,7 @@
     },
     {
       "period": "2026",
-      "views": 132121
+      "views": 147692
     }
   ]
 }

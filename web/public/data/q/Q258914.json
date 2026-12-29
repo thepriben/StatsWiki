@@ -1,0 +1,28 @@
+{
+  "qid": "Q258914",
+  "label": "ice core",
+  "title": "Ice_core",
+  "description": "core sample of ice, typically removed from a glacier or ice sheet",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Icecore_4.jpg?width=64",
+  "total": 66976,
+  "monthly": [
+    {
+      "period": "2017-10",
+      "views": 37732
+    },
+    {
+      "period": "2026-12",
+      "views": 29244
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2017",
+      "views": 37732
+    },
+    {
+      "period": "2026",
+      "views": 29244
+    }
+  ]
+}

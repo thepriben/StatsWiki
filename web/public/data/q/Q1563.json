@@ -4,8 +4,16 @@
   "title": "Havana,_Cuba",
   "description": "capital and largest city of Cuba",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Cuba_libre_%286941395159%29.jpg?width=64",
-  "total": 298441,
+  "total": 367258,
   "monthly": [
+    {
+      "period": "2016-03",
+      "views": 10514
+    },
+    {
+      "period": "2016-11",
+      "views": 37700
+    },
     {
       "period": "2016-12",
       "views": 27750
@@ -48,13 +56,13 @@
     },
     {
       "period": "2026-12",
-      "views": 23021
+      "views": 43624
     }
   ],
   "yearly": [
     {
       "period": "2016",
-      "views": 27750
+      "views": 75964
     },
     {
       "period": "2017",
@@ -94,7 +102,7 @@
     },
     {
       "period": "2026",
-      "views": 23021
+      "views": 43624
     }
   ]
 }

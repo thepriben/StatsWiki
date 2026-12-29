@@ -4,7 +4,7 @@
   "title": "Gene_Wilder",
   "description": "American actor (1933–2016)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Gene_Wilder_1970.JPG?width=64",
-  "total": 7473655,
+  "total": 7498965,
   "monthly": [
     {
       "period": "2015-07",
@@ -245,6 +245,10 @@
     {
       "period": "2026-11",
       "views": 8850
+    },
+    {
+      "period": "2026-12",
+      "views": 25310
     }
   ],
   "yearly": [
@@ -294,7 +298,7 @@
     },
     {
       "period": "2026",
-      "views": 88869
+      "views": 114179
     }
   ]
 }

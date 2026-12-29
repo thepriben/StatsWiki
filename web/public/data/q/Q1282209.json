@@ -4,7 +4,7 @@
   "title": "Great_Expectations_(1946_film)",
   "description": "1946 film by David Lean",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Great_Expectations_Frontispiece.jpg?width=64",
-  "total": 147103,
+  "total": 159153,
   "monthly": [
     {
       "period": "2019-11",
@@ -37,6 +37,10 @@
     {
       "period": "2026-06",
       "views": 9910
+    },
+    {
+      "period": "2026-12",
+      "views": 12050
     }
   ],
   "yearly": [
@@ -66,7 +70,7 @@
     },
     {
       "period": "2026",
-      "views": 9910
+      "views": 21960
     }
   ]
 }

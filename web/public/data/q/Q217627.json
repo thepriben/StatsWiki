@@ -4,7 +4,7 @@
   "title": "The_Graduate",
   "description": "1967 film by Mike Nichols",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/La_Verne_United_Methodist_Church_%28featured_in_last_scene_of_The_Graduate%29.jpg?width=64",
-  "total": 278231,
+  "total": 292425,
   "monthly": [
     {
       "period": "2016-06",
@@ -57,6 +57,10 @@
     {
       "period": "2026-11",
       "views": 55981
+    },
+    {
+      "period": "2026-12",
+      "views": 14194
     }
   ],
   "yearly": [
@@ -94,7 +98,7 @@
     },
     {
       "period": "2026",
-      "views": 73634
+      "views": 87828
     }
   ]
 }

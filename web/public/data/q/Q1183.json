@@ -4,7 +4,7 @@
   "title": "Puerto_Rico",
   "description": "unincorporated territory of the United States of America",
   "image": "",
-  "total": 11948531,
+  "total": 11958686,
   "monthly": [
     {
       "period": "2015-07",
@@ -353,6 +353,10 @@
     {
       "period": "2026-11",
       "views": 11024
+    },
+    {
+      "period": "2026-12",
+      "views": 10155
     }
   ],
   "yearly": [
@@ -402,7 +406,7 @@
     },
     {
       "period": "2026",
-      "views": 823050
+      "views": 833205
     }
   ]
 }

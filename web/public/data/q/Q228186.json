@@ -4,7 +4,7 @@
   "title": "Lawrence_of_Arabia_(film)",
   "description": "1962 film directed by David Lean",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Peter_OToole_in_Lawrence_of_Arabia.jpg?width=64",
-  "total": 845808,
+  "total": 869781,
   "monthly": [
     {
       "period": "2015-07",
@@ -125,6 +125,10 @@
     {
       "period": "2026-09",
       "views": 30316
+    },
+    {
+      "period": "2026-12",
+      "views": 23973
     }
   ],
   "yearly": [
@@ -170,7 +174,7 @@
     },
     {
       "period": "2026",
-      "views": 75383
+      "views": 99356
     }
   ]
 }

@@ -4,17 +4,21 @@
   "title": "Children_of_Blood_and_Bone_(film)",
   "description": "upcoming film directed by Gina Prince-Bythewood",
   "image": "",
-  "total": 106463,
+  "total": 115662,
   "monthly": [
     {
       "period": "2026-07",
       "views": 106463
+    },
+    {
+      "period": "2026-12",
+      "views": 9199
     }
   ],
   "yearly": [
     {
       "period": "2026",
-      "views": 106463
+      "views": 115662
     }
   ]
 }

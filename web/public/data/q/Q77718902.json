@@ -4,7 +4,7 @@
   "title": "George_Pickens",
   "description": "American football player (born 2001)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/George_Pickens.png?width=64",
-  "total": 512360,
+  "total": 524022,
   "monthly": [
     {
       "period": "2022-04",
@@ -65,6 +65,10 @@
     {
       "period": "2026-10",
       "views": 7884
+    },
+    {
+      "period": "2026-12",
+      "views": 11662
     }
   ],
   "yearly": [
@@ -86,7 +90,7 @@
     },
     {
       "period": "2026",
-      "views": 18088
+      "views": 29750
     }
   ]
 }

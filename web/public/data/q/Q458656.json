@@ -1,0 +1,80 @@
+{
+  "qid": "Q458656",
+  "label": "Dog Day Afternoon",
+  "title": "Dog_Day_Afternoon",
+  "description": "1975 film directed by Sidney Lumet",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Dog-day-afternoon.png?width=64",
+  "total": 153560,
+  "monthly": [
+    {
+      "period": "2016-07",
+      "views": 16802
+    },
+    {
+      "period": "2016-08",
+      "views": 9874
+    },
+    {
+      "period": "2016-11",
+      "views": 10201
+    },
+    {
+      "period": "2019-11",
+      "views": 23711
+    },
+    {
+      "period": "2020-05",
+      "views": 17584
+    },
+    {
+      "period": "2023-04",
+      "views": 17203
+    },
+    {
+      "period": "2024-05",
+      "views": 11348
+    },
+    {
+      "period": "2025-06",
+      "views": 11838
+    },
+    {
+      "period": "2025-11",
+      "views": 23873
+    },
+    {
+      "period": "2026-12",
+      "views": 11126
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2016",
+      "views": 36877
+    },
+    {
+      "period": "2019",
+      "views": 23711
+    },
+    {
+      "period": "2020",
+      "views": 17584
+    },
+    {
+      "period": "2023",
+      "views": 17203
+    },
+    {
+      "period": "2024",
+      "views": 11348
+    },
+    {
+      "period": "2025",
+      "views": 35711
+    },
+    {
+      "period": "2026",
+      "views": 11126
+    }
+  ]
+}

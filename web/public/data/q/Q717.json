@@ -4,7 +4,7 @@
   "title": "Venezuela",
   "description": "country in South America",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Embalse_la_Vueltosa_2022.jpg?width=64",
-  "total": 7537555,
+  "total": 7548358,
   "monthly": [
     {
       "period": "2015-12",
@@ -197,6 +197,10 @@
     {
       "period": "2026-07",
       "views": 19803
+    },
+    {
+      "period": "2026-12",
+      "views": 10803
     }
   ],
   "yearly": [
@@ -242,7 +246,7 @@
     },
     {
       "period": "2026",
-      "views": 3725473
+      "views": 3736276
     }
   ]
 }
