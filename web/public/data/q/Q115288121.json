@@ -4,7 +4,7 @@
   "title": "2022_University_of_Idaho_murders",
   "description": "death of four students at the University of Idaho on November 13, 2022",
   "image": "",
-  "total": 2643616,
+  "total": 2654406,
   "monthly": [
     {
       "period": "2025-07",
@@ -29,6 +29,10 @@
     {
       "period": "2026-09",
       "views": 32618
+    },
+    {
+      "period": "2026-12",
+      "views": 10790
     }
   ],
   "yearly": [
@@ -38,7 +42,7 @@
     },
     {
       "period": "2026",
-      "views": 1285009
+      "views": 1295799
     }
   ]
 }

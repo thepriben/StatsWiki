@@ -4,7 +4,7 @@
   "title": "Moana_(2016_film)",
   "description": "2016 animated film directed by John Musker and Ron Clements",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Moana.svg?width=64",
-  "total": 10577476,
+  "total": 10592501,
   "monthly": [
     {
       "period": "2016-06",
@@ -181,6 +181,10 @@
     {
       "period": "2026-07",
       "views": 241506
+    },
+    {
+      "period": "2026-12",
+      "views": 15025
     }
   ],
   "yearly": [
@@ -226,7 +230,7 @@
     },
     {
       "period": "2026",
-      "views": 267220
+      "views": 282245
     }
   ]
 }

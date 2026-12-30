@@ -4,7 +4,7 @@
   "title": "Gerónimo_Rulli",
   "description": "Argentine association football player",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Geronimo_Rulli_Argentina_v_Spain_19_July_2026-267_%28cropped%29.jpg?width=64",
-  "total": 84611,
+  "total": 110994,
   "monthly": [
     {
       "period": "2021-05",
@@ -21,6 +21,10 @@
     {
       "period": "2026-08",
       "views": 15722
+    },
+    {
+      "period": "2026-12",
+      "views": 26383
     }
   ],
   "yearly": [
@@ -34,7 +38,7 @@
     },
     {
       "period": "2026",
-      "views": 15722
+      "views": 42105
     }
   ]
 }

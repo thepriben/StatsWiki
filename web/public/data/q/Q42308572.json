@@ -4,7 +4,7 @@
   "title": "Equanimeous_St._Brown",
   "description": "American football player from the United States",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Equanimeous_St._Brown_Packers_%2851632140970%29_%28cropped%29.jpg?width=64",
-  "total": 347764,
+  "total": 356552,
   "monthly": [
     {
       "period": "2018-04",
@@ -73,6 +73,10 @@
     {
       "period": "2026-11",
       "views": 51404
+    },
+    {
+      "period": "2026-12",
+      "views": 8788
     }
   ],
   "yearly": [
@@ -102,7 +106,7 @@
     },
     {
       "period": "2026",
-      "views": 59671
+      "views": 68459
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "DeMar_DeRozan",
   "description": "American basketball player (born 1989)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/DeMar_DeRozan_2022.jpg?width=64",
-  "total": 1463499,
+  "total": 1473627,
   "monthly": [
     {
       "period": "2016-02",
@@ -109,6 +109,10 @@
     {
       "period": "2026-08",
       "views": 20794
+    },
+    {
+      "period": "2026-12",
+      "views": 10128
     }
   ],
   "yearly": [
@@ -146,7 +150,7 @@
     },
     {
       "period": "2026",
-      "views": 55531
+      "views": 65659
     }
   ]
 }

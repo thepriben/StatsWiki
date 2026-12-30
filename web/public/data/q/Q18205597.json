@@ -4,7 +4,7 @@
   "title": "Daniel_Correa",
   "description": "Brazilian footballer",
   "image": "",
-  "total": 188872,
+  "total": 213928,
   "monthly": [
     {
       "period": "2018-10",
@@ -25,6 +25,10 @@
     {
       "period": "2026-11",
       "views": 88094
+    },
+    {
+      "period": "2026-12",
+      "views": 25056
     }
   ],
   "yearly": [
@@ -34,7 +38,7 @@
     },
     {
       "period": "2026",
-      "views": 117146
+      "views": 142202
     }
   ]
 }

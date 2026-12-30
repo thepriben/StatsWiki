@@ -4,7 +4,7 @@
   "title": "Rhys_Ifans",
   "description": "Welsh actor",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Rhys_Ifans_2011_cropped.jpg?width=64",
-  "total": 1061498,
+  "total": 1087490,
   "monthly": [
     {
       "period": "2016-04",
@@ -61,6 +61,10 @@
     {
       "period": "2026-06",
       "views": 8782
+    },
+    {
+      "period": "2026-12",
+      "views": 25992
     }
   ],
   "yearly": [
@@ -86,7 +90,7 @@
     },
     {
       "period": "2026",
-      "views": 8782
+      "views": 34774
     }
   ]
 }

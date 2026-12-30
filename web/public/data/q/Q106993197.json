@@ -4,7 +4,7 @@
   "title": "Jaxson_Dart",
   "description": "American football quarterback",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Jaxson_Dart_1_31_2025.jpg?width=64",
-  "total": 2006471,
+  "total": 2014885,
   "monthly": [
     {
       "period": "2023-12",
@@ -65,6 +65,10 @@
     {
       "period": "2026-11",
       "views": 12451
+    },
+    {
+      "period": "2026-12",
+      "views": 8414
     }
   ],
   "yearly": [
@@ -82,7 +86,7 @@
     },
     {
       "period": "2026",
-      "views": 495442
+      "views": 503856
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Unthinkable",
   "description": "2010 film directed by Gregor Jordan",
   "image": "",
-  "total": 501324,
+  "total": 511572,
   "monthly": [
     {
       "period": "2023-10",
@@ -37,6 +37,10 @@
     {
       "period": "2026-10",
       "views": 9154
+    },
+    {
+      "period": "2026-12",
+      "views": 10248
     }
   ],
   "yearly": [
@@ -54,7 +58,7 @@
     },
     {
       "period": "2026",
-      "views": 9154
+      "views": 19402
     }
   ]
 }

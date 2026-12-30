@@ -4,7 +4,7 @@
   "title": "Ryan_Seacrest",
   "description": "American television and radio presenter (born 1974)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ryan_Seacrest_%282019%29.jpg?width=64",
-  "total": 2507829,
+  "total": 2518821,
   "monthly": [
     {
       "period": "2015-12",
@@ -217,6 +217,10 @@
     {
       "period": "2026-11",
       "views": 19199
+    },
+    {
+      "period": "2026-12",
+      "views": 10992
     }
   ],
   "yearly": [
@@ -266,7 +270,7 @@
     },
     {
       "period": "2026",
-      "views": 164174
+      "views": 175166
     }
   ]
 }

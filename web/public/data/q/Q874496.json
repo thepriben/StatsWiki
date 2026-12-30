@@ -4,7 +4,7 @@
   "title": "The_Poseidon_Adventure_(1972_film)",
   "description": "1972 film by Ronald Neame",
   "image": "",
-  "total": 95496,
+  "total": 104388,
   "monthly": [
     {
       "period": "2017-05",
@@ -29,6 +29,10 @@
     {
       "period": "2026-06",
       "views": 14515
+    },
+    {
+      "period": "2026-12",
+      "views": 8892
     }
   ],
   "yearly": [
@@ -54,7 +58,7 @@
     },
     {
       "period": "2026",
-      "views": 14515
+      "views": 23407
     }
   ]
 }

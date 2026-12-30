@@ -4,7 +4,7 @@
   "title": "Kristaps_Porziņģis",
   "description": "Latvian basketball player (born 1995)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Kristaps_Porzi%C5%86%C4%A3is_2022.jpg?width=64",
-  "total": 2205255,
+  "total": 2221801,
   "monthly": [
     {
       "period": "2015-10",
@@ -161,6 +161,10 @@
     {
       "period": "2026-11",
       "views": 17105
+    },
+    {
+      "period": "2026-12",
+      "views": 16546
     }
   ],
   "yearly": [
@@ -210,7 +214,7 @@
     },
     {
       "period": "2026",
-      "views": 137842
+      "views": 154388
     }
   ]
 }

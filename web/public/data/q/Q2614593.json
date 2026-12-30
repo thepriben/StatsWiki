@@ -2,9 +2,9 @@
   "qid": "Q2614593",
   "label": "Draymond Green",
   "title": "Draymond_Green",
-  "description": "American basketball player",
+  "description": "American basketball player (born 1990)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Draymond_Green_2019.jpg?width=64",
-  "total": 3143875,
+  "total": 3192275,
   "monthly": [
     {
       "period": "2015-12",
@@ -177,6 +177,10 @@
     {
       "period": "2026-06",
       "views": 19925
+    },
+    {
+      "period": "2026-12",
+      "views": 48400
     }
   ],
   "yearly": [
@@ -222,7 +226,7 @@
     },
     {
       "period": "2026",
-      "views": 180536
+      "views": 228936
     }
   ]
 }

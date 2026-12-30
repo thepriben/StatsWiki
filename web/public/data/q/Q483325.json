@@ -4,7 +4,7 @@
   "title": "Ellen_DeGeneres",
   "description": "American comedian, television host, actress, and writer (born 1958)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ellen_DeGeneres_2011.jpg?width=64",
-  "total": 16293999,
+  "total": 16302240,
   "monthly": [
     {
       "period": "2015-08",
@@ -341,6 +341,10 @@
     {
       "period": "2026-11",
       "views": 16041
+    },
+    {
+      "period": "2026-12",
+      "views": 8241
     }
   ],
   "yearly": [
@@ -390,7 +394,7 @@
     },
     {
       "period": "2026",
-      "views": 111173
+      "views": 119414
     }
   ]
 }

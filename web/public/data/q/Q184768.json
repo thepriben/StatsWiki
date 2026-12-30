@@ -4,7 +4,7 @@
   "title": "The_Godfather_Part_II",
   "description": "1974 film by Francis Ford Coppola",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Godfather_2_logo.svg?width=64",
-  "total": 1488344,
+  "total": 1497821,
   "monthly": [
     {
       "period": "2015-08",
@@ -217,6 +217,10 @@
     {
       "period": "2026-08",
       "views": 10186
+    },
+    {
+      "period": "2026-12",
+      "views": 9477
     }
   ],
   "yearly": [
@@ -266,7 +270,7 @@
     },
     {
       "period": "2026",
-      "views": 51324
+      "views": 60801
     }
   ]
 }
