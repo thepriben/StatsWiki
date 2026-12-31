@@ -4,7 +4,7 @@
   "title": "Web_scraping",
   "description": "data scraping used for extracting data from websites",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Scrapp.jpg?width=64",
-  "total": 52178790,
+  "total": 52189743,
   "monthly": [
     {
       "period": "2015-10",
@@ -41,6 +41,10 @@
     {
       "period": "2026-10",
       "views": 34886
+    },
+    {
+      "period": "2026-12",
+      "views": 10953
     }
   ],
   "yearly": [
@@ -58,7 +62,7 @@
     },
     {
       "period": "2026",
-      "views": 34886
+      "views": 45839
     }
   ]
 }

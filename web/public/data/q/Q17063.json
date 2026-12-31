@@ -4,7 +4,7 @@
   "title": "Mayotte",
   "description": "French overseas region and department located in the Indian Ocean",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mayotte%2C_vue_par_Sentinel_2_%28cropped%29.jpg?width=64",
-  "total": 251515,
+  "total": 262678,
   "monthly": [
     {
       "period": "2018-11",
@@ -25,6 +25,10 @@
     {
       "period": "2026-07",
       "views": 13068
+    },
+    {
+      "period": "2026-12",
+      "views": 11163
     }
   ],
   "yearly": [
@@ -46,7 +50,7 @@
     },
     {
       "period": "2026",
-      "views": 13068
+      "views": 24231
     }
   ]
 }

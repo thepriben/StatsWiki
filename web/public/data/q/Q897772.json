@@ -1,0 +1,52 @@
+{
+  "qid": "Q897772",
+  "label": "Iroquois Theatre fire",
+  "title": "Iroquois_Theatre_fire",
+  "description": "deadliest theater fire and the deadliest single-building fire in United States history",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/IroquoisTheater.jpg?width=64",
+  "total": 86586,
+  "monthly": [
+    {
+      "period": "2016-12",
+      "views": 14553
+    },
+    {
+      "period": "2018-06",
+      "views": 36037
+    },
+    {
+      "period": "2019-12",
+      "views": 12846
+    },
+    {
+      "period": "2022-12",
+      "views": 12319
+    },
+    {
+      "period": "2026-12",
+      "views": 10831
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2016",
+      "views": 14553
+    },
+    {
+      "period": "2018",
+      "views": 36037
+    },
+    {
+      "period": "2019",
+      "views": 12846
+    },
+    {
+      "period": "2022",
+      "views": 12319
+    },
+    {
+      "period": "2026",
+      "views": 10831
+    }
+  ]
+}

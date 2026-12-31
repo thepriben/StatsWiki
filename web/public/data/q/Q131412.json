@@ -4,7 +4,7 @@
   "title": "Mary,_Queen_of_Scots",
   "description": "Queen of Scotland from 1542 to 1567 (1542–1587)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mary_Queen_of_Scots_Blairs_Museum.jpg?width=64",
-  "total": 41178196,
+  "total": 41187389,
   "monthly": [
     {
       "period": "2015-08",
@@ -505,6 +505,10 @@
     {
       "period": "2026-10",
       "views": 8594
+    },
+    {
+      "period": "2026-12",
+      "views": 9193
     }
   ],
   "yearly": [
@@ -554,7 +558,7 @@
     },
     {
       "period": "2026",
-      "views": 190449
+      "views": 199642
     }
   ]
 }

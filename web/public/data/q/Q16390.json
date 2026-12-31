@@ -4,7 +4,7 @@
   "title": "Humphrey_Bogart",
   "description": "American actor (1899–1957)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Humphrey_Bogart_1945.JPG?width=64",
-  "total": 1422413,
+  "total": 1431010,
   "monthly": [
     {
       "period": "2015-08",
@@ -245,6 +245,10 @@
     {
       "period": "2026-09",
       "views": 13014
+    },
+    {
+      "period": "2026-12",
+      "views": 8597
     }
   ],
   "yearly": [
@@ -294,7 +298,7 @@
     },
     {
       "period": "2026",
-      "views": 64626
+      "views": 73223
     }
   ]
 }

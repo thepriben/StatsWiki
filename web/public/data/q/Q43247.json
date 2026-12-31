@@ -4,7 +4,7 @@
   "title": "Ingrid_Bergman",
   "description": "Swedish actress (1915–1982)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ingrid_Bergman_The_Constant_Wife_1975_%28cropped%29.JPG?width=64",
-  "total": 1267895,
+  "total": 1279158,
   "monthly": [
     {
       "period": "2015-08",
@@ -225,6 +225,10 @@
     {
       "period": "2026-11",
       "views": 9550
+    },
+    {
+      "period": "2026-12",
+      "views": 11263
     }
   ],
   "yearly": [
@@ -274,7 +278,7 @@
     },
     {
       "period": "2026",
-      "views": 20003
+      "views": 31266
     }
   ]
 }

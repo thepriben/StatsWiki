@@ -4,7 +4,7 @@
   "title": "Jean_Grey",
   "description": "Marvel Comics fictional character",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean_Grey_2015_Calgary_Expo_%E2%80%93_Calgary_Comic_%26_Entertainment_Expo_%2817031961118%29.jpg?width=64",
-  "total": 2110365,
+  "total": 2118645,
   "monthly": [
     {
       "period": "2016-05",
@@ -57,6 +57,10 @@
     {
       "period": "2026-10",
       "views": 8499
+    },
+    {
+      "period": "2026-12",
+      "views": 8280
     }
   ],
   "yearly": [
@@ -82,7 +86,7 @@
     },
     {
       "period": "2026",
-      "views": 1046477
+      "views": 1054757
     }
   ]
 }

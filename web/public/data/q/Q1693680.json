@@ -4,7 +4,7 @@
   "title": "Nikita_Kucherov",
   "description": "Russian ice hockey player",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Nikita_Kucherov_140103.png?width=64",
-  "total": 66315,
+  "total": 75983,
   "monthly": [
     {
       "period": "2021-06",
@@ -17,6 +17,10 @@
     {
       "period": "2026-10",
       "views": 17888
+    },
+    {
+      "period": "2026-12",
+      "views": 9668
     }
   ],
   "yearly": [
@@ -26,7 +30,7 @@
     },
     {
       "period": "2026",
-      "views": 17888
+      "views": 27556
     }
   ]
 }

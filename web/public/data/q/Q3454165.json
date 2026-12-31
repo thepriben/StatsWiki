@@ -4,7 +4,7 @@
   "title": "Kevin_Bacon",
   "description": "American actor (born 1958)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Kevin_Bacon.jpg?width=64",
-  "total": 4364867,
+  "total": 4373639,
   "monthly": [
     {
       "period": "2015-07",
@@ -269,6 +269,10 @@
     {
       "period": "2026-08",
       "views": 8073
+    },
+    {
+      "period": "2026-12",
+      "views": 8772
     }
   ],
   "yearly": [
@@ -318,7 +322,7 @@
     },
     {
       "period": "2026",
-      "views": 122512
+      "views": 131284
     }
   ]
 }

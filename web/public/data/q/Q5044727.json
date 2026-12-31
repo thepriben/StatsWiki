@@ -4,7 +4,7 @@
   "title": "Carole_Radziwill",
   "description": "American journalist, author",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Caroles_picture.png?width=64",
-  "total": 744825,
+  "total": 755151,
   "monthly": [
     {
       "period": "2015-07",
@@ -69,6 +69,10 @@
     {
       "period": "2026-10",
       "views": 23700
+    },
+    {
+      "period": "2026-12",
+      "views": 10326
     }
   ],
   "yearly": [
@@ -98,7 +102,7 @@
     },
     {
       "period": "2026",
-      "views": 271315
+      "views": 281641
     }
   ]
 }

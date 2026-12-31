@@ -4,7 +4,7 @@
   "title": "Gilda_Radner",
   "description": "American actress and comedian (1946–1989)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Gilda_Radner_-_1980.jpg?width=64",
-  "total": 2202110,
+  "total": 2216203,
   "monthly": [
     {
       "period": "2015-11",
@@ -105,6 +105,10 @@
     {
       "period": "2026-10",
       "views": 7577
+    },
+    {
+      "period": "2026-12",
+      "views": 14093
     }
   ],
   "yearly": [
@@ -150,7 +154,7 @@
     },
     {
       "period": "2026",
-      "views": 28240
+      "views": 42333
     }
   ]
 }

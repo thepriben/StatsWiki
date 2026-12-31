@@ -4,7 +4,7 @@
   "title": "Jane_Birkin",
   "description": "British-French actress and singer (1946–2023)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Flickr_-_nicogenin_-_Jane_Birkin_66%C3%A8me_Festival_de_Venise_%28Mostra%29.jpg?width=64",
-  "total": 2125398,
+  "total": 2133695,
   "monthly": [
     {
       "period": "2015-07",
@@ -73,6 +73,10 @@
     {
       "period": "2026-11",
       "views": 8014
+    },
+    {
+      "period": "2026-12",
+      "views": 8297
     }
   ],
   "yearly": [
@@ -110,7 +114,7 @@
     },
     {
       "period": "2026",
-      "views": 17467
+      "views": 25764
     }
   ]
 }

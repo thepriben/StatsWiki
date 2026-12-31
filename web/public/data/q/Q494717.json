@@ -4,7 +4,7 @@
   "title": "Exo_(band)",
   "description": "South Korean boy band",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Exo_monster_160618_suwon.png?width=64",
-  "total": 25434867,
+  "total": 25509083,
   "monthly": [
     {
       "period": "2016-06",
@@ -121,6 +121,18 @@
     {
       "period": "2020-08",
       "views": 14759
+    },
+    {
+      "period": "2023-06",
+      "views": 24142
+    },
+    {
+      "period": "2024-06",
+      "views": 24878
+    },
+    {
+      "period": "2026-12",
+      "views": 25196
     }
   ],
   "yearly": [
@@ -143,6 +155,18 @@
     {
       "period": "2020",
       "views": 32017
+    },
+    {
+      "period": "2023",
+      "views": 24142
+    },
+    {
+      "period": "2024",
+      "views": 24878
+    },
+    {
+      "period": "2026",
+      "views": 25196
     }
   ]
 }

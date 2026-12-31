@@ -4,7 +4,7 @@
   "title": "Spartacus_(film)",
   "description": "1960 film directed by Stanley Kubrick",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Spartacus_-_1960_-_poster.png?width=64",
-  "total": 286836,
+  "total": 298767,
   "monthly": [
     {
       "period": "2016-03",
@@ -53,6 +53,10 @@
     {
       "period": "2026-09",
       "views": 11637
+    },
+    {
+      "period": "2026-12",
+      "views": 11931
     }
   ],
   "yearly": [
@@ -82,7 +86,7 @@
     },
     {
       "period": "2026",
-      "views": 11637
+      "views": 23568
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Casablanca_(film)",
   "description": "1942 film directed by Michael Curtiz",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Bergman_%26_Bogart_Casablanca_still.jpg?width=64",
-  "total": 965863,
+  "total": 975776,
   "monthly": [
     {
       "period": "2015-08",
@@ -189,6 +189,10 @@
     {
       "period": "2026-08",
       "views": 9390
+    },
+    {
+      "period": "2026-12",
+      "views": 9913
     }
   ],
   "yearly": [
@@ -234,7 +238,7 @@
     },
     {
       "period": "2026",
-      "views": 85540
+      "views": 95453
     }
   ]
 }

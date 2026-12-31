@@ -4,7 +4,7 @@
   "title": "2023_NFL_draft",
   "description": "88th annual meeting of National Football League franchises to select newly eligible players",
   "image": "",
-  "total": 528543,
+  "total": 537233,
   "monthly": [
     {
       "period": "2024-04",
@@ -61,6 +61,10 @@
     {
       "period": "2026-10",
       "views": 15498
+    },
+    {
+      "period": "2026-12",
+      "views": 8690
     }
   ],
   "yearly": [
@@ -74,7 +78,7 @@
     },
     {
       "period": "2026",
-      "views": 124197
+      "views": 132887
     }
   ]
 }

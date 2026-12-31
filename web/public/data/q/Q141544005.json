@@ -4,7 +4,7 @@
   "title": "Turhan_Mildon",
   "description": "Turkish businessman",
   "image": "",
-  "total": 92498,
+  "total": 105868,
   "monthly": [
     {
       "period": "2026-10",
@@ -13,12 +13,16 @@
     {
       "period": "2026-11",
       "views": 21427
+    },
+    {
+      "period": "2026-12",
+      "views": 13370
     }
   ],
   "yearly": [
     {
       "period": "2026",
-      "views": 92498
+      "views": 105868
     }
   ]
 }
