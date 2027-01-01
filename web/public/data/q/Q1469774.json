@@ -4,7 +4,7 @@
   "title": "On_the_Beach_(1959_film)",
   "description": "1959 film by Stanley Kramer",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Peck_Gardner_On_the_Beach_Publicity_Photo.jpg?width=64",
-  "total": 90666,
+  "total": 100123,
   "monthly": [
     {
       "period": "2016-04",
@@ -29,6 +29,10 @@
     {
       "period": "2026-06",
       "views": 10870
+    },
+    {
+      "period": "2026-12",
+      "views": 9457
     }
   ],
   "yearly": [
@@ -50,7 +54,7 @@
     },
     {
       "period": "2026",
-      "views": 31307
+      "views": 40764
     }
   ]
 }

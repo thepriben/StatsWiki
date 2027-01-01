@@ -4,7 +4,7 @@
   "title": "Sean_Penn",
   "description": "American actor and filmmaker (born 1960)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Superpower_%282023%29-60535.jpg?width=64",
-  "total": 8368794,
+  "total": 8377521,
   "monthly": [
     {
       "period": "2015-07",
@@ -333,6 +333,10 @@
     {
       "period": "2026-10",
       "views": 14366
+    },
+    {
+      "period": "2026-12",
+      "views": 8727
     }
   ],
   "yearly": [
@@ -382,7 +386,7 @@
     },
     {
       "period": "2026",
-      "views": 1875772
+      "views": 1884499
     }
   ]
 }

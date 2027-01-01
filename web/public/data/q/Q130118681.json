@@ -4,7 +4,7 @@
   "title": "Marty_Supreme",
   "description": "2025 film directed by Josh Safdie",
   "image": "",
-  "total": 9447931,
+  "total": 9455946,
   "monthly": [
     {
       "period": "2025-03",
@@ -61,6 +61,10 @@
     {
       "period": "2026-11",
       "views": 17909
+    },
+    {
+      "period": "2026-12",
+      "views": 8015
     }
   ],
   "yearly": [
@@ -70,7 +74,7 @@
     },
     {
       "period": "2026",
-      "views": 6330727
+      "views": 6338742
     }
   ]
 }

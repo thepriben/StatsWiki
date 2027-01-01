@@ -1,0 +1,88 @@
+{
+  "qid": "Q775970",
+  "label": "The Full Monty",
+  "title": "The_Full_Monty",
+  "description": "1997 film directed by Peter Cattaneo",
+  "image": "",
+  "total": 190450,
+  "monthly": [
+    {
+      "period": "2017-02",
+      "views": 10217
+    },
+    {
+      "period": "2017-09",
+      "views": 24180
+    },
+    {
+      "period": "2018-06",
+      "views": 9672
+    },
+    {
+      "period": "2019-05",
+      "views": 16956
+    },
+    {
+      "period": "2020-05",
+      "views": 21146
+    },
+    {
+      "period": "2021-12",
+      "views": 13937
+    },
+    {
+      "period": "2023-06",
+      "views": 31214
+    },
+    {
+      "period": "2023-07",
+      "views": 12451
+    },
+    {
+      "period": "2023-12",
+      "views": 19712
+    },
+    {
+      "period": "2025-12",
+      "views": 16314
+    },
+    {
+      "period": "2026-12",
+      "views": 14651
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2017",
+      "views": 34397
+    },
+    {
+      "period": "2018",
+      "views": 9672
+    },
+    {
+      "period": "2019",
+      "views": 16956
+    },
+    {
+      "period": "2020",
+      "views": 21146
+    },
+    {
+      "period": "2021",
+      "views": 13937
+    },
+    {
+      "period": "2023",
+      "views": 63377
+    },
+    {
+      "period": "2025",
+      "views": 16314
+    },
+    {
+      "period": "2026",
+      "views": 14651
+    }
+  ]
+}

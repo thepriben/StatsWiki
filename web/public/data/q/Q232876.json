@@ -4,7 +4,7 @@
   "title": "Diana_Rigg",
   "description": "English actress (1938–2020)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Diana_Rigg_1973_%283%29.jpg?width=64",
-  "total": 2051123,
+  "total": 2059343,
   "monthly": [
     {
       "period": "2015-11",
@@ -105,6 +105,10 @@
     {
       "period": "2026-09",
       "views": 9114
+    },
+    {
+      "period": "2026-12",
+      "views": 8220
     }
   ],
   "yearly": [
@@ -150,7 +154,7 @@
     },
     {
       "period": "2026",
-      "views": 60799
+      "views": 69019
     }
   ]
 }

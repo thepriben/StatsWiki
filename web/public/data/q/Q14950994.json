@@ -4,7 +4,7 @@
   "title": "Matt_Rhule",
   "description": "American football player and coach (born 1975)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/2017-0718-Big12MD-MattRhule.jpg?width=64",
-  "total": 1357926,
+  "total": 1368918,
   "monthly": [
     {
       "period": "2015-11",
@@ -93,6 +93,10 @@
     {
       "period": "2026-11",
       "views": 11870
+    },
+    {
+      "period": "2026-12",
+      "views": 10992
     }
   ],
   "yearly": [
@@ -138,7 +142,7 @@
     },
     {
       "period": "2026",
-      "views": 31972
+      "views": 42964
     }
   ]
 }

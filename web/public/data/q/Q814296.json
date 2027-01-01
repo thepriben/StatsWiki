@@ -1,0 +1,56 @@
+{
+  "qid": "Q814296",
+  "label": "Brief Encounter",
+  "title": "Brief_Encounter",
+  "description": "1945 film directed by David Lean",
+  "image": "",
+  "total": 80682,
+  "monthly": [
+    {
+      "period": "2020-11",
+      "views": 13999
+    },
+    {
+      "period": "2023-07",
+      "views": 12430
+    },
+    {
+      "period": "2023-12",
+      "views": 15176
+    },
+    {
+      "period": "2024-12",
+      "views": 12733
+    },
+    {
+      "period": "2025-09",
+      "views": 18526
+    },
+    {
+      "period": "2026-12",
+      "views": 7818
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2020",
+      "views": 13999
+    },
+    {
+      "period": "2023",
+      "views": 27606
+    },
+    {
+      "period": "2024",
+      "views": 12733
+    },
+    {
+      "period": "2025",
+      "views": 18526
+    },
+    {
+      "period": "2026",
+      "views": 7818
+    }
+  ]
+}

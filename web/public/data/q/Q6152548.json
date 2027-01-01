@@ -3,8 +3,8 @@
   "label": "Jane McDonald",
   "title": "Jane_McDonald",
   "description": "English singer and television presenter",
-  "image": "",
-  "total": 852001,
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/20260830_194500cr_Jane_McDonald_in_Blackpool.jpg?width=64",
+  "total": 881430,
   "monthly": [
     {
       "period": "2017-02",
@@ -133,6 +133,10 @@
     {
       "period": "2026-06",
       "views": 10778
+    },
+    {
+      "period": "2026-12",
+      "views": 29429
     }
   ],
   "yearly": [
@@ -170,7 +174,7 @@
     },
     {
       "period": "2026",
-      "views": 23637
+      "views": 53066
     }
   ]
 }

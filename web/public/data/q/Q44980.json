@@ -4,7 +4,7 @@
   "title": "Alex_Ferguson",
   "description": "Scottish association football manager and player",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Alex_Ferguson.jpg?width=64",
-  "total": 2666173,
+  "total": 2674735,
   "monthly": [
     {
       "period": "2015-09",
@@ -197,6 +197,10 @@
     {
       "period": "2026-11",
       "views": 35697
+    },
+    {
+      "period": "2026-12",
+      "views": 8562
     }
   ],
   "yearly": [
@@ -246,7 +250,7 @@
     },
     {
       "period": "2026",
-      "views": 315179
+      "views": 323741
     }
   ]
 }

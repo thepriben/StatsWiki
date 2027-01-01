@@ -4,7 +4,7 @@
   "title": "Pro_Bowl",
   "description": "National Football League (NFL) all-star game",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Pro_Bowl_2007_action.jpg?width=64",
-  "total": 1035711,
+  "total": 1044684,
   "monthly": [
     {
       "period": "2015-12",
@@ -89,6 +89,10 @@
     {
       "period": "2026-08",
       "views": 8085
+    },
+    {
+      "period": "2026-12",
+      "views": 8973
     }
   ],
   "yearly": [
@@ -138,7 +142,7 @@
     },
     {
       "period": "2026",
-      "views": 28611
+      "views": 37584
     }
   ]
 }

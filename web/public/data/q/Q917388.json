@@ -1,0 +1,40 @@
+{
+  "qid": "Q917388",
+  "label": "Marlboro Man",
+  "title": "Marlboro_Man",
+  "description": "fictional character use to sell cigarettes",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Domy_Towarowe_Centrum.jpg?width=64",
+  "total": 80180,
+  "monthly": [
+    {
+      "period": "2016-10",
+      "views": 19324
+    },
+    {
+      "period": "2019-11",
+      "views": 30381
+    },
+    {
+      "period": "2026-01",
+      "views": 10468
+    },
+    {
+      "period": "2026-12",
+      "views": 20007
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2016",
+      "views": 19324
+    },
+    {
+      "period": "2019",
+      "views": 30381
+    },
+    {
+      "period": "2026",
+      "views": 30475
+    }
+  ]
+}

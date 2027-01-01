@@ -4,7 +4,7 @@
   "title": "Joe_O'Cearuill",
   "description": "Irish footballer (born 1987)",
   "image": "",
-  "total": 332748,
+  "total": 342921,
   "monthly": [
     {
       "period": "2026-09",
@@ -13,12 +13,16 @@
     {
       "period": "2026-11",
       "views": 52735
+    },
+    {
+      "period": "2026-12",
+      "views": 10173
     }
   ],
   "yearly": [
     {
       "period": "2026",
-      "views": 332748
+      "views": 342921
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Deaths_in_2025",
   "description": "deaths of notable people, organised by year",
   "image": "",
-  "total": 419111077,
+  "total": 467863157,
   "monthly": [
     {
       "period": "2015-07",
@@ -512,11 +512,51 @@
     },
     {
       "period": "2026-01",
-      "views": 444655
+      "views": 4332880
+    },
+    {
+      "period": "2026-02",
+      "views": 3663738
+    },
+    {
+      "period": "2026-03",
+      "views": 4216699
+    },
+    {
+      "period": "2026-04",
+      "views": 3850433
+    },
+    {
+      "period": "2026-05",
+      "views": 4039786
+    },
+    {
+      "period": "2026-06",
+      "views": 4065650
+    },
+    {
+      "period": "2026-07",
+      "views": 4304598
+    },
+    {
+      "period": "2026-08",
+      "views": 4305210
+    },
+    {
+      "period": "2026-09",
+      "views": 4107397
+    },
+    {
+      "period": "2026-10",
+      "views": 3970853
+    },
+    {
+      "period": "2026-11",
+      "views": 3760842
     },
     {
       "period": "2026-12",
-      "views": 9834
+      "views": 4588483
     }
   ],
   "yearly": [
@@ -566,7 +606,7 @@
     },
     {
       "period": "2026",
-      "views": 454489
+      "views": 49206569
     }
   ]
 }

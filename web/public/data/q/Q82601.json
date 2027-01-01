@@ -1,0 +1,28 @@
+{
+  "qid": "Q82601",
+  "label": "Tierra del Fuego",
+  "title": "Tierra_del_Fuego",
+  "description": "archipelago off the south of South America",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/NASA_Tierra_del_Fuego_image.jpg?width=64",
+  "total": 31411,
+  "monthly": [
+    {
+      "period": "2022-07",
+      "views": 9559
+    },
+    {
+      "period": "2026-12",
+      "views": 21852
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2022",
+      "views": 9559
+    },
+    {
+      "period": "2026",
+      "views": 21852
+    }
+  ]
+}

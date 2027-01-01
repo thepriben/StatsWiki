@@ -4,7 +4,7 @@
   "title": "The_Towering_Inferno",
   "description": "1974 film directed by John Guillermin",
   "image": "",
-  "total": 99851,
+  "total": 127389,
   "monthly": [
     {
       "period": "2017-02",
@@ -17,6 +17,10 @@
     {
       "period": "2026-07",
       "views": 11601
+    },
+    {
+      "period": "2026-12",
+      "views": 27538
     }
   ],
   "yearly": [
@@ -26,7 +30,7 @@
     },
     {
       "period": "2026",
-      "views": 43139
+      "views": 70677
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "List_of_highest-grossing_actors",
   "description": "Wikimedia list article",
   "image": "",
-  "total": 250274,
+  "total": 259375,
   "monthly": [
     {
       "period": "2021-10",
@@ -41,6 +41,10 @@
     {
       "period": "2026-09",
       "views": 67537
+    },
+    {
+      "period": "2026-12",
+      "views": 9101
     }
   ],
   "yearly": [
@@ -58,7 +62,7 @@
     },
     {
       "period": "2026",
-      "views": 134480
+      "views": 143581
     }
   ]
 }

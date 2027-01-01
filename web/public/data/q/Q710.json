@@ -4,7 +4,7 @@
   "title": "Kiribati",
   "description": "island sovereign state in the central Pacific Ocean",
   "image": "",
-  "total": 1354750,
+  "total": 1380866,
   "monthly": [
     {
       "period": "2015-12",
@@ -137,6 +137,10 @@
     {
       "period": "2026-09",
       "views": 42258
+    },
+    {
+      "period": "2026-12",
+      "views": 26116
     }
   ],
   "yearly": [
@@ -182,7 +186,7 @@
     },
     {
       "period": "2026",
-      "views": 169061
+      "views": 195177
     }
   ]
 }

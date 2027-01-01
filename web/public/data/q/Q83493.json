@@ -4,7 +4,7 @@
   "title": "Susan_Boyle",
   "description": "British singer",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Susan_Boyle_Nov_2009.jpg?width=64",
-  "total": 959010,
+  "total": 979067,
   "monthly": [
     {
       "period": "2015-08",
@@ -85,6 +85,10 @@
     {
       "period": "2026-08",
       "views": 53831
+    },
+    {
+      "period": "2026-12",
+      "views": 20057
     }
   ],
   "yearly": [
@@ -118,7 +122,7 @@
     },
     {
       "period": "2026",
-      "views": 116103
+      "views": 136160
     }
   ]
 }

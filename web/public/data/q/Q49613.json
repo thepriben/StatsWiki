@@ -2,9 +2,9 @@
   "qid": "Q49613",
   "label": "2026",
   "title": "2026",
-  "description": "current calendar year",
+  "description": "calendar year",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/2026-01-03_New-Year-illustration_by-David-Revoy.jpg?width=64",
-  "total": 3068730,
+  "total": 3099701,
   "monthly": [
     {
       "period": "2025-12",
@@ -56,7 +56,7 @@
     },
     {
       "period": "2026-12",
-      "views": 270316
+      "views": 301287
     }
   ],
   "yearly": [
@@ -66,7 +66,7 @@
     },
     {
       "period": "2026",
-      "views": 3010794
+      "views": 3041765
     }
   ]
 }

@@ -1,0 +1,88 @@
+{
+  "qid": "Q1411753",
+  "label": "Fiesta Bowl",
+  "title": "Fiesta_Bowl",
+  "description": "American college football tournament",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Fiesta_Bowl_2006_from_Flickr_81639095.jpg?width=64",
+  "total": 288333,
+  "monthly": [
+    {
+      "period": "2016-01",
+      "views": 24992
+    },
+    {
+      "period": "2016-12",
+      "views": 13636
+    },
+    {
+      "period": "2017-01",
+      "views": 24552
+    },
+    {
+      "period": "2017-12",
+      "views": 40969
+    },
+    {
+      "period": "2019-12",
+      "views": 57314
+    },
+    {
+      "period": "2022-01",
+      "views": 19625
+    },
+    {
+      "period": "2023-01",
+      "views": 22062
+    },
+    {
+      "period": "2024-01",
+      "views": 13916
+    },
+    {
+      "period": "2025-01",
+      "views": 32702
+    },
+    {
+      "period": "2026-01",
+      "views": 24541
+    },
+    {
+      "period": "2026-12",
+      "views": 14024
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2016",
+      "views": 38628
+    },
+    {
+      "period": "2017",
+      "views": 65521
+    },
+    {
+      "period": "2019",
+      "views": 57314
+    },
+    {
+      "period": "2022",
+      "views": 19625
+    },
+    {
+      "period": "2023",
+      "views": 22062
+    },
+    {
+      "period": "2024",
+      "views": 13916
+    },
+    {
+      "period": "2025",
+      "views": 32702
+    },
+    {
+      "period": "2026",
+      "views": 38565
+    }
+  ]
+}
