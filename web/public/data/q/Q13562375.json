@@ -4,7 +4,7 @@
   "title": "Jocelyn_Benson",
   "description": "American politician and attorney (born 1977)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Jocelyn_Benson_1.jpg?width=64",
-  "total": 221745,
+  "total": 242368,
   "monthly": [
     {
       "period": "2020-05",
@@ -25,6 +25,10 @@
     {
       "period": "2026-11",
       "views": 67775
+    },
+    {
+      "period": "2027-01",
+      "views": 20623
     }
   ],
   "yearly": [
@@ -35,6 +39,10 @@
     {
       "period": "2026",
       "views": 108038
+    },
+    {
+      "period": "2027",
+      "views": 20623
     }
   ]
 }

@@ -4,17 +4,25 @@
   "title": "Stove_(album)",
   "description": "2027 studio album by Lana Del Rey",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Stove_Lana_Del_Rey.png?width=64",
-  "total": 12884,
+  "total": 28284,
   "monthly": [
     {
       "period": "2026-12",
       "views": 12884
+    },
+    {
+      "period": "2027-01",
+      "views": 15400
     }
   ],
   "yearly": [
     {
       "period": "2026",
       "views": 12884
+    },
+    {
+      "period": "2027",
+      "views": 15400
     }
   ]
 }

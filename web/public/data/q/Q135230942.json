@@ -4,7 +4,7 @@
   "title": "Bear_Bachmeier",
   "description": "American football player",
   "image": "",
-  "total": 482554,
+  "total": 610667,
   "monthly": [
     {
       "period": "2025-09",
@@ -33,6 +33,10 @@
     {
       "period": "2026-12",
       "views": 96619
+    },
+    {
+      "period": "2027-01",
+      "views": 128113
     }
   ],
   "yearly": [
@@ -43,6 +47,10 @@
     {
       "period": "2026",
       "views": 279048
+    },
+    {
+      "period": "2027",
+      "views": 128113
     }
   ]
 }

@@ -4,17 +4,25 @@
   "title": "Literotica",
   "description": "erotic fiction website",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Literotica_logo.gif?width=64",
-  "total": 10332,
+  "total": 19669,
   "monthly": [
     {
       "period": "2026-12",
       "views": 10332
+    },
+    {
+      "period": "2027-01",
+      "views": 9337
     }
   ],
   "yearly": [
     {
       "period": "2026",
       "views": 10332
+    },
+    {
+      "period": "2027",
+      "views": 9337
     }
   ]
 }

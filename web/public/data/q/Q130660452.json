@@ -4,7 +4,7 @@
   "title": "Tuner_(film)",
   "description": "2025 film directed by Daniel Roher",
   "image": "",
-  "total": 146592,
+  "total": 157313,
   "monthly": [
     {
       "period": "2026-05",
@@ -25,12 +25,20 @@
     {
       "period": "2026-12",
       "views": 8490
+    },
+    {
+      "period": "2027-01",
+      "views": 10721
     }
   ],
   "yearly": [
     {
       "period": "2026",
       "views": 146592
+    },
+    {
+      "period": "2027",
+      "views": 10721
     }
   ]
 }

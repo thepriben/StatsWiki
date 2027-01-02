@@ -4,7 +4,7 @@
   "title": "Dune_(novel)",
   "description": "1965 science fiction novel by Frank Herbert",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Dune_by_Frank_Herbert_first_edition_cover.jpg?width=64",
-  "total": 11330220,
+  "total": 11349832,
   "monthly": [
     {
       "period": "2016-07",
@@ -125,6 +125,10 @@
     {
       "period": "2026-12",
       "views": 613721
+    },
+    {
+      "period": "2027-01",
+      "views": 19612
     }
   ],
   "yearly": [
@@ -167,6 +171,10 @@
     {
       "period": "2026",
       "views": 778043
+    },
+    {
+      "period": "2027",
+      "views": 19612
     }
   ]
 }

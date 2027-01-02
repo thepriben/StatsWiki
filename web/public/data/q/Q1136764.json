@@ -4,7 +4,7 @@
   "title": "Cotton_Bowl_(stadium)",
   "description": "stadium in Dallas, Texas, United States",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Cotton_Bowl.JPG?width=64",
-  "total": 364761,
+  "total": 378216,
   "monthly": [
     {
       "period": "2016-01",
@@ -69,6 +69,10 @@
     {
       "period": "2026-10",
       "views": 32884
+    },
+    {
+      "period": "2027-01",
+      "views": 13455
     }
   ],
   "yearly": [
@@ -111,6 +115,10 @@
     {
       "period": "2026",
       "views": 47088
+    },
+    {
+      "period": "2027",
+      "views": 13455
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Aadhaar",
   "description": "12-digit unique identity number for residents of India",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/A_sample_of_Aadhaar_card.jpg?width=64",
-  "total": 7795555,
+  "total": 7806595,
   "monthly": [
     {
       "period": "2018-09",
@@ -141,6 +141,10 @@
     {
       "period": "2026-12",
       "views": 382335
+    },
+    {
+      "period": "2027-01",
+      "views": 11040
     }
   ],
   "yearly": [
@@ -163,6 +167,10 @@
     {
       "period": "2026",
       "views": 578612
+    },
+    {
+      "period": "2027",
+      "views": 11040
     }
   ]
 }

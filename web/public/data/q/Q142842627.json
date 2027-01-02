@@ -4,17 +4,25 @@
   "title": "Irandu_Vaanam",
   "description": "film by Ram Kumar",
   "image": "",
-  "total": 917333,
+  "total": 1058536,
   "monthly": [
     {
       "period": "2026-12",
       "views": 917333
+    },
+    {
+      "period": "2027-01",
+      "views": 141203
     }
   ],
   "yearly": [
     {
       "period": "2026",
       "views": 917333
+    },
+    {
+      "period": "2027",
+      "views": 141203
     }
   ]
 }

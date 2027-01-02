@@ -4,7 +4,7 @@
   "title": "William_Shatner",
   "description": "Canadian actor (born 1931)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/William_Shatner_Photo_Op_GalaxyCon_Richmond_2026.jpg?width=64",
-  "total": 5511013,
+  "total": 5522122,
   "monthly": [
     {
       "period": "2015-11",
@@ -329,6 +329,10 @@
     {
       "period": "2026-12",
       "views": 170189
+    },
+    {
+      "period": "2027-01",
+      "views": 11109
     }
   ],
   "yearly": [
@@ -379,6 +383,10 @@
     {
       "period": "2026",
       "views": 1131421
+    },
+    {
+      "period": "2027",
+      "views": 11109
     }
   ]
 }

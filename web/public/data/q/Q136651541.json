@@ -4,7 +4,7 @@
   "title": "Rianne_Downey",
   "description": "musical artist",
   "image": "",
-  "total": 39878,
+  "total": 65549,
   "monthly": [
     {
       "period": "2026-08",
@@ -13,12 +13,20 @@
     {
       "period": "2026-12",
       "views": 8552
+    },
+    {
+      "period": "2027-01",
+      "views": 25671
     }
   ],
   "yearly": [
     {
       "period": "2026",
       "views": 39878
+    },
+    {
+      "period": "2027",
+      "views": 25671
     }
   ]
 }

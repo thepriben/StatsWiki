@@ -4,7 +4,7 @@
   "title": "Sam_Taylor-Johnson",
   "description": "British film director (born 1967)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Sam_Taylor-Wood_%26_Aaron_Johnson_%28cropped%29.jpg?width=64",
-  "total": 2573141,
+  "total": 2589181,
   "monthly": [
     {
       "period": "2015-08",
@@ -133,6 +133,10 @@
     {
       "period": "2026-12",
       "views": 123954
+    },
+    {
+      "period": "2027-01",
+      "views": 16040
     }
   ],
   "yearly": [
@@ -171,6 +175,10 @@
     {
       "period": "2026",
       "views": 175533
+    },
+    {
+      "period": "2027",
+      "views": 16040
     }
   ]
 }

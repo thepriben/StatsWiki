@@ -4,7 +4,7 @@
   "title": "Pierce_Brosnan",
   "description": "Irish actor (born 1953)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/PierceBrosnan-byPhilipRomano.jpg?width=64",
-  "total": 14356627,
+  "total": 14367982,
   "monthly": [
     {
       "period": "2015-08",
@@ -473,6 +473,10 @@
     {
       "period": "2026-12",
       "views": 299458
+    },
+    {
+      "period": "2027-01",
+      "views": 11355
     }
   ],
   "yearly": [
@@ -523,6 +527,10 @@
     {
       "period": "2026",
       "views": 2007855
+    },
+    {
+      "period": "2027",
+      "views": 11355
     }
   ]
 }

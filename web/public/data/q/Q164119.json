@@ -4,7 +4,7 @@
   "title": "Mark_Wahlberg",
   "description": "American actor",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mark_Wahlberg_2021.jpg?width=64",
-  "total": 44236127,
+  "total": 44247477,
   "monthly": [
     {
       "period": "2015-07",
@@ -557,6 +557,10 @@
     {
       "period": "2026-12",
       "views": 193471
+    },
+    {
+      "period": "2027-01",
+      "views": 11350
     }
   ],
   "yearly": [
@@ -607,6 +611,10 @@
     {
       "period": "2026",
       "views": 1479762
+    },
+    {
+      "period": "2027",
+      "views": 11350
     }
   ]
 }

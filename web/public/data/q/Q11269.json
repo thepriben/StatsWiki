@@ -4,7 +4,7 @@
   "title": "New_Year's_Eve",
   "description": "last day of the year in the Gregorian calendar; 31 December",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Fireworks_on_New_Year%27s_Eve_in_a_small_Swabian_village_%281%29%2C_brightened.jpg?width=64",
-  "total": 3087294,
+  "total": 3105861,
   "monthly": [
     {
       "period": "2015-12",
@@ -97,6 +97,10 @@
     {
       "period": "2026-12",
       "views": 103052
+    },
+    {
+      "period": "2027-01",
+      "views": 18567
     }
   ],
   "yearly": [
@@ -147,6 +151,10 @@
     {
       "period": "2026",
       "views": 152737
+    },
+    {
+      "period": "2027",
+      "views": 18567
     }
   ]
 }

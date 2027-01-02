@@ -4,7 +4,7 @@
   "title": "Cameron_Diaz",
   "description": "American actress and model (born 1972)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Cameron_Diaz_at_WWD_Style_Awards_2026-1998.jpg?width=64",
-  "total": 20668360,
+  "total": 20686177,
   "monthly": [
     {
       "period": "2015-07",
@@ -537,6 +537,10 @@
     {
       "period": "2026-12",
       "views": 692151
+    },
+    {
+      "period": "2027-01",
+      "views": 17817
     }
   ],
   "yearly": [
@@ -587,6 +591,10 @@
     {
       "period": "2026",
       "views": 1400259
+    },
+    {
+      "period": "2027",
+      "views": 17817
     }
   ]
 }

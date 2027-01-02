@@ -4,17 +4,25 @@
   "title": "Proxies_(2026_film)",
   "description": "2026 film directed by Oriol Paulo",
   "image": "",
-  "total": 339861,
+  "total": 353123,
   "monthly": [
     {
       "period": "2026-12",
       "views": 339861
+    },
+    {
+      "period": "2027-01",
+      "views": 13262
     }
   ],
   "yearly": [
     {
       "period": "2026",
       "views": 339861
+    },
+    {
+      "period": "2027",
+      "views": 13262
     }
   ]
 }

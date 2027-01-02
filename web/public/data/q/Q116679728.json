@@ -4,7 +4,7 @@
   "title": "The_Åre_Murders",
   "description": "Swedish television series",
   "image": "",
-  "total": 59211,
+  "total": 70799,
   "monthly": [
     {
       "period": "2025-02",
@@ -13,6 +13,10 @@
     {
       "period": "2026-12",
       "views": 35486
+    },
+    {
+      "period": "2027-01",
+      "views": 11588
     }
   ],
   "yearly": [
@@ -23,6 +27,10 @@
     {
       "period": "2026",
       "views": 35486
+    },
+    {
+      "period": "2027",
+      "views": 11588
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Bill_de_Blasio",
   "description": "109th Mayor of New York City from 2014 to 2022",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Bill_de_Blasio_11-2-2013.jpg?width=64",
-  "total": 2406893,
+  "total": 2437293,
   "monthly": [
     {
       "period": "2016-04",
@@ -137,6 +137,10 @@
     {
       "period": "2026-11",
       "views": 12217
+    },
+    {
+      "period": "2027-01",
+      "views": 30400
     }
   ],
   "yearly": [
@@ -179,6 +183,10 @@
     {
       "period": "2026",
       "views": 35685
+    },
+    {
+      "period": "2027",
+      "views": 30400
     }
   ]
 }

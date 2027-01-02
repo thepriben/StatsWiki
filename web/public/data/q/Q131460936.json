@@ -4,7 +4,7 @@
   "title": "Clayface_(film)",
   "description": "2026 film directed by James Watkins",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo_Clayface_movie_%282026%29.png?width=64",
-  "total": 4466009,
+  "total": 4476992,
   "monthly": [
     {
       "period": "2025-07",
@@ -41,6 +41,10 @@
     {
       "period": "2026-12",
       "views": 559725
+    },
+    {
+      "period": "2027-01",
+      "views": 10983
     }
   ],
   "yearly": [
@@ -51,6 +55,10 @@
     {
       "period": "2026",
       "views": 4371458
+    },
+    {
+      "period": "2027",
+      "views": 10983
     }
   ]
 }

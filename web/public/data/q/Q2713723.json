@@ -4,7 +4,7 @@
   "title": "Pat_Monahan",
   "description": "American vocalist",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Patrick_Monahan_2011_%28cropped%29.jpg?width=64",
-  "total": 153261,
+  "total": 193980,
   "monthly": [
     {
       "period": "2020-10",
@@ -21,6 +21,10 @@
     {
       "period": "2026-10",
       "views": 12118
+    },
+    {
+      "period": "2027-01",
+      "views": 40719
     }
   ],
   "yearly": [
@@ -35,6 +39,10 @@
     {
       "period": "2026",
       "views": 12118
+    },
+    {
+      "period": "2027",
+      "views": 40719
     }
   ]
 }

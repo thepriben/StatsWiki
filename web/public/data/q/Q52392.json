@@ -4,7 +4,7 @@
   "title": "Tim_curry",
   "description": "English actor (1946–2026)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tim_Curry_cropped.jpg?width=64",
-  "total": 15757478,
+  "total": 15767529,
   "monthly": [
     {
       "period": "2015-07",
@@ -345,6 +345,10 @@
     {
       "period": "2026-12",
       "views": 277852
+    },
+    {
+      "period": "2027-01",
+      "views": 10051
     }
   ],
   "yearly": [
@@ -395,6 +399,10 @@
     {
       "period": "2026",
       "views": 6831015
+    },
+    {
+      "period": "2027",
+      "views": 10051
     }
   ]
 }

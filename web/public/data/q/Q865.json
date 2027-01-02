@@ -4,7 +4,7 @@
   "title": "Taiwan",
   "description": "country in East Asia",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Taipei_Night_Skyline_from_Hongludi_20240113.jpg?width=64",
-  "total": 41990835,
+  "total": 42001135,
   "monthly": [
     {
       "period": "2015-07",
@@ -557,6 +557,10 @@
     {
       "period": "2026-12",
       "views": 119141
+    },
+    {
+      "period": "2027-01",
+      "views": 10300
     }
   ],
   "yearly": [
@@ -607,6 +611,10 @@
     {
       "period": "2026",
       "views": 2370290
+    },
+    {
+      "period": "2027",
+      "views": 10300
     }
   ]
 }

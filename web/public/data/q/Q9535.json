@@ -4,7 +4,7 @@
   "title": "Shah_Rukh_Khan",
   "description": "Indian actor, producer and television personality",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Shah_Rukh_Khan_graces_the_launch_of_the_new_Santro.jpg?width=64",
-  "total": 36806844,
+  "total": 36818026,
   "monthly": [
     {
       "period": "2015-07",
@@ -505,6 +505,10 @@
     {
       "period": "2026-12",
       "views": 256323
+    },
+    {
+      "period": "2027-01",
+      "views": 11182
     }
   ],
   "yearly": [
@@ -555,6 +559,10 @@
     {
       "period": "2026",
       "views": 326512
+    },
+    {
+      "period": "2027",
+      "views": 11182
     }
   ]
 }

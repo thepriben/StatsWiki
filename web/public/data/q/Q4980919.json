@@ -4,7 +4,7 @@
   "title": "Bryn_Williams",
   "description": "Welsh chef",
   "image": "",
-  "total": 169128,
+  "total": 198293,
   "monthly": [
     {
       "period": "2017-04",
@@ -41,6 +41,10 @@
     {
       "period": "2026-12",
       "views": 17378
+    },
+    {
+      "period": "2027-01",
+      "views": 29165
     }
   ],
   "yearly": [
@@ -63,6 +67,10 @@
     {
       "period": "2026",
       "views": 37928
+    },
+    {
+      "period": "2027",
+      "views": 29165
     }
   ]
 }

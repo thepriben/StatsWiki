@@ -4,7 +4,7 @@
   "title": "Werwulf",
   "description": "2026 film directed by Robert Eggers",
   "image": "",
-  "total": 3111965,
+  "total": 3295775,
   "monthly": [
     {
       "period": "2025-11",
@@ -29,6 +29,10 @@
     {
       "period": "2026-12",
       "views": 2770402
+    },
+    {
+      "period": "2027-01",
+      "views": 183810
     }
   ],
   "yearly": [
@@ -39,6 +43,10 @@
     {
       "period": "2026",
       "views": 3083597
+    },
+    {
+      "period": "2027",
+      "views": 183810
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Eetha",
   "description": "2026 Indian film",
   "image": "",
-  "total": 1961844,
+  "total": 1978037,
   "monthly": [
     {
       "period": "2026-10",
@@ -17,12 +17,20 @@
     {
       "period": "2026-12",
       "views": 1865644
+    },
+    {
+      "period": "2027-01",
+      "views": 16193
     }
   ],
   "yearly": [
     {
       "period": "2026",
       "views": 1961844
+    },
+    {
+      "period": "2027",
+      "views": 16193
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Lee_Ryan",
   "description": "British singer",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Lee_Ryan_2011_cropped.jpg?width=64",
-  "total": 416294,
+  "total": 458398,
   "monthly": [
     {
       "period": "2016-02",
@@ -41,6 +41,10 @@
     {
       "period": "2026-12",
       "views": 31313
+    },
+    {
+      "period": "2027-01",
+      "views": 42104
     }
   ],
   "yearly": [
@@ -67,6 +71,10 @@
     {
       "period": "2026",
       "views": 31313
+    },
+    {
+      "period": "2027",
+      "views": 42104
     }
   ]
 }

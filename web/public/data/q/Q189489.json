@@ -4,7 +4,7 @@
   "title": "Zendaya",
   "description": "American actress and singer (born 1996)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Zendaya-byPhilipRomano.jpg?width=64",
-  "total": 65600046,
+  "total": 65655411,
   "monthly": [
     {
       "period": "2015-07",
@@ -529,6 +529,10 @@
     {
       "period": "2026-12",
       "views": 1150373
+    },
+    {
+      "period": "2027-01",
+      "views": 55365
     }
   ],
   "yearly": [
@@ -579,6 +583,10 @@
     {
       "period": "2026",
       "views": 12854489
+    },
+    {
+      "period": "2027",
+      "views": 55365
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Harry_Potter_and_the_Goblet_of_Fire_(film)",
   "description": "2005 film directed by Mike Newell",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Dragon_Challenge_19.jpg?width=64",
-  "total": 220409,
+  "total": 230229,
   "monthly": [
     {
       "period": "2016-12",
@@ -45,6 +45,10 @@
     {
       "period": "2026-12",
       "views": 62447
+    },
+    {
+      "period": "2027-01",
+      "views": 9820
     }
   ],
   "yearly": [
@@ -79,6 +83,10 @@
     {
       "period": "2026",
       "views": 87242
+    },
+    {
+      "period": "2027",
+      "views": 9820
     }
   ]
 }

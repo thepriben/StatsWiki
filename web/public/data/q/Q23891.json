@@ -4,7 +4,7 @@
   "title": "Andrew_Garfield",
   "description": "English and American actor (born 1983)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Andrew_Garfield.jpg?width=64",
-  "total": 15219503,
+  "total": 15231619,
   "monthly": [
     {
       "period": "2015-07",
@@ -325,6 +325,10 @@
     {
       "period": "2026-12",
       "views": 250350
+    },
+    {
+      "period": "2027-01",
+      "views": 12116
     }
   ],
   "yearly": [
@@ -375,6 +379,10 @@
     {
       "period": "2026",
       "views": 2164674
+    },
+    {
+      "period": "2027",
+      "views": 12116
     }
   ]
 }

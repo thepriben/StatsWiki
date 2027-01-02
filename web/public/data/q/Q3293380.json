@@ -4,7 +4,7 @@
   "title": "Twelve_Grapes",
   "description": "Spanish New Year tradition",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/2022_12_31_Ra%C3%AFm_de_la_sort_DSCF3662b.jpg?width=64",
-  "total": 715987,
+  "total": 765992,
   "monthly": [
     {
       "period": "2015-12",
@@ -81,6 +81,10 @@
     {
       "period": "2026-12",
       "views": 70071
+    },
+    {
+      "period": "2027-01",
+      "views": 50005
     }
   ],
   "yearly": [
@@ -131,6 +135,10 @@
     {
       "period": "2026",
       "views": 112193
+    },
+    {
+      "period": "2027",
+      "views": 50005
     }
   ]
 }

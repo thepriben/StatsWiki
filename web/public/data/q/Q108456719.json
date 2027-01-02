@@ -4,7 +4,7 @@
   "title": "Wonka_(film)",
   "description": "2023 film directed by Paul King",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Wonka_Movie_Logo%28edited%29.png?width=64",
-  "total": 6040038,
+  "total": 6058870,
   "monthly": [
     {
       "period": "2021-10",
@@ -49,6 +49,10 @@
     {
       "period": "2024-12",
       "views": 23244
+    },
+    {
+      "period": "2027-01",
+      "views": 18832
     }
   ],
   "yearly": [
@@ -63,6 +67,10 @@
     {
       "period": "2024",
       "views": 3251109
+    },
+    {
+      "period": "2027",
+      "views": 18832
     }
   ]
 }

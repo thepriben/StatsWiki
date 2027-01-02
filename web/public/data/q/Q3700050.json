@@ -4,7 +4,7 @@
   "title": "XVideos",
   "description": "pornographic video sharing and viewing website",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Screen_of_Xvideos_login_page.PNG?width=64",
-  "total": 31754141,
+  "total": 31771522,
   "monthly": [
     {
       "period": "2015-10",
@@ -425,6 +425,10 @@
     {
       "period": "2026-12",
       "views": 470376
+    },
+    {
+      "period": "2027-01",
+      "views": 17381
     }
   ],
   "yearly": [
@@ -475,6 +479,10 @@
     {
       "period": "2026",
       "views": 1428997
+    },
+    {
+      "period": "2027",
+      "views": 17381
     }
   ]
 }

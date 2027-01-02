@@ -4,7 +4,7 @@
   "title": "2027_PDC_World_Darts_Championship",
   "description": "darts tournament",
   "image": "",
-  "total": 1705934,
+  "total": 1808408,
   "monthly": [
     {
       "period": "2026-11",
@@ -13,12 +13,20 @@
     {
       "period": "2026-12",
       "views": 1695678
+    },
+    {
+      "period": "2027-01",
+      "views": 102474
     }
   ],
   "yearly": [
     {
       "period": "2026",
       "views": 1705934
+    },
+    {
+      "period": "2027",
+      "views": 102474
     }
   ]
 }

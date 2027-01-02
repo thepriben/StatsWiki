@@ -4,7 +4,7 @@
   "title": "Woody_Harrelson",
   "description": "American actor (born 1961)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Woody_Harrelson_191020-N-NU281-1028_%28cropped%29.jpg?width=64",
-  "total": 7823332,
+  "total": 7834628,
   "monthly": [
     {
       "period": "2015-09",
@@ -345,6 +345,10 @@
     {
       "period": "2026-12",
       "views": 189754
+    },
+    {
+      "period": "2027-01",
+      "views": 11296
     }
   ],
   "yearly": [
@@ -395,6 +399,10 @@
     {
       "period": "2026",
       "views": 1649492
+    },
+    {
+      "period": "2027",
+      "views": 11296
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Gwen_Stefani",
   "description": "American singer (born 1969)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Gwen_Stefani_Singing_at_the_No_Doubt_Las_Vegas_Residency_-_May_27th%2C_2026.png?width=64",
-  "total": 16805595,
+  "total": 16815532,
   "monthly": [
     {
       "period": "2015-08",
@@ -433,6 +433,10 @@
     {
       "period": "2026-12",
       "views": 32681
+    },
+    {
+      "period": "2027-01",
+      "views": 9937
     }
   ],
   "yearly": [
@@ -483,6 +487,10 @@
     {
       "period": "2026",
       "views": 260886
+    },
+    {
+      "period": "2027",
+      "views": 9937
     }
   ]
 }

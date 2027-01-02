@@ -4,7 +4,7 @@
   "title": "Audrey_Hepburn",
   "description": "British actress (1929–1993)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Audrey_Hepburn_in_1966.jpg?width=64",
-  "total": 26489994,
+  "total": 26499650,
   "monthly": [
     {
       "period": "2015-07",
@@ -549,6 +549,10 @@
     {
       "period": "2026-12",
       "views": 94352
+    },
+    {
+      "period": "2027-01",
+      "views": 9656
     }
   ],
   "yearly": [
@@ -599,6 +603,10 @@
     {
       "period": "2026",
       "views": 720132
+    },
+    {
+      "period": "2027",
+      "views": 9656
     }
   ]
 }

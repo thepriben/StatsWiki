@@ -4,7 +4,7 @@
   "title": "Daniel_Craig",
   "description": "English actor (born 1968)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Daniel_Craig_TIFF_2025_Red_Carpet_%28cropped%29.jpg?width=64",
-  "total": 21628240,
+  "total": 21637874,
   "monthly": [
     {
       "period": "2015-07",
@@ -505,6 +505,10 @@
     {
       "period": "2026-12",
       "views": 235206
+    },
+    {
+      "period": "2027-01",
+      "views": 9634
     }
   ],
   "yearly": [
@@ -555,6 +559,10 @@
     {
       "period": "2026",
       "views": 1405784
+    },
+    {
+      "period": "2027",
+      "views": 9634
     }
   ]
 }

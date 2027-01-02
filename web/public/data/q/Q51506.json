@@ -4,7 +4,7 @@
   "title": "Richard_Attenborough",
   "description": "British actor (1923–2014)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/RichardAttenborough07TIFF.jpg?width=64",
-  "total": 1784926,
+  "total": 1801652,
   "monthly": [
     {
       "period": "2016-05",
@@ -145,6 +145,10 @@
     {
       "period": "2026-12",
       "views": 83385
+    },
+    {
+      "period": "2027-01",
+      "views": 16726
     }
   ],
   "yearly": [
@@ -191,6 +195,10 @@
     {
       "period": "2026",
       "views": 705542
+    },
+    {
+      "period": "2027",
+      "views": 16726
     }
   ]
 }

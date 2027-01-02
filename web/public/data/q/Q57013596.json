@@ -4,7 +4,7 @@
   "title": "XNXX",
   "description": "pornographic video sharing website",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/XNXX_logo.png?width=64",
-  "total": 51426776,
+  "total": 51471072,
   "monthly": [
     {
       "period": "2018-12",
@@ -261,6 +261,10 @@
     {
       "period": "2026-12",
       "views": 1376294
+    },
+    {
+      "period": "2027-01",
+      "views": 44296
     }
   ],
   "yearly": [
@@ -291,6 +295,10 @@
     {
       "period": "2026",
       "views": 8763748
+    },
+    {
+      "period": "2027",
+      "views": 44296
     }
   ]
 }

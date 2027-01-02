@@ -4,7 +4,7 @@
   "title": "XXX_(video_game)",
   "description": "2002 action video game developped by Digital Eclipse",
   "image": "",
-  "total": 1617851,
+  "total": 1627849,
   "monthly": [
     {
       "period": "2023-06",
@@ -61,6 +61,10 @@
     {
       "period": "2026-12",
       "views": 154094
+    },
+    {
+      "period": "2027-01",
+      "views": 9998
     }
   ],
   "yearly": [
@@ -75,6 +79,10 @@
     {
       "period": "2026",
       "views": 389967
+    },
+    {
+      "period": "2027",
+      "views": 9998
     }
   ]
 }

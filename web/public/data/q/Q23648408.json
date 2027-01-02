@@ -4,7 +4,7 @@
   "title": "Grand_Theft_Auto_VI",
   "description": "2026 video game developed and published by Rockstar Games",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Grand_Theft_Auto_VI_logo.svg?width=64",
-  "total": 11374407,
+  "total": 11399051,
   "monthly": [
     {
       "period": "2023-12",
@@ -101,6 +101,10 @@
     {
       "period": "2026-12",
       "views": 1351642
+    },
+    {
+      "period": "2027-01",
+      "views": 24644
     }
   ],
   "yearly": [
@@ -119,6 +123,10 @@
     {
       "period": "2026",
       "views": 8532617
+    },
+    {
+      "period": "2027",
+      "views": 24644
     }
   ]
 }

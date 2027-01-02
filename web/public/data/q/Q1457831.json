@@ -4,7 +4,7 @@
   "title": "Steps_(pop_group)",
   "description": "British musical group; dance-pop band",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Steps_Christmas_Tour_2012.jpg?width=64",
-  "total": 199224,
+  "total": 254650,
   "monthly": [
     {
       "period": "2020-09",
@@ -33,6 +33,10 @@
     {
       "period": "2026-12",
       "views": 73157
+    },
+    {
+      "period": "2027-01",
+      "views": 55426
     }
   ],
   "yearly": [
@@ -51,6 +55,10 @@
     {
       "period": "2026",
       "views": 82885
+    },
+    {
+      "period": "2027",
+      "views": 55426
     }
   ]
 }

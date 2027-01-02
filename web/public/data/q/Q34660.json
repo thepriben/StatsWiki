@@ -4,7 +4,7 @@
   "title": "J._K._Rowling",
   "description": "English author (born 1965)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/J._K._Rowling_2010.jpg?width=64",
-  "total": 12289473,
+  "total": 12319810,
   "monthly": [
     {
       "period": "2015-07",
@@ -445,6 +445,10 @@
     {
       "period": "2026-12",
       "views": 542951
+    },
+    {
+      "period": "2027-01",
+      "views": 30337
     }
   ],
   "yearly": [
@@ -495,6 +499,10 @@
     {
       "period": "2026",
       "views": 750985
+    },
+    {
+      "period": "2027",
+      "views": 30337
     }
   ]
 }

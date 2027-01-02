@@ -4,7 +4,7 @@
   "title": "Wikipedia:About",
   "description": "introduction to this project",
   "image": "",
-  "total": 45166213,
+  "total": 45176183,
   "monthly": [
     {
       "period": "2015-07",
@@ -557,6 +557,10 @@
     {
       "period": "2026-12",
       "views": 226040
+    },
+    {
+      "period": "2027-01",
+      "views": 9970
     }
   ],
   "yearly": [
@@ -607,6 +611,10 @@
     {
       "period": "2026",
       "views": 4657687
+    },
+    {
+      "period": "2027",
+      "views": 9970
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Cat",
   "description": "small domesticated carnivorous mammal",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Cat_grooming.jpg?width=64",
-  "total": 32700130,
+  "total": 32717235,
   "monthly": [
     {
       "period": "2015-07",
@@ -425,6 +425,10 @@
     {
       "period": "2026-12",
       "views": 474898
+    },
+    {
+      "period": "2027-01",
+      "views": 17105
     }
   ],
   "yearly": [
@@ -475,6 +479,10 @@
     {
       "period": "2026",
       "views": 2707324
+    },
+    {
+      "period": "2027",
+      "views": 17105
     }
   ]
 }

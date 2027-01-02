@@ -4,7 +4,7 @@
   "title": "Duncan_James",
   "description": "English singer",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Duncan_James_2011_cropped.jpg?width=64",
-  "total": 225347,
+  "total": 264105,
   "monthly": [
     {
       "period": "2017-11",
@@ -33,6 +33,10 @@
     {
       "period": "2026-12",
       "views": 30542
+    },
+    {
+      "period": "2027-01",
+      "views": 38758
     }
   ],
   "yearly": [
@@ -55,6 +59,10 @@
     {
       "period": "2026",
       "views": 30542
+    },
+    {
+      "period": "2027",
+      "views": 38758
     }
   ]
 }

@@ -2,19 +2,27 @@
   "qid": "Q142296824",
   "label": "Mayan: Chapter-1",
   "title": "Mayan:_Chapter_1_–_Beyond_the_Shadows",
-  "description": "2026 Indian film",
+  "description": "2026 Indian-Malayalam film",
   "image": "",
-  "total": 108706,
+  "total": 159878,
   "monthly": [
     {
       "period": "2026-12",
       "views": 108706
+    },
+    {
+      "period": "2027-01",
+      "views": 51172
     }
   ],
   "yearly": [
     {
       "period": "2026",
       "views": 108706
+    },
+    {
+      "period": "2027",
+      "views": 51172
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Eve_(rapper)",
   "description": "American rapper and actress",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Eve-01.jpg?width=64",
-  "total": 440129,
+  "total": 505994,
   "monthly": [
     {
       "period": "2016-04",
@@ -65,6 +65,10 @@
     {
       "period": "2026-06",
       "views": 11778
+    },
+    {
+      "period": "2027-01",
+      "views": 65865
     }
   ],
   "yearly": [
@@ -99,6 +103,10 @@
     {
       "period": "2026",
       "views": 11778
+    },
+    {
+      "period": "2027",
+      "views": 65865
     }
   ]
 }

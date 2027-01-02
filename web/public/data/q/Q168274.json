@@ -4,7 +4,7 @@
   "title": "Taylor_Dayne",
   "description": "American pop singer",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Taylor_Dayne_by_Gage_Skidmore.jpg?width=64",
-  "total": 277266,
+  "total": 288015,
   "monthly": [
     {
       "period": "2020-02",
@@ -41,6 +41,10 @@
     {
       "period": "2026-07",
       "views": 17944
+    },
+    {
+      "period": "2027-01",
+      "views": 10749
     }
   ],
   "yearly": [
@@ -67,6 +71,10 @@
     {
       "period": "2026",
       "views": 17944
+    },
+    {
+      "period": "2027",
+      "views": 10749
     }
   ]
 }

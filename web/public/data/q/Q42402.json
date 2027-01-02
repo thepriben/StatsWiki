@@ -4,7 +4,7 @@
   "title": "Andrea_Bocelli",
   "description": "Italian tenor and singer-songwriter (born 1958)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/2025_Andrea_Bocelli_in_the_White_House_Oval_Office_on_October_17_%28cropped%29.jpg?width=64",
-  "total": 4896112,
+  "total": 4911397,
   "monthly": [
     {
       "period": "2015-10",
@@ -201,6 +201,10 @@
     {
       "period": "2026-12",
       "views": 51320
+    },
+    {
+      "period": "2027-01",
+      "views": 15285
     }
   ],
   "yearly": [
@@ -251,6 +255,10 @@
     {
       "period": "2026",
       "views": 274952
+    },
+    {
+      "period": "2027",
+      "views": 15285
     }
   ]
 }

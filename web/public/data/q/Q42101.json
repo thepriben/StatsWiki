@@ -4,7 +4,7 @@
   "title": "Denzel_Washington",
   "description": "American actor, producer, and director (born 1954)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Denzel_Washington_at_the_2025_Cannes_Film_Festival.jpg?width=64",
-  "total": 18659490,
+  "total": 18669795,
   "monthly": [
     {
       "period": "2015-07",
@@ -485,6 +485,10 @@
     {
       "period": "2026-12",
       "views": 125731
+    },
+    {
+      "period": "2027-01",
+      "views": 10305
     }
   ],
   "yearly": [
@@ -535,6 +539,10 @@
     {
       "period": "2026",
       "views": 649693
+    },
+    {
+      "period": "2027",
+      "views": 10305
     }
   ]
 }

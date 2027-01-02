@@ -4,7 +4,7 @@
   "title": "Jwala_Gutta",
   "description": "Indian badminton player",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Gjwala.JPG?width=64",
-  "total": 558933,
+  "total": 569576,
   "monthly": [
     {
       "period": "2016-05",
@@ -49,6 +49,10 @@
     {
       "period": "2026-12",
       "views": 9752
+    },
+    {
+      "period": "2027-01",
+      "views": 10643
     }
   ],
   "yearly": [
@@ -75,6 +79,10 @@
     {
       "period": "2026",
       "views": 9752
+    },
+    {
+      "period": "2027",
+      "views": 10643
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Children_of_Dune",
   "description": "1976 novel by Frank Herbert",
   "image": "",
-  "total": 1233486,
+  "total": 1244068,
   "monthly": [
     {
       "period": "2020-09",
@@ -33,6 +33,10 @@
     {
       "period": "2026-12",
       "views": 319345
+    },
+    {
+      "period": "2027-01",
+      "views": 10582
     }
   ],
   "yearly": [
@@ -51,6 +55,10 @@
     {
       "period": "2026",
       "views": 384210
+    },
+    {
+      "period": "2027",
+      "views": 10582
     }
   ]
 }

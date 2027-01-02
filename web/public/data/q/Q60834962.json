@@ -4,7 +4,7 @@
   "title": "Dune_(2021_film)",
   "description": "2021 film directed by Denis Villeneuve",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Dune_2021_transparent_logo.png?width=64",
-  "total": 27700932,
+  "total": 27741027,
   "monthly": [
     {
       "period": "2020-10",
@@ -233,6 +233,10 @@
     {
       "period": "2026-12",
       "views": 1354861
+    },
+    {
+      "period": "2027-01",
+      "views": 40095
     }
   ],
   "yearly": [
@@ -263,6 +267,10 @@
     {
       "period": "2026",
       "views": 2267794
+    },
+    {
+      "period": "2027",
+      "views": 40095
     }
   ]
 }

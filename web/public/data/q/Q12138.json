@@ -4,7 +4,7 @@
   "title": "Gregorian_calendar",
   "description": "internationally accepted civil calendar, first used in 1582",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ewiger_Kalender_gregorianisch.png?width=64",
-  "total": 777961,
+  "total": 792768,
   "monthly": [
     {
       "period": "2015-12",
@@ -109,6 +109,10 @@
     {
       "period": "2026-12",
       "views": 9014
+    },
+    {
+      "period": "2027-01",
+      "views": 14807
     }
   ],
   "yearly": [
@@ -159,6 +163,10 @@
     {
       "period": "2026",
       "views": 32334
+    },
+    {
+      "period": "2027",
+      "views": 14807
     }
   ]
 }

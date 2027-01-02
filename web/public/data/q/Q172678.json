@@ -4,7 +4,7 @@
   "title": "Samuel_L._Jackson",
   "description": "American actor (born 1948)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/SamuelLJackson.jpg?width=64",
-  "total": 8188785,
+  "total": 8202147,
   "monthly": [
     {
       "period": "2015-07",
@@ -361,6 +361,10 @@
     {
       "period": "2026-12",
       "views": 296209
+    },
+    {
+      "period": "2027-01",
+      "views": 13362
     }
   ],
   "yearly": [
@@ -411,6 +415,10 @@
     {
       "period": "2026",
       "views": 334667
+    },
+    {
+      "period": "2027",
+      "views": 13362
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "RJ_Mitte",
   "description": "American actor (1992–2026)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/RJ_Mitte_April_2015.jpg?width=64",
-  "total": 4933865,
+  "total": 4947923,
   "monthly": [
     {
       "period": "2016-04",
@@ -41,6 +41,10 @@
     {
       "period": "2026-12",
       "views": 228255
+    },
+    {
+      "period": "2027-01",
+      "views": 14058
     }
   ],
   "yearly": [
@@ -63,6 +67,10 @@
     {
       "period": "2026",
       "views": 4678771
+    },
+    {
+      "period": "2027",
+      "views": 14058
     }
   ]
 }

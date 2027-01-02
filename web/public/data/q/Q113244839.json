@@ -4,7 +4,7 @@
   "title": "Avengers:_Doomsday",
   "description": "2026 film directed by Anthony and Joe Russo",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Avengers_Doomsday_logo.png?width=64",
-  "total": 28187965,
+  "total": 28468053,
   "monthly": [
     {
       "period": "2024-07",
@@ -105,6 +105,10 @@
     {
       "period": "2026-12",
       "views": 13692742
+    },
+    {
+      "period": "2027-01",
+      "views": 280088
     }
   ],
   "yearly": [
@@ -119,6 +123,10 @@
     {
       "period": "2026",
       "views": 21896684
+    },
+    {
+      "period": "2027",
+      "views": 280088
     }
   ]
 }

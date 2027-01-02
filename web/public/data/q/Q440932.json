@@ -4,7 +4,7 @@
   "title": "Sage_Stallone",
   "description": "American actor, film director, and producer (1976-2012)",
   "image": "",
-  "total": 3297496,
+  "total": 3307759,
   "monthly": [
     {
       "period": "2015-09",
@@ -145,6 +145,10 @@
     {
       "period": "2026-12",
       "views": 242976
+    },
+    {
+      "period": "2027-01",
+      "views": 10263
     }
   ],
   "yearly": [
@@ -195,6 +199,10 @@
     {
       "period": "2026",
       "views": 543245
+    },
+    {
+      "period": "2027",
+      "views": 10263
     }
   ]
 }

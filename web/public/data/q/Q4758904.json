@@ -4,7 +4,7 @@
   "title": "Andrew_Whitworth",
   "description": "American football player (born 1981)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Andrew_Whitworth.JPG?width=64",
-  "total": 1090612,
+  "total": 1103066,
   "monthly": [
     {
       "period": "2019-01",
@@ -93,6 +93,10 @@
     {
       "period": "2026-12",
       "views": 22033
+    },
+    {
+      "period": "2027-01",
+      "views": 12454
     }
   ],
   "yearly": [
@@ -123,6 +127,10 @@
     {
       "period": "2026",
       "views": 32288
+    },
+    {
+      "period": "2027",
+      "views": 12454
     }
   ]
 }

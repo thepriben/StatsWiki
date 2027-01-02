@@ -4,7 +4,7 @@
   "title": "Robert_De_Niro",
   "description": "American actor (born 1943)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Robert_De_Niro_Cannes_2016.jpg?width=64",
-  "total": 37483655,
+  "total": 37499725,
   "monthly": [
     {
       "period": "2015-07",
@@ -557,6 +557,10 @@
     {
       "period": "2026-12",
       "views": 421605
+    },
+    {
+      "period": "2027-01",
+      "views": 16070
     }
   ],
   "yearly": [
@@ -607,6 +611,10 @@
     {
       "period": "2026",
       "views": 2734311
+    },
+    {
+      "period": "2027",
+      "views": 16070
     }
   ]
 }

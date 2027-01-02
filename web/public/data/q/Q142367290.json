@@ -4,17 +4,25 @@
   "title": "Hello_Kadhal",
   "description": "2026 film directed by Nikhil Muraly",
   "image": "",
-  "total": 11172,
+  "total": 21076,
   "monthly": [
     {
       "period": "2026-12",
       "views": 11172
+    },
+    {
+      "period": "2027-01",
+      "views": 9904
     }
   ],
   "yearly": [
     {
       "period": "2026",
       "views": 11172
+    },
+    {
+      "period": "2027",
+      "views": 9904
     }
   ]
 }

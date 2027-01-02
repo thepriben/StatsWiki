@@ -4,7 +4,7 @@
   "title": "George_Michael",
   "description": "English singer (1963–2016)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/George_Michael.jpeg?width=64",
-  "total": 29241329,
+  "total": 29260014,
   "monthly": [
     {
       "period": "2015-12",
@@ -433,6 +433,10 @@
     {
       "period": "2026-12",
       "views": 1076933
+    },
+    {
+      "period": "2027-01",
+      "views": 18685
     }
   ],
   "yearly": [
@@ -483,6 +487,10 @@
     {
       "period": "2026",
       "views": 1999635
+    },
+    {
+      "period": "2027",
+      "views": 18685
     }
   ]
 }

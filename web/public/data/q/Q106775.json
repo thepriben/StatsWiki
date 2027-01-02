@@ -4,7 +4,7 @@
   "title": "Richard_Harris",
   "description": "Irish actor and singer (1930–2002)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Richard_Harris_1985_%281%29.jpg?width=64",
-  "total": 2172855,
+  "total": 2190304,
   "monthly": [
     {
       "period": "2015-12",
@@ -209,6 +209,10 @@
     {
       "period": "2026-12",
       "views": 163858
+    },
+    {
+      "period": "2027-01",
+      "views": 17449
     }
   ],
   "yearly": [
@@ -259,6 +263,10 @@
     {
       "period": "2026",
       "views": 193093
+    },
+    {
+      "period": "2027",
+      "views": 17449
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Oliver!_(film)",
   "description": "1968 film directed by Carol Reed",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Opdracht_Columbia_Internationaal_%28etalages_over_Oliver%29%2C_Bestanddeelnr_921-9805.jpg?width=64",
-  "total": 380697,
+  "total": 427161,
   "monthly": [
     {
       "period": "2016-12",
@@ -73,6 +73,10 @@
     {
       "period": "2026-12",
       "views": 9081
+    },
+    {
+      "period": "2027-01",
+      "views": 46464
     }
   ],
   "yearly": [
@@ -111,6 +115,10 @@
     {
       "period": "2026",
       "views": 9081
+    },
+    {
+      "period": "2027",
+      "views": 46464
     }
   ]
 }

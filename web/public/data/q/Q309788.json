@@ -4,7 +4,7 @@
   "title": "Don_Johnson",
   "description": "American actor and singer (born 1949)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Don_Johnson_TIFF_2019.jpg?width=64",
-  "total": 2458752,
+  "total": 2468052,
   "monthly": [
     {
       "period": "2015-09",
@@ -181,6 +181,10 @@
     {
       "period": "2026-12",
       "views": 19923
+    },
+    {
+      "period": "2027-01",
+      "views": 9300
     }
   ],
   "yearly": [
@@ -227,6 +231,10 @@
     {
       "period": "2026",
       "views": 246485
+    },
+    {
+      "period": "2027",
+      "views": 9300
     }
   ]
 }

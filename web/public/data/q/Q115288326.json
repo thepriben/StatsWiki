@@ -4,7 +4,7 @@
   "title": "Anna's_Archive",
   "description": "shadow library search engine",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Annas_Archive_Screen_Shot_2023-09-26_at_12.00.29.png?width=64",
-  "total": 21018901,
+  "total": 21048932,
   "monthly": [
     {
       "period": "2024-07",
@@ -69,6 +69,10 @@
     {
       "period": "2026-12",
       "views": 1803504
+    },
+    {
+      "period": "2027-01",
+      "views": 30031
     }
   ],
   "yearly": [
@@ -83,6 +87,10 @@
     {
       "period": "2026",
       "views": 20733335
+    },
+    {
+      "period": "2027",
+      "views": 30031
     }
   ]
 }

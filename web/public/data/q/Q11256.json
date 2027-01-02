@@ -4,7 +4,7 @@
   "title": "Fidel_Castro",
   "description": "Cuban politician, author and revolutionary (1926–2016)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Fidel_Castro_1950s.jpg?width=64",
-  "total": 7913933,
+  "total": 7948548,
   "monthly": [
     {
       "period": "2015-07",
@@ -185,6 +185,10 @@
     {
       "period": "2026-12",
       "views": 449249
+    },
+    {
+      "period": "2027-01",
+      "views": 34615
     }
   ],
   "yearly": [
@@ -235,6 +239,10 @@
     {
       "period": "2026",
       "views": 863640
+    },
+    {
+      "period": "2027",
+      "views": 34615
     }
   ]
 }

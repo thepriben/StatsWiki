@@ -4,7 +4,7 @@
   "title": "Steve_Perry",
   "description": "American singer",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Steve_Perry%2C_cropped_from_Steve_Perry_%26_Efrim_Manuel_Manuck_03.jpg?width=64",
-  "total": 1281870,
+  "total": 1422440,
   "monthly": [
     {
       "period": "2015-10",
@@ -113,6 +113,10 @@
     {
       "period": "2026-12",
       "views": 23730
+    },
+    {
+      "period": "2027-01",
+      "views": 140570
     }
   ],
   "yearly": [
@@ -163,6 +167,10 @@
     {
       "period": "2026",
       "views": 33304
+    },
+    {
+      "period": "2027",
+      "views": 140570
     }
   ]
 }

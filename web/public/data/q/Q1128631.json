@@ -4,7 +4,7 @@
   "title": "Leeds_United_F.C.",
   "description": "association football club in Leeds, England",
   "image": "",
-  "total": 2656016,
+  "total": 2666358,
   "monthly": [
     {
       "period": "2016-11",
@@ -217,6 +217,10 @@
     {
       "period": "2026-10",
       "views": 8594
+    },
+    {
+      "period": "2027-01",
+      "views": 10342
     }
   ],
   "yearly": [
@@ -263,6 +267,10 @@
     {
       "period": "2026",
       "views": 80040
+    },
+    {
+      "period": "2027",
+      "views": 10342
     }
   ]
 }

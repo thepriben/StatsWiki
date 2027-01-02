@@ -4,7 +4,7 @@
   "title": "Elizabeth_Olsen",
   "description": "American actress (born 1989)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Elizabeth_Olsen_-_Los_Angeles_Comic_Con_2025.jpg?width=64",
-  "total": 25192085,
+  "total": 25204318,
   "monthly": [
     {
       "period": "2015-07",
@@ -429,6 +429,10 @@
     {
       "period": "2026-12",
       "views": 302384
+    },
+    {
+      "period": "2027-01",
+      "views": 12233
     }
   ],
   "yearly": [
@@ -479,6 +483,10 @@
     {
       "period": "2026",
       "views": 851333
+    },
+    {
+      "period": "2027",
+      "views": 12233
     }
   ]
 }

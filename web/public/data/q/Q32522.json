@@ -4,7 +4,7 @@
   "title": "Jennifer_Aniston",
   "description": "American actress (born 1969)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/JenniferAnistonHWoFFeb2012.jpg?width=64",
-  "total": 64841632,
+  "total": 64851171,
   "monthly": [
     {
       "period": "2015-07",
@@ -557,6 +557,10 @@
     {
       "period": "2026-12",
       "views": 185818
+    },
+    {
+      "period": "2027-01",
+      "views": 9539
     }
   ],
   "yearly": [
@@ -607,6 +611,10 @@
     {
       "period": "2026",
       "views": 1963916
+    },
+    {
+      "period": "2027",
+      "views": 9539
     }
   ]
 }

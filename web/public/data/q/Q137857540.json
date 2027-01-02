@@ -4,17 +4,25 @@
   "title": "List_of_Hindi_films_of_2027",
   "description": "Wikimedia list article",
   "image": "",
-  "total": 8820,
+  "total": 21810,
   "monthly": [
     {
       "period": "2026-12",
       "views": 8820
+    },
+    {
+      "period": "2027-01",
+      "views": 12990
     }
   ],
   "yearly": [
     {
       "period": "2026",
       "views": 8820
+    },
+    {
+      "period": "2027",
+      "views": 12990
     }
   ]
 }

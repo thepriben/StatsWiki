@@ -4,7 +4,7 @@
   "title": "Mick_Hucknall",
   "description": "English singer, songwriter and lead singer of Simply Red (born 1960)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mick_Hucknall_by_Slawek.jpg?width=64",
-  "total": 272139,
+  "total": 337350,
   "monthly": [
     {
       "period": "2017-09",
@@ -33,6 +33,10 @@
     {
       "period": "2026-12",
       "views": 23133
+    },
+    {
+      "period": "2027-01",
+      "views": 65211
     }
   ],
   "yearly": [
@@ -59,6 +63,10 @@
     {
       "period": "2026",
       "views": 116836
+    },
+    {
+      "period": "2027",
+      "views": 65211
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Natalie_Wood",
   "description": "American actress (1938–1981)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Natalie_Wood_Allan_Warren.jpg?width=64",
-  "total": 6113531,
+  "total": 6125406,
   "monthly": [
     {
       "period": "2015-07",
@@ -385,6 +385,10 @@
     {
       "period": "2026-12",
       "views": 174466
+    },
+    {
+      "period": "2027-01",
+      "views": 11875
     }
   ],
   "yearly": [
@@ -435,6 +439,10 @@
     {
       "period": "2026",
       "views": 293638
+    },
+    {
+      "period": "2027",
+      "views": 11875
     }
   ]
 }

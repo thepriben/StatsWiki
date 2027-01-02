@@ -4,7 +4,7 @@
   "title": "Heath_Ledger",
   "description": "Australian actor (1979–2008)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Heath_Ledger.jpg?width=64",
-  "total": 52481609,
+  "total": 52494478,
   "monthly": [
     {
       "period": "2015-07",
@@ -557,6 +557,10 @@
     {
       "period": "2026-12",
       "views": 200515
+    },
+    {
+      "period": "2027-01",
+      "views": 12869
     }
   ],
   "yearly": [
@@ -607,6 +611,10 @@
     {
       "period": "2026",
       "views": 3940592
+    },
+    {
+      "period": "2027",
+      "views": 12869
     }
   ]
 }

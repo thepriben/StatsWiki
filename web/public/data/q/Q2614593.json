@@ -4,7 +4,7 @@
   "title": "Draymond_Green",
   "description": "American basketball player (born 1990)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Draymond_Green_2019.jpg?width=64",
-  "total": 3279447,
+  "total": 3303909,
   "monthly": [
     {
       "period": "2015-12",
@@ -181,6 +181,10 @@
     {
       "period": "2026-12",
       "views": 135572
+    },
+    {
+      "period": "2027-01",
+      "views": 24462
     }
   ],
   "yearly": [
@@ -227,6 +231,10 @@
     {
       "period": "2026",
       "views": 316108
+    },
+    {
+      "period": "2027",
+      "views": 24462
     }
   ]
 }

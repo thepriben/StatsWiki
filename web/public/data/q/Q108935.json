@@ -4,7 +4,7 @@
   "title": "Mary_Steenburgen",
   "description": "American actress, singer and songwriter",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/MarySteenburgenDec09_%28square-trim%29.jpg?width=64",
-  "total": 3692898,
+  "total": 3706102,
   "monthly": [
     {
       "period": "2015-10",
@@ -213,6 +213,10 @@
     {
       "period": "2026-12",
       "views": 310470
+    },
+    {
+      "period": "2027-01",
+      "views": 13204
     }
   ],
   "yearly": [
@@ -263,6 +267,10 @@
     {
       "period": "2026",
       "views": 766954
+    },
+    {
+      "period": "2027",
+      "views": 13204
     }
   ]
 }

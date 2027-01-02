@@ -4,7 +4,7 @@
   "title": "Laure_Ferrari",
   "description": "French politician",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Laure_Ferrari_at_Exposition_%C3%A0_La_Rotonde.jpg?width=64",
-  "total": 102617,
+  "total": 138410,
   "monthly": [
     {
       "period": "2024-07",
@@ -21,6 +21,10 @@
     {
       "period": "2026-07",
       "views": 12009
+    },
+    {
+      "period": "2027-01",
+      "views": 35793
     }
   ],
   "yearly": [
@@ -35,6 +39,10 @@
     {
       "period": "2026",
       "views": 23879
+    },
+    {
+      "period": "2027",
+      "views": 35793
     }
   ]
 }

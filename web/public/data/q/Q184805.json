@@ -4,7 +4,7 @@
   "title": "Tom_Waits",
   "description": "American singer-songwriter and actor (born 1949)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tom_Waits_%281974%E2%80%9375_Asylum_publicity_photo_-_with_cigarette%29.jpg?width=64",
-  "total": 633785,
+  "total": 643649,
   "monthly": [
     {
       "period": "2015-10",
@@ -61,6 +61,10 @@
     {
       "period": "2026-12",
       "views": 147841
+    },
+    {
+      "period": "2027-01",
+      "views": 9864
     }
   ],
   "yearly": [
@@ -95,6 +99,10 @@
     {
       "period": "2026",
       "views": 155814
+    },
+    {
+      "period": "2027",
+      "views": 9864
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "The_Lord_of_the_Rings:_The_Hunt_for_Gollum",
   "description": "upcoming film directed by Andy Serkis",
   "image": "",
-  "total": 700760,
+  "total": 712993,
   "monthly": [
     {
       "period": "2026-04",
@@ -25,12 +25,20 @@
     {
       "period": "2026-12",
       "views": 565029
+    },
+    {
+      "period": "2027-01",
+      "views": 12233
     }
   ],
   "yearly": [
     {
       "period": "2026",
       "views": 700760
+    },
+    {
+      "period": "2027",
+      "views": 12233
     }
   ]
 }

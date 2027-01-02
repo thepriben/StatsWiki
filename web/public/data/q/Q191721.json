@@ -4,7 +4,7 @@
   "title": "Bay_of_Pigs_Invasion",
   "description": "Failed invasion of Cuba in April 1961 by Cuban exiles backed by the United States Central Intelligence Agency (CIA), aimed at overthrowing Fidel Castro's government",
   "image": "",
-  "total": 687342,
+  "total": 697596,
   "monthly": [
     {
       "period": "2016-03",
@@ -65,6 +65,10 @@
     {
       "period": "2026-12",
       "views": 212723
+    },
+    {
+      "period": "2027-01",
+      "views": 10254
     }
   ],
   "yearly": [
@@ -91,6 +95,10 @@
     {
       "period": "2026",
       "views": 252877
+    },
+    {
+      "period": "2027",
+      "views": 10254
     }
   ]
 }

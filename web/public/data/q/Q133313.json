@@ -4,7 +4,7 @@
   "title": "Jake_Gyllenhaal",
   "description": "American actor (born 1980)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Jake_Gyllenhaal_2019_by_Glenn_Francis.jpg?width=64",
-  "total": 27352823,
+  "total": 27362432,
   "monthly": [
     {
       "period": "2015-07",
@@ -541,6 +541,10 @@
     {
       "period": "2026-12",
       "views": 134324
+    },
+    {
+      "period": "2027-01",
+      "views": 9609
     }
   ],
   "yearly": [
@@ -591,6 +595,10 @@
     {
       "period": "2026",
       "views": 1521188
+    },
+    {
+      "period": "2027",
+      "views": 9609
     }
   ]
 }

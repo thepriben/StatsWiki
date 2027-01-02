@@ -4,7 +4,7 @@
   "title": "Goliath_(TV_series)",
   "description": "American legal drama web television series",
   "image": "",
-  "total": 1079916,
+  "total": 1122236,
   "monthly": [
     {
       "period": "2016-10",
@@ -41,6 +41,10 @@
     {
       "period": "2026-12",
       "views": 308389
+    },
+    {
+      "period": "2027-01",
+      "views": 42320
     }
   ],
   "yearly": [
@@ -71,6 +75,10 @@
     {
       "period": "2026",
       "views": 308389
+    },
+    {
+      "period": "2027",
+      "views": 42320
     }
   ]
 }

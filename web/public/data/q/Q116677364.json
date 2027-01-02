@@ -4,7 +4,7 @@
   "title": "Michael_(2026_film)",
   "description": "2026 film directed by Antoine Fuqua",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Michael_logo.png?width=64",
-  "total": 10926678,
+  "total": 10939926,
   "monthly": [
     {
       "period": "2025-11",
@@ -49,6 +49,10 @@
     {
       "period": "2026-12",
       "views": 133059
+    },
+    {
+      "period": "2027-01",
+      "views": 13248
     }
   ],
   "yearly": [
@@ -59,6 +63,10 @@
     {
       "period": "2026",
       "views": 10365451
+    },
+    {
+      "period": "2027",
+      "views": 13248
     }
   ]
 }

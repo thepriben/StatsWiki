@@ -4,7 +4,7 @@
   "title": "Julianne_Moore",
   "description": "British-American actress and author",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Julianne_Moore_66%C3%A8me_Festival_de_Venise_%28Mostra%29_color_crop.JPG?width=64",
-  "total": 1987930,
+  "total": 2001155,
   "monthly": [
     {
       "period": "2015-08",
@@ -165,6 +165,10 @@
     {
       "period": "2026-12",
       "views": 148281
+    },
+    {
+      "period": "2027-01",
+      "views": 13225
     }
   ],
   "yearly": [
@@ -211,6 +215,10 @@
     {
       "period": "2026",
       "views": 241931
+    },
+    {
+      "period": "2027",
+      "views": 13225
     }
   ]
 }

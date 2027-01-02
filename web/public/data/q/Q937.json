@@ -4,7 +4,7 @@
   "title": "Albert_Einstein",
   "description": "german-born theoretical physicist (1879–1955)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Einstein_1921_by_F_Schmutzer_-_restoration.jpg?width=64",
-  "total": 67209491,
+  "total": 67223925,
   "monthly": [
     {
       "period": "2015-07",
@@ -557,6 +557,10 @@
     {
       "period": "2026-12",
       "views": 181110
+    },
+    {
+      "period": "2027-01",
+      "views": 14434
     }
   ],
   "yearly": [
@@ -607,6 +611,10 @@
     {
       "period": "2026",
       "views": 3762953
+    },
+    {
+      "period": "2027",
+      "views": 14434
     }
   ]
 }

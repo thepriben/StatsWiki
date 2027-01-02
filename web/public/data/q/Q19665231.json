@@ -4,7 +4,7 @@
   "title": "Za'Darius_Smith",
   "description": "American football player (born 1992)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Za%27Darius_Smith.jpg?width=64",
-  "total": 342098,
+  "total": 352100,
   "monthly": [
     {
       "period": "2019-10",
@@ -45,6 +45,10 @@
     {
       "period": "2026-12",
       "views": 12441
+    },
+    {
+      "period": "2027-01",
+      "views": 10002
     }
   ],
   "yearly": [
@@ -75,6 +79,10 @@
     {
       "period": "2026",
       "views": 36914
+    },
+    {
+      "period": "2027",
+      "views": 10002
     }
   ]
 }

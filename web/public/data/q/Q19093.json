@@ -4,7 +4,7 @@
   "title": "List_of_countries_by_GDP_(nominal)",
   "description": "market value of all final goods and services from a nation in a given year",
   "image": "",
-  "total": 55906143,
+  "total": 55917097,
   "monthly": [
     {
       "period": "2015-07",
@@ -557,6 +557,10 @@
     {
       "period": "2026-12",
       "views": 309179
+    },
+    {
+      "period": "2027-01",
+      "views": 10954
     }
   ],
   "yearly": [
@@ -607,6 +611,10 @@
     {
       "period": "2026",
       "views": 5147911
+    },
+    {
+      "period": "2027",
+      "views": 10954
     }
   ]
 }

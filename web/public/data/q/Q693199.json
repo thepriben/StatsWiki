@@ -4,7 +4,7 @@
   "title": "Arnel_Pineda",
   "description": "Filipino singer",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Arnel_Pineda_by_Phey_Palma.jpg?width=64",
-  "total": 504391,
+  "total": 631978,
   "monthly": [
     {
       "period": "2015-10",
@@ -41,6 +41,10 @@
     {
       "period": "2026-12",
       "views": 8209
+    },
+    {
+      "period": "2027-01",
+      "views": 127587
     }
   ],
   "yearly": [
@@ -75,6 +79,10 @@
     {
       "period": "2026",
       "views": 8209
+    },
+    {
+      "period": "2027",
+      "views": 127587
     }
   ]
 }

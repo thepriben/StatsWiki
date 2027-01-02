@@ -4,7 +4,7 @@
   "title": "Lainey_Wilson",
   "description": "American country singer",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Lainey_Wilson_2020.jpg?width=64",
-  "total": 3594333,
+  "total": 3655794,
   "monthly": [
     {
       "period": "2021-09",
@@ -181,6 +181,10 @@
     {
       "period": "2026-12",
       "views": 7820
+    },
+    {
+      "period": "2027-01",
+      "views": 61461
     }
   ],
   "yearly": [
@@ -207,6 +211,10 @@
     {
       "period": "2026",
       "views": 471816
+    },
+    {
+      "period": "2027",
+      "views": 61461
     }
   ]
 }

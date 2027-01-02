@@ -4,7 +4,7 @@
   "title": "Benson_Boone",
   "description": "American singer",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Benson_Boone_Press_Copy_Warner_Records_%28cropped%29.png?width=64",
-  "total": 6458180,
+  "total": 6491115,
   "monthly": [
     {
       "period": "2024-03",
@@ -93,6 +93,10 @@
     {
       "period": "2026-06",
       "views": 9456
+    },
+    {
+      "period": "2027-01",
+      "views": 32935
     }
   ],
   "yearly": [
@@ -107,6 +111,10 @@
     {
       "period": "2026",
       "views": 100037
+    },
+    {
+      "period": "2027",
+      "views": 32935
     }
   ]
 }

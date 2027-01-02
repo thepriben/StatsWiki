@@ -4,7 +4,7 @@
   "title": "Ronnie_Dunn",
   "description": "American musician",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/RonnieDunnApr10.jpg?width=64",
-  "total": 199745,
+  "total": 211974,
   "monthly": [
     {
       "period": "2019-03",
@@ -41,6 +41,10 @@
     {
       "period": "2026-11",
       "views": 46178
+    },
+    {
+      "period": "2027-01",
+      "views": 12229
     }
   ],
   "yearly": [
@@ -63,6 +67,10 @@
     {
       "period": "2026",
       "views": 62887
+    },
+    {
+      "period": "2027",
+      "views": 12229
     }
   ]
 }

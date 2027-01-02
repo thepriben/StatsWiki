@@ -4,7 +4,7 @@
   "title": "Notre_Dame_Fighting_Irish_football",
   "description": "American football program of the University of Notre Dame",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Notredamestadiumgamedayband.jpg?width=64",
-  "total": 1045254,
+  "total": 1061773,
   "monthly": [
     {
       "period": "2016-09",
@@ -105,6 +105,10 @@
     {
       "period": "2026-11",
       "views": 13157
+    },
+    {
+      "period": "2027-01",
+      "views": 16519
     }
   ],
   "yearly": [
@@ -151,6 +155,10 @@
     {
       "period": "2026",
       "views": 37755
+    },
+    {
+      "period": "2027",
+      "views": 16519
     }
   ]
 }

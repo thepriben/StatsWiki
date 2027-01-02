@@ -4,7 +4,7 @@
   "title": "Elizabeth_Holmes",
   "description": "American biotechnology entrepreneur convicted of fraud",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Elizabeth_Holmes_2014_%28cropped_2%29.jpg?width=64",
-  "total": 31148136,
+  "total": 31203555,
   "monthly": [
     {
       "period": "2015-08",
@@ -337,6 +337,10 @@
     {
       "period": "2026-12",
       "views": 1682571
+    },
+    {
+      "period": "2027-01",
+      "views": 55419
     }
   ],
   "yearly": [
@@ -383,6 +387,10 @@
     {
       "period": "2026",
       "views": 10438308
+    },
+    {
+      "period": "2027",
+      "views": 55419
     }
   ]
 }

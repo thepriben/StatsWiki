@@ -4,7 +4,7 @@
   "title": "Phil_Lynott",
   "description": "Irish rock musician (1949–1986)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Thin_lizzy_22041980_01_400.jpg?width=64",
-  "total": 523348,
+  "total": 532827,
   "monthly": [
     {
       "period": "2016-01",
@@ -85,6 +85,10 @@
     {
       "period": "2026-10",
       "views": 10772
+    },
+    {
+      "period": "2027-01",
+      "views": 9479
     }
   ],
   "yearly": [
@@ -127,6 +131,10 @@
     {
       "period": "2026",
       "views": 42925
+    },
+    {
+      "period": "2027",
+      "views": 9479
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Patrick_Stewart",
   "description": "English actor (1940–2026)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Patrick_Stewart_1999_%28retouch%29.jpg?width=64",
-  "total": 11731087,
+  "total": 11750204,
   "monthly": [
     {
       "period": "2015-07",
@@ -281,6 +281,10 @@
     {
       "period": "2026-12",
       "views": 777008
+    },
+    {
+      "period": "2027-01",
+      "views": 19117
     }
   ],
   "yearly": [
@@ -331,6 +335,10 @@
     {
       "period": "2026",
       "views": 6527213
+    },
+    {
+      "period": "2027",
+      "views": 19117
     }
   ]
 }

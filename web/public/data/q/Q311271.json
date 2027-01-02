@@ -4,7 +4,7 @@
   "title": "John_Lithgow",
   "description": "American actor (born 1945)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/John_Lithgow_at_Met_Opera_Opening_in_2008.jpg?width=64",
-  "total": 2675040,
+  "total": 2709478,
   "monthly": [
     {
       "period": "2016-10",
@@ -149,6 +149,10 @@
     {
       "period": "2026-12",
       "views": 560362
+    },
+    {
+      "period": "2027-01",
+      "views": 34438
     }
   ],
   "yearly": [
@@ -191,6 +195,10 @@
     {
       "period": "2026",
       "views": 768306
+    },
+    {
+      "period": "2027",
+      "views": 34438
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Mammootty",
   "description": "Indian actor and film producer",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/ActorMammootty.jpg?width=64",
-  "total": 945059,
+  "total": 956989,
   "monthly": [
     {
       "period": "2016-09",
@@ -109,6 +109,10 @@
     {
       "period": "2026-12",
       "views": 61461
+    },
+    {
+      "period": "2027-01",
+      "views": 11930
     }
   ],
   "yearly": [
@@ -155,6 +159,10 @@
     {
       "period": "2026",
       "views": 177910
+    },
+    {
+      "period": "2027",
+      "views": 11930
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Harry_Potter_(TV_series)",
   "description": "HBO fantasy television series",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Harry_Potter_TV_series_logo.png?width=64",
-  "total": 3756028,
+  "total": 3901904,
   "monthly": [
     {
       "period": "2025-07",
@@ -41,6 +41,10 @@
     {
       "period": "2026-12",
       "views": 2624739
+    },
+    {
+      "period": "2027-01",
+      "views": 145876
     }
   ],
   "yearly": [
@@ -51,6 +55,10 @@
     {
       "period": "2026",
       "views": 3658243
+    },
+    {
+      "period": "2027",
+      "views": 145876
     }
   ]
 }

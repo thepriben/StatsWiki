@@ -4,7 +4,7 @@
   "title": "Ben_Stiller",
   "description": "American actor and comedian (born 1965)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ben_Stiller_at_the_2024_Toronto_International_Film_Festival_%28cropped%29.jpg?width=64",
-  "total": 5527589,
+  "total": 5536951,
   "monthly": [
     {
       "period": "2015-07",
@@ -293,6 +293,10 @@
     {
       "period": "2026-12",
       "views": 53316
+    },
+    {
+      "period": "2027-01",
+      "views": 9362
     }
   ],
   "yearly": [
@@ -343,6 +347,10 @@
     {
       "period": "2026",
       "views": 533964
+    },
+    {
+      "period": "2027",
+      "views": 9362
     }
   ]
 }

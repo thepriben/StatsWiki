@@ -4,7 +4,7 @@
   "title": "Claire_Richards",
   "description": "British singer",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Claire_Richards_Ultimate_Tour_Newcastle_2012.jpg?width=64",
-  "total": 85526,
+  "total": 117292,
   "monthly": [
     {
       "period": "2017-03",
@@ -21,6 +21,10 @@
     {
       "period": "2026-12",
       "views": 31017
+    },
+    {
+      "period": "2027-01",
+      "views": 31766
     }
   ],
   "yearly": [
@@ -35,6 +39,10 @@
     {
       "period": "2026",
       "views": 31017
+    },
+    {
+      "period": "2027",
+      "views": 31766
     }
   ]
 }

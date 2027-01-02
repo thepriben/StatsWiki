@@ -4,7 +4,7 @@
   "title": "Gunner_Stockton",
   "description": "American football player",
   "image": "",
-  "total": 355510,
+  "total": 373577,
   "monthly": [
     {
       "period": "2024-12",
@@ -41,6 +41,10 @@
     {
       "period": "2026-12",
       "views": 46962
+    },
+    {
+      "period": "2027-01",
+      "views": 18067
     }
   ],
   "yearly": [
@@ -55,6 +59,10 @@
     {
       "period": "2026",
       "views": 136694
+    },
+    {
+      "period": "2027",
+      "views": 18067
     }
   ]
 }

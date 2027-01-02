@@ -4,7 +4,7 @@
   "title": "Tom_Burke_(actor)",
   "description": "British actor",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tom-Burke.jpg?width=64",
-  "total": 2614404,
+  "total": 2627189,
   "monthly": [
     {
       "period": "2016-01",
@@ -73,6 +73,10 @@
     {
       "period": "2026-12",
       "views": 388271
+    },
+    {
+      "period": "2027-01",
+      "views": 12785
     }
   ],
   "yearly": [
@@ -107,6 +111,10 @@
     {
       "period": "2026",
       "views": 860885
+    },
+    {
+      "period": "2027",
+      "views": 12785
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Anderson_Cooper",
   "description": "American journalist (born 1967)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Anderson_Cooper_crop.jpg?width=64",
-  "total": 7812518,
+  "total": 7938244,
   "monthly": [
     {
       "period": "2015-09",
@@ -329,6 +329,10 @@
     {
       "period": "2026-12",
       "views": 15454
+    },
+    {
+      "period": "2027-01",
+      "views": 125726
     }
   ],
   "yearly": [
@@ -379,6 +383,10 @@
     {
       "period": "2026",
       "views": 291254
+    },
+    {
+      "period": "2027",
+      "views": 125726
     }
   ]
 }

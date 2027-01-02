@@ -4,7 +4,7 @@
   "title": "The_Hunger_Games_(film_series)",
   "description": "American media franchise",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Hunger_Games_%28Liongate_films%29_logo.svg?width=64",
-  "total": 4143996,
+  "total": 4156893,
   "monthly": [
     {
       "period": "2015-07",
@@ -109,6 +109,10 @@
     {
       "period": "2026-12",
       "views": 261574
+    },
+    {
+      "period": "2027-01",
+      "views": 12897
     }
   ],
   "yearly": [
@@ -147,6 +151,10 @@
     {
       "period": "2026",
       "views": 915319
+    },
+    {
+      "period": "2027",
+      "views": 12897
     }
   ]
 }

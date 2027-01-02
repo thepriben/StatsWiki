@@ -4,7 +4,7 @@
   "title": "List_of_countries_and_dependencies_by_area",
   "description": "Wikimedia ranked list",
   "image": "",
-  "total": 5047601,
+  "total": 5062331,
   "monthly": [
     {
       "period": "2015-08",
@@ -205,6 +205,10 @@
     {
       "period": "2026-09",
       "views": 87377
+    },
+    {
+      "period": "2027-01",
+      "views": 14730
     }
   ],
   "yearly": [
@@ -247,6 +251,10 @@
     {
       "period": "2026",
       "views": 1493859
+    },
+    {
+      "period": "2027",
+      "views": 14730
     }
   ]
 }

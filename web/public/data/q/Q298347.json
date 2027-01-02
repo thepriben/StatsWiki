@@ -4,7 +4,7 @@
   "title": "Nicholas_Hoult",
   "description": "English actor (born 1989)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/NicholasHoultTolkien2.jpg?width=64",
-  "total": 5487635,
+  "total": 5497884,
   "monthly": [
     {
       "period": "2015-08",
@@ -217,6 +217,10 @@
     {
       "period": "2026-12",
       "views": 95869
+    },
+    {
+      "period": "2027-01",
+      "views": 10249
     }
   ],
   "yearly": [
@@ -263,6 +267,10 @@
     {
       "period": "2026",
       "views": 482620
+    },
+    {
+      "period": "2027",
+      "views": 10249
     }
   ]
 }

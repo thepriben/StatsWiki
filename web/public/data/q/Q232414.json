@@ -4,7 +4,7 @@
   "title": "Lisa_Bonet",
   "description": "American actress",
   "image": "",
-  "total": 22491650,
+  "total": 22501661,
   "monthly": [
     {
       "period": "2015-07",
@@ -445,6 +445,10 @@
     {
       "period": "2026-12",
       "views": 580593
+    },
+    {
+      "period": "2027-01",
+      "views": 10011
     }
   ],
   "yearly": [
@@ -495,6 +499,10 @@
     {
       "period": "2026",
       "views": 1132317
+    },
+    {
+      "period": "2027",
+      "views": 10011
     }
   ]
 }

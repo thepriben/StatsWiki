@@ -1,0 +1,52 @@
+{
+  "qid": "Q1438821",
+  "label": "Richard Quest",
+  "title": "Richard_Quest",
+  "description": "English television journalist",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Richard_Quest_2014.jpg?width=64",
+  "total": 85317,
+  "monthly": [
+    {
+      "period": "2020-01",
+      "views": 14628
+    },
+    {
+      "period": "2021-01",
+      "views": 14832
+    },
+    {
+      "period": "2024-01",
+      "views": 20627
+    },
+    {
+      "period": "2025-01",
+      "views": 25011
+    },
+    {
+      "period": "2027-01",
+      "views": 10219
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2020",
+      "views": 14628
+    },
+    {
+      "period": "2021",
+      "views": 14832
+    },
+    {
+      "period": "2024",
+      "views": 20627
+    },
+    {
+      "period": "2025",
+      "views": 25011
+    },
+    {
+      "period": "2027",
+      "views": 10219
+    }
+  ]
+}

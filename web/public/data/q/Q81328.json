@@ -4,7 +4,7 @@
   "title": "Harrison_Ford",
   "description": "American actor (born 1942)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Harrison_Ford_-_Televerse_2025-03.jpg?width=64",
-  "total": 35468362,
+  "total": 35479913,
   "monthly": [
     {
       "period": "2015-07",
@@ -553,6 +553,10 @@
     {
       "period": "2026-12",
       "views": 234132
+    },
+    {
+      "period": "2027-01",
+      "views": 11551
     }
   ],
   "yearly": [
@@ -603,6 +607,10 @@
     {
       "period": "2026",
       "views": 3144709
+    },
+    {
+      "period": "2027",
+      "views": 11551
     }
   ]
 }

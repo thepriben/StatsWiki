@@ -4,7 +4,7 @@
   "title": "The_Gilded_Age_(TV_series)",
   "description": "American television series",
   "image": "",
-  "total": 6204194,
+  "total": 6222185,
   "monthly": [
     {
       "period": "2022-01",
@@ -69,6 +69,10 @@
     {
       "period": "2026-12",
       "views": 667190
+    },
+    {
+      "period": "2027-01",
+      "views": 17991
     }
   ],
   "yearly": [
@@ -91,6 +95,10 @@
     {
       "period": "2026",
       "views": 1226249
+    },
+    {
+      "period": "2027",
+      "views": 17991
     }
   ]
 }

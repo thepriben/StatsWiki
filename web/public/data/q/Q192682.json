@@ -4,7 +4,7 @@
   "title": "Ryan_Reynolds",
   "description": "Canadian-American actor and entrepreneur (born 1976)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Deadpool_2_Japan_Premiere_Red_Carpet_Ryan_Reynolds_%28cropped%29.jpg?width=64",
-  "total": 71084058,
+  "total": 71097240,
   "monthly": [
     {
       "period": "2015-07",
@@ -557,6 +557,10 @@
     {
       "period": "2026-12",
       "views": 354666
+    },
+    {
+      "period": "2027-01",
+      "views": 13182
     }
   ],
   "yearly": [
@@ -607,6 +611,10 @@
     {
       "period": "2026",
       "views": 2908495
+    },
+    {
+      "period": "2027",
+      "views": 13182
     }
   ]
 }

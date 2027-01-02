@@ -4,7 +4,7 @@
   "title": "Once_Upon_a_Time_in_Hollywood",
   "description": "2019 film directed by Quentin Tarantino",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Once_Upon_a_Time_in_Hollywood_logo.svg?width=64",
-  "total": 28213277,
+  "total": 28240525,
   "monthly": [
     {
       "period": "2018-06",
@@ -377,6 +377,10 @@
     {
       "period": "2026-12",
       "views": 536886
+    },
+    {
+      "period": "2027-01",
+      "views": 27248
     }
   ],
   "yearly": [
@@ -415,6 +419,10 @@
     {
       "period": "2026",
       "views": 1340316
+    },
+    {
+      "period": "2027",
+      "views": 27248
     }
   ]
 }

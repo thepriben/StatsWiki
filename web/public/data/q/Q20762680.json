@@ -4,7 +4,7 @@
   "title": "Jumanji:_Welcome_to_the_Jungle",
   "description": "2017 film directed by Jake Kasdan",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/8341_CTB_671_26-12-2017.jpg?width=64",
-  "total": 7740540,
+  "total": 7757200,
   "monthly": [
     {
       "period": "2017-06",
@@ -133,6 +133,10 @@
     {
       "period": "2026-12",
       "views": 142992
+    },
+    {
+      "period": "2027-01",
+      "views": 16660
     }
   ],
   "yearly": [
@@ -159,6 +163,10 @@
     {
       "period": "2026",
       "views": 159833
+    },
+    {
+      "period": "2027",
+      "views": 16660
     }
   ]
 }

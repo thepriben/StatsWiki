@@ -4,7 +4,7 @@
   "title": "Al_Michaels",
   "description": "American television sportscaster",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Al_Michaels.jpg?width=64",
-  "total": 1660016,
+  "total": 1674444,
   "monthly": [
     {
       "period": "2015-08",
@@ -205,6 +205,10 @@
     {
       "period": "2026-12",
       "views": 34329
+    },
+    {
+      "period": "2027-01",
+      "views": 14428
     }
   ],
   "yearly": [
@@ -255,6 +259,10 @@
     {
       "period": "2026",
       "views": 206916
+    },
+    {
+      "period": "2027",
+      "views": 14428
     }
   ]
 }

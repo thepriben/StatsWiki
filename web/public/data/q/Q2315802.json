@@ -4,7 +4,7 @@
   "title": "Dakota_Johnson",
   "description": "American actress (born 1989)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/59th_Karlovy_Vary_International_Film_Festival%2C_Dakota_Johnson_01_%28cropped%29.jpg?width=64",
-  "total": 33326341,
+  "total": 33350529,
   "monthly": [
     {
       "period": "2015-07",
@@ -525,6 +525,10 @@
     {
       "period": "2026-12",
       "views": 432990
+    },
+    {
+      "period": "2027-01",
+      "views": 24188
     }
   ],
   "yearly": [
@@ -575,6 +579,10 @@
     {
       "period": "2026",
       "views": 3844631
+    },
+    {
+      "period": "2027",
+      "views": 24188
     }
   ]
 }

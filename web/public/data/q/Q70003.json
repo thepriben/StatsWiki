@@ -4,7 +4,7 @@
   "title": "Sandra_Hüller",
   "description": "German actress (born 1978)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/MKr23529_Sandra_H%C3%BCller_%28Sisi_%26_Ich%2C_Berlinale_2023%29.jpg?width=64",
-  "total": 1456352,
+  "total": 1465951,
   "monthly": [
     {
       "period": "2024-01",
@@ -53,6 +53,10 @@
     {
       "period": "2026-12",
       "views": 125256
+    },
+    {
+      "period": "2027-01",
+      "views": 9599
     }
   ],
   "yearly": [
@@ -67,6 +71,10 @@
     {
       "period": "2026",
       "views": 1092118
+    },
+    {
+      "period": "2027",
+      "views": 9599
     }
   ]
 }

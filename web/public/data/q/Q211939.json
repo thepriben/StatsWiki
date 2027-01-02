@@ -4,7 +4,7 @@
   "title": "Auld_Lang_Syne",
   "description": "Robert Burns poem set to traditional melody",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/37_Auld_Lang_Syne.png?width=64",
-  "total": 4702251,
+  "total": 4815254,
   "monthly": [
     {
       "period": "2015-09",
@@ -133,6 +133,10 @@
     {
       "period": "2026-12",
       "views": 86886
+    },
+    {
+      "period": "2027-01",
+      "views": 113003
     }
   ],
   "yearly": [
@@ -183,6 +187,10 @@
     {
       "period": "2026",
       "views": 209255
+    },
+    {
+      "period": "2027",
+      "views": 113003
     }
   ]
 }

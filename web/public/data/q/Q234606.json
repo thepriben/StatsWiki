@@ -4,7 +4,7 @@
   "title": "Martha_Stewart",
   "description": "American businesswoman, writer, TV personality (born 1941)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Martha_Stewart_2011_Shankbone.JPG?width=64",
-  "total": 4342821,
+  "total": 4353170,
   "monthly": [
     {
       "period": "2015-08",
@@ -253,6 +253,10 @@
     {
       "period": "2026-12",
       "views": 41724
+    },
+    {
+      "period": "2027-01",
+      "views": 10349
     }
   ],
   "yearly": [
@@ -303,6 +307,10 @@
     {
       "period": "2026",
       "views": 169758
+    },
+    {
+      "period": "2027",
+      "views": 10349
     }
   ]
 }

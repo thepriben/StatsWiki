@@ -4,7 +4,7 @@
   "title": "Justin_Timberlake",
   "description": "American singer and actor (born 1981)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Justin_Timberlake_by_Gage_Skidmore_2.jpg?width=64",
-  "total": 15025999,
+  "total": 15040672,
   "monthly": [
     {
       "period": "2015-07",
@@ -397,6 +397,10 @@
     {
       "period": "2026-12",
       "views": 751918
+    },
+    {
+      "period": "2027-01",
+      "views": 14673
     }
   ],
   "yearly": [
@@ -447,6 +451,10 @@
     {
       "period": "2026",
       "views": 1064919
+    },
+    {
+      "period": "2027",
+      "views": 14673
     }
   ]
 }

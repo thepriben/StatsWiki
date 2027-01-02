@@ -4,7 +4,7 @@
   "title": "Donald_Sutherland",
   "description": "Canadian actor (1935–2024)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Donald_Sutherland_%28cropped%29.JPG?width=64",
-  "total": 5155556,
+  "total": 5169934,
   "monthly": [
     {
       "period": "2015-11",
@@ -181,6 +181,10 @@
     {
       "period": "2026-12",
       "views": 154026
+    },
+    {
+      "period": "2027-01",
+      "views": 14378
     }
   ],
   "yearly": [
@@ -231,6 +235,10 @@
     {
       "period": "2026",
       "views": 521900
+    },
+    {
+      "period": "2027",
+      "views": 14378
     }
   ]
 }

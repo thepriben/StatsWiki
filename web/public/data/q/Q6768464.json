@@ -4,7 +4,7 @@
   "title": "Mark_Labbett",
   "description": "British television personality",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/MarkLabbettTheChase.jpg?width=64",
-  "total": 391296,
+  "total": 410194,
   "monthly": [
     {
       "period": "2016-01",
@@ -57,6 +57,10 @@
     {
       "period": "2026-12",
       "views": 130530
+    },
+    {
+      "period": "2027-01",
+      "views": 18898
     }
   ],
   "yearly": [
@@ -87,6 +91,10 @@
     {
       "period": "2026",
       "views": 130530
+    },
+    {
+      "period": "2027",
+      "views": 18898
     }
   ]
 }

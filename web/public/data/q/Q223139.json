@@ -4,7 +4,7 @@
   "title": "North_by_Northwest",
   "description": "1959 film by Alfred Hitchcock",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/North_by_Northwest_movie_trailer_screenshot_%285%29.jpg?width=64",
-  "total": 420283,
+  "total": 444019,
   "monthly": [
     {
       "period": "2015-07",
@@ -117,6 +117,10 @@
     {
       "period": "2026-10",
       "views": 15534
+    },
+    {
+      "period": "2027-01",
+      "views": 23736
     }
   ],
   "yearly": [
@@ -159,6 +163,10 @@
     {
       "period": "2026",
       "views": 41276
+    },
+    {
+      "period": "2027",
+      "views": 23736
     }
   ]
 }

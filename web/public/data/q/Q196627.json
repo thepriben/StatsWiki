@@ -4,7 +4,7 @@
   "title": "New_Year's_Day",
   "description": "first day of the year in the Gregorian calendar; 1 January; usually a public holiday",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Wildsch%C3%B6nau_feiert_Neues_Jahr_03.jpg?width=64",
-  "total": 3881926,
+  "total": 4129942,
   "monthly": [
     {
       "period": "2015-12",
@@ -89,6 +89,10 @@
     {
       "period": "2026-12",
       "views": 27062
+    },
+    {
+      "period": "2027-01",
+      "views": 248016
     }
   ],
   "yearly": [
@@ -139,6 +143,10 @@
     {
       "period": "2026",
       "views": 276305
+    },
+    {
+      "period": "2027",
+      "views": 248016
     }
   ]
 }

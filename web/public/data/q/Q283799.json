@@ -4,7 +4,7 @@
   "title": "XXX_(2002_film)",
   "description": "2002 film directed by Rob Cohen",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Xxx-movie-logo.png?width=64",
-  "total": 84098418,
+  "total": 84145314,
   "monthly": [
     {
       "period": "2015-12",
@@ -449,6 +449,10 @@
     {
       "period": "2026-12",
       "views": 1255808
+    },
+    {
+      "period": "2027-01",
+      "views": 46896
     }
   ],
   "yearly": [
@@ -499,6 +503,10 @@
     {
       "period": "2026",
       "views": 10918647
+    },
+    {
+      "period": "2027",
+      "views": 46896
     }
   ]
 }

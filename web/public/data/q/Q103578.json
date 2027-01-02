@@ -4,7 +4,7 @@
   "title": "Macaulay_Culkin",
   "description": "American actor and singer (born 1980)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Macaulay_Culkin_-_Home_Alone_35th.jpg?width=64",
-  "total": 38616544,
+  "total": 38639021,
   "monthly": [
     {
       "period": "2015-07",
@@ -505,6 +505,10 @@
     {
       "period": "2026-12",
       "views": 1342274
+    },
+    {
+      "period": "2027-01",
+      "views": 22477
     }
   ],
   "yearly": [
@@ -555,6 +559,10 @@
     {
       "period": "2026",
       "views": 3631559
+    },
+    {
+      "period": "2027",
+      "views": 22477
     }
   ]
 }

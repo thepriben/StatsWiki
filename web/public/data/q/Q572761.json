@@ -4,7 +4,7 @@
   "title": "Eiza_González",
   "description": "Mexican actress and singer",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Eiza_Gonz%C3%A1lez_-_AMC_The_Grove_-_Ash.jpg?width=64",
-  "total": 3671212,
+  "total": 3685195,
   "monthly": [
     {
       "period": "2016-09",
@@ -173,6 +173,10 @@
     {
       "period": "2026-09",
       "views": 118832
+    },
+    {
+      "period": "2027-01",
+      "views": 13983
     }
   ],
   "yearly": [
@@ -219,6 +223,10 @@
     {
       "period": "2026",
       "views": 435844
+    },
+    {
+      "period": "2027",
+      "views": 13983
     }
   ]
 }

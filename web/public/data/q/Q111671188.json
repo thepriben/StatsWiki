@@ -4,7 +4,7 @@
   "title": "Druski",
   "description": "American comedian and actor (born 1994)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Druski_Essence_Festival_of_Culture_2025_%28cropped%29.jpg?width=64",
-  "total": 927265,
+  "total": 949869,
   "monthly": [
     {
       "period": "2024-06",
@@ -61,6 +61,10 @@
     {
       "period": "2026-12",
       "views": 59803
+    },
+    {
+      "period": "2027-01",
+      "views": 22604
     }
   ],
   "yearly": [
@@ -75,6 +79,10 @@
     {
       "period": "2026",
       "views": 550371
+    },
+    {
+      "period": "2027",
+      "views": 22604
     }
   ]
 }

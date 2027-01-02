@@ -4,7 +4,7 @@
   "title": "Project_Hail_Mary_(film)",
   "description": "2026 film directed by Phil Lord and Christopher Miller",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Project_Hail_Mary_%282026%29_Logo.png?width=64",
-  "total": 13169673,
+  "total": 13199805,
   "monthly": [
     {
       "period": "2025-06",
@@ -61,6 +61,10 @@
     {
       "period": "2026-12",
       "views": 462940
+    },
+    {
+      "period": "2027-01",
+      "views": 30132
     }
   ],
   "yearly": [
@@ -71,6 +75,10 @@
     {
       "period": "2026",
       "views": 12967319
+    },
+    {
+      "period": "2027",
+      "views": 30132
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "2026_PDC_World_Darts_Championship",
   "description": "darts tournament",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/APalace_1.jpg?width=64",
-  "total": 2642813,
+  "total": 2654404,
   "monthly": [
     {
       "period": "2025-11",
@@ -21,6 +21,10 @@
     {
       "period": "2026-12",
       "views": 158573
+    },
+    {
+      "period": "2027-01",
+      "views": 11591
     }
   ],
   "yearly": [
@@ -31,6 +35,10 @@
     {
       "period": "2026",
       "views": 640205
+    },
+    {
+      "period": "2027",
+      "views": 11591
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Rachel_McAdams",
   "description": "Canadian actress (born 1978)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Rachel_McAdams_-_Walk_of_Fame.jpg?width=64",
-  "total": 23300629,
+  "total": 23310641,
   "monthly": [
     {
       "period": "2015-07",
@@ -525,6 +525,10 @@
     {
       "period": "2026-12",
       "views": 223185
+    },
+    {
+      "period": "2027-01",
+      "views": 10012
     }
   ],
   "yearly": [
@@ -575,6 +579,10 @@
     {
       "period": "2026",
       "views": 2877461
+    },
+    {
+      "period": "2027",
+      "views": 10012
     }
   ]
 }

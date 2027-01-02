@@ -4,7 +4,7 @@
   "title": "Paul_Heaton",
   "description": "English singer-songwriter",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Paul-Heaton.jpg?width=64",
-  "total": 472065,
+  "total": 554096,
   "monthly": [
     {
       "period": "2015-12",
@@ -49,6 +49,10 @@
     {
       "period": "2026-12",
       "views": 49958
+    },
+    {
+      "period": "2027-01",
+      "views": 82031
     }
   ],
   "yearly": [
@@ -75,6 +79,10 @@
     {
       "period": "2026",
       "views": 220218
+    },
+    {
+      "period": "2027",
+      "views": 82031
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Strike_(TV_series)",
   "description": "2017 BBC TV series",
   "image": "",
-  "total": 1441267,
+  "total": 1450679,
   "monthly": [
     {
       "period": "2017-08",
@@ -45,6 +45,10 @@
     {
       "period": "2026-12",
       "views": 362678
+    },
+    {
+      "period": "2027-01",
+      "views": 9412
     }
   ],
   "yearly": [
@@ -75,6 +79,10 @@
     {
       "period": "2026",
       "views": 362678
+    },
+    {
+      "period": "2027",
+      "views": 9412
     }
   ]
 }

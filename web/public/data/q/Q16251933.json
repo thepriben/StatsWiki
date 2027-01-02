@@ -4,17 +4,25 @@
   "title": "Mundasupatti",
   "description": "2014 Tamil film directed by Ram Kumar",
   "image": "",
-  "total": 82986,
+  "total": 95240,
   "monthly": [
     {
       "period": "2026-12",
       "views": 82986
+    },
+    {
+      "period": "2027-01",
+      "views": 12254
     }
   ],
   "yearly": [
     {
       "period": "2026",
       "views": 82986
+    },
+    {
+      "period": "2027",
+      "views": 12254
     }
   ]
 }

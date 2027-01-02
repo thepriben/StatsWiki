@@ -4,7 +4,7 @@
   "title": "Chris_Hemsworth",
   "description": "Australian actor (born 1983)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Chris_Hemsworth_-_Crime_101.jpg?width=64",
-  "total": 44433664,
+  "total": 44451384,
   "monthly": [
     {
       "period": "2015-07",
@@ -545,6 +545,10 @@
     {
       "period": "2026-12",
       "views": 626259
+    },
+    {
+      "period": "2027-01",
+      "views": 17720
     }
   ],
   "yearly": [
@@ -595,6 +599,10 @@
     {
       "period": "2026",
       "views": 2116079
+    },
+    {
+      "period": "2027",
+      "views": 17720
     }
   ]
 }

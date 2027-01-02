@@ -4,7 +4,7 @@
   "title": "Salman_Khan",
   "description": "Indian actor and producer (born 1965)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Salmanrampwalk.png?width=64",
-  "total": 30265244,
+  "total": 30276712,
   "monthly": [
     {
       "period": "2015-07",
@@ -493,6 +493,10 @@
     {
       "period": "2026-12",
       "views": 184893
+    },
+    {
+      "period": "2027-01",
+      "views": 11468
     }
   ],
   "yearly": [
@@ -543,6 +547,10 @@
     {
       "period": "2026",
       "views": 308355
+    },
+    {
+      "period": "2027",
+      "views": 11468
     }
   ]
 }

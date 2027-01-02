@@ -4,7 +4,7 @@
   "title": "Jon_Bernthal",
   "description": "American actor (born 1976)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/JonBernthal-byPhilipRomano2.jpg?width=64",
-  "total": 9047394,
+  "total": 9071010,
   "monthly": [
     {
       "period": "2016-02",
@@ -257,6 +257,10 @@
     {
       "period": "2026-12",
       "views": 73762
+    },
+    {
+      "period": "2027-01",
+      "views": 23616
     }
   ],
   "yearly": [
@@ -303,6 +307,10 @@
     {
       "period": "2026",
       "views": 3926512
+    },
+    {
+      "period": "2027",
+      "views": 23616
     }
   ]
 }

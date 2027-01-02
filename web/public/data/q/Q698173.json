@@ -4,7 +4,7 @@
   "title": "Ana_de_Armas",
   "description": "Cuban actress (born 1988)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ana_de_Armas_%2854462619561%29_%28cropped_3%29.jpg?width=64",
-  "total": 28351924,
+  "total": 28362883,
   "monthly": [
     {
       "period": "2015-10",
@@ -397,6 +397,10 @@
     {
       "period": "2026-12",
       "views": 112161
+    },
+    {
+      "period": "2027-01",
+      "views": 10959
     }
   ],
   "yearly": [
@@ -447,6 +451,10 @@
     {
       "period": "2026",
       "views": 900548
+    },
+    {
+      "period": "2027",
+      "views": 10959
     }
   ]
 }

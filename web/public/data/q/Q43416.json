@@ -4,7 +4,7 @@
   "title": "Keanu_Reeves",
   "description": "Canadian actor and musician (born 1964)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Keanu_Reeves_at_TIFF_2025_02_%28Cropped%29.jpg?width=64",
-  "total": 87264320,
+  "total": 87277599,
   "monthly": [
     {
       "period": "2015-07",
@@ -557,6 +557,10 @@
     {
       "period": "2026-12",
       "views": 337239
+    },
+    {
+      "period": "2027-01",
+      "views": 13279
     }
   ],
   "yearly": [
@@ -607,6 +611,10 @@
     {
       "period": "2026",
       "views": 4579509
+    },
+    {
+      "period": "2027",
+      "views": 13279
     }
   ]
 }

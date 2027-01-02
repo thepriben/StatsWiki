@@ -4,7 +4,7 @@
   "title": "East_of_Eden_(novel)",
   "description": "1952 novel by John Steinbeck",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/East_of_Eden_%281952_1st_ed_dust_jacket%29.jpg?width=64",
-  "total": 3552848,
+  "total": 3562283,
   "monthly": [
     {
       "period": "2015-11",
@@ -41,6 +41,10 @@
     {
       "period": "2026-12",
       "views": 274216
+    },
+    {
+      "period": "2027-01",
+      "views": 9435
     }
   ],
   "yearly": [
@@ -55,6 +59,10 @@
     {
       "period": "2026",
       "views": 3502645
+    },
+    {
+      "period": "2027",
+      "views": 9435
     }
   ]
 }

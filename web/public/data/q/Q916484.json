@@ -4,7 +4,7 @@
   "title": "Texas_(band)",
   "description": "Scottish musical group; alternative rock band",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Texas_Rockefeller_Music_Hall_2018_%28213851%29.jpg?width=64",
-  "total": 245339,
+  "total": 287643,
   "monthly": [
     {
       "period": "2022-05",
@@ -37,6 +37,10 @@
     {
       "period": "2026-12",
       "views": 29641
+    },
+    {
+      "period": "2027-01",
+      "views": 42304
     }
   ],
   "yearly": [
@@ -59,6 +63,10 @@
     {
       "period": "2026",
       "views": 55839
+    },
+    {
+      "period": "2027",
+      "views": 42304
     }
   ]
 }

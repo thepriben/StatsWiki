@@ -4,7 +4,7 @@
   "title": "Hugh_Grant",
   "description": "British actor",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Hugh_Grant_in_2014.jpg?width=64",
-  "total": 7741651,
+  "total": 7754299,
   "monthly": [
     {
       "period": "2015-07",
@@ -333,6 +333,10 @@
     {
       "period": "2026-12",
       "views": 149283
+    },
+    {
+      "period": "2027-01",
+      "views": 12648
     }
   ],
   "yearly": [
@@ -383,6 +387,10 @@
     {
       "period": "2026",
       "views": 215478
+    },
+    {
+      "period": "2027",
+      "views": 12648
     }
   ]
 }

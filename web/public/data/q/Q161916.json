@@ -4,7 +4,7 @@
   "title": "Owen_Wilson",
   "description": "American actor (born 1968)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Owen_Wilson_Cannes_2011_%28cropped%29.jpg?width=64",
-  "total": 5823314,
+  "total": 5837135,
   "monthly": [
     {
       "period": "2015-07",
@@ -289,6 +289,10 @@
     {
       "period": "2026-12",
       "views": 337217
+    },
+    {
+      "period": "2027-01",
+      "views": 13821
     }
   ],
   "yearly": [
@@ -339,6 +343,10 @@
     {
       "period": "2026",
       "views": 726767
+    },
+    {
+      "period": "2027",
+      "views": 13821
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Bruce_Willis",
   "description": "American actor (born 1955)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Bruce_Willis_by_Gage_Skidmore_3.jpg?width=64",
-  "total": 36537261,
+  "total": 36556657,
   "monthly": [
     {
       "period": "2015-07",
@@ -513,6 +513,10 @@
     {
       "period": "2026-12",
       "views": 615848
+    },
+    {
+      "period": "2027-01",
+      "views": 19396
     }
   ],
   "yearly": [
@@ -563,6 +567,10 @@
     {
       "period": "2026",
       "views": 4937370
+    },
+    {
+      "period": "2027",
+      "views": 19396
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Xxx",
   "description": "Wikimedia disambiguation page",
   "image": "",
-  "total": 75818360,
+  "total": 75838772,
   "monthly": [
     {
       "period": "2015-07",
@@ -501,6 +501,10 @@
     {
       "period": "2026-12",
       "views": 757076
+    },
+    {
+      "period": "2027-01",
+      "views": 20412
     }
   ],
   "yearly": [
@@ -551,6 +555,10 @@
     {
       "period": "2026",
       "views": 7653885
+    },
+    {
+      "period": "2027",
+      "views": 20412
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Jack_Black",
   "description": "American actor, comedian, and musician (born 1969)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Jack_Black_KCA_2025.png?width=64",
-  "total": 9064869,
+  "total": 9077616,
   "monthly": [
     {
       "period": "2015-07",
@@ -365,6 +365,10 @@
     {
       "period": "2026-12",
       "views": 362785
+    },
+    {
+      "period": "2027-01",
+      "views": 12747
     }
   ],
   "yearly": [
@@ -415,6 +419,10 @@
     {
       "period": "2026",
       "views": 909112
+    },
+    {
+      "period": "2027",
+      "views": 12747
     }
   ]
 }

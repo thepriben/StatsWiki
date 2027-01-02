@@ -4,7 +4,7 @@
   "title": "Jade_Thirlwall",
   "description": "British singer",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Jade_Thirlwall_-_Soccer_Aid_for_UNICEF_2020.jpg?width=64",
-  "total": 722745,
+  "total": 734280,
   "monthly": [
     {
       "period": "2020-09",
@@ -77,6 +77,10 @@
     {
       "period": "2026-10",
       "views": 22115
+    },
+    {
+      "period": "2027-01",
+      "views": 11535
     }
   ],
   "yearly": [
@@ -99,6 +103,10 @@
     {
       "period": "2026",
       "views": 108925
+    },
+    {
+      "period": "2027",
+      "views": 11535
     }
   ]
 }

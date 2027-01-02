@@ -4,7 +4,7 @@
   "title": "Viggo_Mortensen",
   "description": "American actor",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Viggo_Mortensen_B_%282020%29.jpg?width=64",
-  "total": 4057733,
+  "total": 4068356,
   "monthly": [
     {
       "period": "2015-09",
@@ -213,6 +213,10 @@
     {
       "period": "2026-12",
       "views": 120173
+    },
+    {
+      "period": "2027-01",
+      "views": 10623
     }
   ],
   "yearly": [
@@ -263,6 +267,10 @@
     {
       "period": "2026",
       "views": 267041
+    },
+    {
+      "period": "2027",
+      "views": 10623
     }
   ]
 }

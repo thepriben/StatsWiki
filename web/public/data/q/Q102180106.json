@@ -4,7 +4,7 @@
   "title": "Deadpool_&_Wolverine",
   "description": "2024 Marvel Studios film by Shawn Levy",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Concord_Pacific_Master_Plan_Area.jpg?width=64",
-  "total": 21850295,
+  "total": 21859910,
   "monthly": [
     {
       "period": "2024-02",
@@ -93,6 +93,10 @@
     {
       "period": "2026-12",
       "views": 290302
+    },
+    {
+      "period": "2027-01",
+      "views": 9615
     }
   ],
   "yearly": [
@@ -107,6 +111,10 @@
     {
       "period": "2026",
       "views": 792261
+    },
+    {
+      "period": "2027",
+      "views": 9615
     }
   ]
 }

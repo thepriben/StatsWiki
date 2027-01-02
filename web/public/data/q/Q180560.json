@@ -4,7 +4,7 @@
   "title": "Philip_Seymour_Hoffman",
   "description": "American actor (1967–2014)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Philip_Seymour_Hoffman_2011.jpg?width=64",
-  "total": 5796547,
+  "total": 5808999,
   "monthly": [
     {
       "period": "2015-07",
@@ -369,6 +369,10 @@
     {
       "period": "2026-12",
       "views": 264994
+    },
+    {
+      "period": "2027-01",
+      "views": 12452
     }
   ],
   "yearly": [
@@ -419,6 +423,10 @@
     {
       "period": "2026",
       "views": 1087559
+    },
+    {
+      "period": "2027",
+      "views": 12452
     }
   ]
 }

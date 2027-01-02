@@ -4,7 +4,7 @@
   "title": "Marc_Anthony",
   "description": "American singer (born 1968)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Interview_with_Marc_Anthony_%28cropped%29.png?width=64",
-  "total": 1909546,
+  "total": 1924510,
   "monthly": [
     {
       "period": "2016-03",
@@ -161,6 +161,10 @@
     {
       "period": "2026-07",
       "views": 22943
+    },
+    {
+      "period": "2027-01",
+      "views": 14964
     }
   ],
   "yearly": [
@@ -207,6 +211,10 @@
     {
       "period": "2026",
       "views": 153192
+    },
+    {
+      "period": "2027",
+      "views": 14964
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Jacqui_Abbott",
   "description": "English pop rock singer",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Jacqui_Abbott_2016.jpg?width=64",
-  "total": 202452,
+  "total": 221471,
   "monthly": [
     {
       "period": "2022-03",
@@ -21,6 +21,10 @@
     {
       "period": "2026-08",
       "views": 74279
+    },
+    {
+      "period": "2027-01",
+      "views": 19019
     }
   ],
   "yearly": [
@@ -35,6 +39,10 @@
     {
       "period": "2026",
       "views": 74279
+    },
+    {
+      "period": "2027",
+      "views": 19019
     }
   ]
 }

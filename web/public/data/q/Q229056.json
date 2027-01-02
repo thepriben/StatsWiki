@@ -4,7 +4,7 @@
   "title": "Minnie_Driver",
   "description": "British-American actress (born 1970)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Minnie_Driver_2025.jpg?width=64",
-  "total": 1897543,
+  "total": 1914605,
   "monthly": [
     {
       "period": "2016-09",
@@ -141,6 +141,10 @@
     {
       "period": "2026-12",
       "views": 128230
+    },
+    {
+      "period": "2027-01",
+      "views": 17062
     }
   ],
   "yearly": [
@@ -187,6 +191,10 @@
     {
       "period": "2026",
       "views": 761617
+    },
+    {
+      "period": "2027",
+      "views": 17062
     }
   ]
 }

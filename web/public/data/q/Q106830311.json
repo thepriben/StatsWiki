@@ -4,7 +4,7 @@
   "title": "Yellowjackets_(TV_series)",
   "description": "2021 American television series",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Yellowjackets.jpg?width=64",
-  "total": 9491503,
+  "total": 9509794,
   "monthly": [
     {
       "period": "2021-11",
@@ -117,6 +117,10 @@
     {
       "period": "2026-12",
       "views": 382827
+    },
+    {
+      "period": "2027-01",
+      "views": 18291
     }
   ],
   "yearly": [
@@ -143,6 +147,10 @@
     {
       "period": "2026",
       "views": 714080
+    },
+    {
+      "period": "2027",
+      "views": 18291
     }
   ]
 }

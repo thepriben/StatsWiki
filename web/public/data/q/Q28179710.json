@@ -4,7 +4,7 @@
   "title": "Ratsasan",
   "description": "2017 Tamil film directed by Ram Kumar",
   "image": "",
-  "total": 996177,
+  "total": 1010222,
   "monthly": [
     {
       "period": "2018-10",
@@ -49,6 +49,10 @@
     {
       "period": "2026-12",
       "views": 100540
+    },
+    {
+      "period": "2027-01",
+      "views": 14045
     }
   ],
   "yearly": [
@@ -71,6 +75,10 @@
     {
       "period": "2026",
       "views": 100540
+    },
+    {
+      "period": "2027",
+      "views": 14045
     }
   ]
 }

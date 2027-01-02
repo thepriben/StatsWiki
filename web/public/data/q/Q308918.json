@@ -4,7 +4,7 @@
   "title": "A_Tale_of_Two_Cities",
   "description": "1859 novel by Charles Dickens",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/A_Tale_of_Two_Cities_title_page.png?width=64",
-  "total": 186246,
+  "total": 197529,
   "monthly": [
     {
       "period": "2016-10",
@@ -17,6 +17,10 @@
     {
       "period": "2026-12",
       "views": 147004
+    },
+    {
+      "period": "2027-01",
+      "views": 11283
     }
   ],
   "yearly": [
@@ -31,6 +35,10 @@
     {
       "period": "2026",
       "views": 147004
+    },
+    {
+      "period": "2027",
+      "views": 11283
     }
   ]
 }

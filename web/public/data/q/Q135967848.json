@@ -4,7 +4,7 @@
   "title": "Kimberly_Schlapman",
   "description": "musical artist",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Kimberly_Schlapman%2C_Nashville%2C_2024.jpg?width=64",
-  "total": 23625,
+  "total": 35967,
   "monthly": [
     {
       "period": "2015-11",
@@ -13,6 +13,10 @@
     {
       "period": "2026-09",
       "views": 12650
+    },
+    {
+      "period": "2027-01",
+      "views": 12342
     }
   ],
   "yearly": [
@@ -23,6 +27,10 @@
     {
       "period": "2026",
       "views": 12650
+    },
+    {
+      "period": "2027",
+      "views": 12342
     }
   ]
 }

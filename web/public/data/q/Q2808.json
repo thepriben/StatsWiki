@@ -4,7 +4,7 @@
   "title": "Elton_John",
   "description": "British singer, songwriter and musician (born 1947)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Elton_John_2023.jpg?width=64",
-  "total": 34770435,
+  "total": 34786274,
   "monthly": [
     {
       "period": "2015-08",
@@ -505,6 +505,10 @@
     {
       "period": "2026-12",
       "views": 126100
+    },
+    {
+      "period": "2027-01",
+      "views": 15839
     }
   ],
   "yearly": [
@@ -555,6 +559,10 @@
     {
       "period": "2026",
       "views": 475265
+    },
+    {
+      "period": "2027",
+      "views": 15839
     }
   ]
 }

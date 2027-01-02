@@ -4,7 +4,7 @@
   "title": "Miranda_Lambert",
   "description": "American country singer",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/MirandaLambertApr10.jpg?width=64",
-  "total": 2087325,
+  "total": 2107095,
   "monthly": [
     {
       "period": "2015-07",
@@ -181,6 +181,10 @@
     {
       "period": "2026-11",
       "views": 181112
+    },
+    {
+      "period": "2027-01",
+      "views": 19770
     }
   ],
   "yearly": [
@@ -231,6 +235,10 @@
     {
       "period": "2026",
       "views": 181112
+    },
+    {
+      "period": "2027",
+      "views": 19770
     }
   ]
 }

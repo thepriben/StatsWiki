@@ -4,7 +4,7 @@
   "title": "Freddie_Mercury",
   "description": "British singer, songwriter and musician, frontman of the rock band Queen (1946–1991)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Freddie_Mercury_performing_in_New_Haven%2C_CT%2C_November_1977.jpg?width=64",
-  "total": 98578384,
+  "total": 98597621,
   "monthly": [
     {
       "period": "2015-07",
@@ -557,6 +557,10 @@
     {
       "period": "2026-12",
       "views": 273878
+    },
+    {
+      "period": "2027-01",
+      "views": 19237
     }
   ],
   "yearly": [
@@ -607,6 +611,10 @@
     {
       "period": "2026",
       "views": 4609850
+    },
+    {
+      "period": "2027",
+      "views": 19237
     }
   ]
 }

@@ -2,9 +2,9 @@
   "qid": "Q212906",
   "label": "Natasha Bedingfield",
   "title": "Natasha_Bedingfield",
-  "description": "English and New Zealand singer-songwriter (born 1981)",
+  "description": "British singer and songwriter (born 1981)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Natasha_Bedingfield_2012_Shankbone_3.JPG?width=64",
-  "total": 148982,
+  "total": 174851,
   "monthly": [
     {
       "period": "2021-04",
@@ -25,6 +25,10 @@
     {
       "period": "2026-11",
       "views": 9373
+    },
+    {
+      "period": "2027-01",
+      "views": 25869
     }
   ],
   "yearly": [
@@ -39,6 +43,10 @@
     {
       "period": "2026",
       "views": 9373
+    },
+    {
+      "period": "2027",
+      "views": 25869
     }
   ]
 }

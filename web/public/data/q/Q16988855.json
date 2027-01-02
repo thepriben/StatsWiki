@@ -4,7 +4,7 @@
   "title": "Doctor_Foster_(TV_series)",
   "description": "British TV drama series",
   "image": "",
-  "total": 1459150,
+  "total": 1517979,
   "monthly": [
     {
       "period": "2015-09",
@@ -49,6 +49,10 @@
     {
       "period": "2026-12",
       "views": 63845
+    },
+    {
+      "period": "2027-01",
+      "views": 58829
     }
   ],
   "yearly": [
@@ -79,6 +83,10 @@
     {
       "period": "2026",
       "views": 63845
+    },
+    {
+      "period": "2027",
+      "views": 58829
     }
   ]
 }

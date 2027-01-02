@@ -4,7 +4,7 @@
   "title": "Isaac_Newton",
   "description": "English mathematician and physicist (1642-1727)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/GodfreyKneller-IsaacNewton-1689.jpg?width=64",
-  "total": 10978509,
+  "total": 10987751,
   "monthly": [
     {
       "period": "2015-08",
@@ -365,6 +365,10 @@
     {
       "period": "2026-01",
       "views": 9696
+    },
+    {
+      "period": "2027-01",
+      "views": 9242
     }
   ],
   "yearly": [
@@ -415,6 +419,10 @@
     {
       "period": "2026",
       "views": 9696
+    },
+    {
+      "period": "2027",
+      "views": 9242
     }
   ]
 }

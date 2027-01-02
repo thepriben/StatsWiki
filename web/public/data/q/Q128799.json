@@ -4,7 +4,7 @@
   "title": "Ricky_Martin",
   "description": "Puerto Rican singer (born 1971)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ricky_Martin-4262_%28cropped%29.jpg?width=64",
-  "total": 4818372,
+  "total": 4869737,
   "monthly": [
     {
       "period": "2015-07",
@@ -165,6 +165,10 @@
     {
       "period": "2026-09",
       "views": 31193
+    },
+    {
+      "period": "2027-01",
+      "views": 51365
     }
   ],
   "yearly": [
@@ -215,6 +219,10 @@
     {
       "period": "2026",
       "views": 775697
+    },
+    {
+      "period": "2027",
+      "views": 51365
     }
   ]
 }

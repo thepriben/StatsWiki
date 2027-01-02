@@ -4,7 +4,7 @@
   "title": "Emilia_Clarke",
   "description": "British actress (born 1986)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Emilia_Clarke_Dior_Roses_des_Vents.png?width=64",
-  "total": 32867072,
+  "total": 32879080,
   "monthly": [
     {
       "period": "2015-07",
@@ -509,6 +509,10 @@
     {
       "period": "2026-12",
       "views": 183381
+    },
+    {
+      "period": "2027-01",
+      "views": 12008
     }
   ],
   "yearly": [
@@ -559,6 +563,10 @@
     {
       "period": "2026",
       "views": 1306808
+    },
+    {
+      "period": "2027",
+      "views": 12008
     }
   ]
 }

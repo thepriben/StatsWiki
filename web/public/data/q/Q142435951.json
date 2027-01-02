@@ -4,17 +4,25 @@
   "title": "Athimanoharam",
   "description": "2026 Indian film",
   "image": "",
-  "total": 207941,
+  "total": 223288,
   "monthly": [
     {
       "period": "2026-12",
       "views": 207941
+    },
+    {
+      "period": "2027-01",
+      "views": 15347
     }
   ],
   "yearly": [
     {
       "period": "2026",
       "views": 207941
+    },
+    {
+      "period": "2027",
+      "views": 15347
     }
   ]
 }

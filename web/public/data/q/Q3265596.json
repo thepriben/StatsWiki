@@ -4,7 +4,7 @@
   "title": "Lucien_Laviscount",
   "description": "British actor",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Lucien_Laviscount_2019.jpg?width=64",
-  "total": 1186758,
+  "total": 1197285,
   "monthly": [
     {
       "period": "2015-09",
@@ -57,6 +57,10 @@
     {
       "period": "2026-12",
       "views": 107238
+    },
+    {
+      "period": "2027-01",
+      "views": 10527
     }
   ],
   "yearly": [
@@ -87,6 +91,10 @@
     {
       "period": "2026",
       "views": 133448
+    },
+    {
+      "period": "2027",
+      "views": 10527
     }
   ]
 }

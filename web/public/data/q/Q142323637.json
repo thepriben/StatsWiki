@@ -4,17 +4,25 @@
   "title": "Alias_Rukmini",
   "description": "2026 Indian film by Muralikanth Devasoth",
   "image": "",
-  "total": 131294,
+  "total": 188433,
   "monthly": [
     {
       "period": "2026-12",
       "views": 131294
+    },
+    {
+      "period": "2027-01",
+      "views": 57139
     }
   ],
   "yearly": [
     {
       "period": "2026",
       "views": 131294
+    },
+    {
+      "period": "2027",
+      "views": 57139
     }
   ]
 }

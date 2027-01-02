@@ -4,7 +4,7 @@
   "title": "Mazzy_Star",
   "description": "American alternative rock band",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mazzy_Star.jpg?width=64",
-  "total": 208923,
+  "total": 219526,
   "monthly": [
     {
       "period": "2020-02",
@@ -17,6 +17,10 @@
     {
       "period": "2026-12",
       "views": 155560
+    },
+    {
+      "period": "2027-01",
+      "views": 10603
     }
   ],
   "yearly": [
@@ -27,6 +31,10 @@
     {
       "period": "2026",
       "views": 168580
+    },
+    {
+      "period": "2027",
+      "views": 10603
     }
   ]
 }

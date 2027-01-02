@@ -4,7 +4,7 @@
   "title": "Whitney_Houston",
   "description": "American singer, actress, and film producer (1963–2012)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Whitney_Houston_%28cropped3%29.JPEG?width=64",
-  "total": 24541924,
+  "total": 24551254,
   "monthly": [
     {
       "period": "2015-07",
@@ -521,6 +521,10 @@
     {
       "period": "2026-12",
       "views": 68585
+    },
+    {
+      "period": "2027-01",
+      "views": 9330
     }
   ],
   "yearly": [
@@ -571,6 +575,10 @@
     {
       "period": "2026",
       "views": 855494
+    },
+    {
+      "period": "2027",
+      "views": 9330
     }
   ]
 }

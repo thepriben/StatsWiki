@@ -4,7 +4,7 @@
   "title": "Harry_Potter_(film_series)",
   "description": "film series of eight fantasy films from 2001–2011 based on the novels of the same name by writer J. K. Rowling",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Hogwarts%27s_replica_in_Universal_Studio%2C_Orlando.jpg?width=64",
-  "total": 41075118,
+  "total": 41104589,
   "monthly": [
     {
       "period": "2015-07",
@@ -529,6 +529,10 @@
     {
       "period": "2026-12",
       "views": 402162
+    },
+    {
+      "period": "2027-01",
+      "views": 29471
     }
   ],
   "yearly": [
@@ -579,6 +583,10 @@
     {
       "period": "2026",
       "views": 1158675
+    },
+    {
+      "period": "2027",
+      "views": 29471
     }
   ]
 }

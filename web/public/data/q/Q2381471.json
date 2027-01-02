@@ -4,7 +4,7 @@
   "title": "Jools'_Annual_Hootenanny",
   "description": "an annual show presented by Jools Holland and broadcast on New Year's Eve",
   "image": "",
-  "total": 137759,
+  "total": 157130,
   "monthly": [
     {
       "period": "2016-01",
@@ -45,6 +45,10 @@
     {
       "period": "2026-12",
       "views": 10461
+    },
+    {
+      "period": "2027-01",
+      "views": 19371
     }
   ],
   "yearly": [
@@ -79,6 +83,10 @@
     {
       "period": "2026",
       "views": 31732
+    },
+    {
+      "period": "2027",
+      "views": 19371
     }
   ]
 }

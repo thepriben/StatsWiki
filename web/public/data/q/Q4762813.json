@@ -4,7 +4,7 @@
   "title": "Angellica_Bell",
   "description": "British television presenter",
   "image": "",
-  "total": 442697,
+  "total": 452768,
   "monthly": [
     {
       "period": "2017-08",
@@ -25,6 +25,10 @@
     {
       "period": "2026-08",
       "views": 31488
+    },
+    {
+      "period": "2027-01",
+      "views": 10071
     }
   ],
   "yearly": [
@@ -39,6 +43,10 @@
     {
       "period": "2026",
       "views": 31488
+    },
+    {
+      "period": "2027",
+      "views": 10071
     }
   ]
 }

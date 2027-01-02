@@ -4,7 +4,7 @@
   "title": "Hook_(film)",
   "description": "1991 film directed by Steven Spielberg",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Hook_movie_logo.png?width=64",
-  "total": 232561,
+  "total": 242672,
   "monthly": [
     {
       "period": "2020-11",
@@ -29,6 +29,10 @@
     {
       "period": "2026-12",
       "views": 11626
+    },
+    {
+      "period": "2027-01",
+      "views": 10111
     }
   ],
   "yearly": [
@@ -55,6 +59,10 @@
     {
       "period": "2026",
       "views": 11626
+    },
+    {
+      "period": "2027",
+      "views": 10111
     }
   ]
 }

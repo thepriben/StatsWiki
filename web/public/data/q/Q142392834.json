@@ -4,17 +4,25 @@
   "title": "The_Day_(2026_TV_series)",
   "description": "British crime thriller television series about a hostage negotiator",
   "image": "",
-  "total": 10429,
+  "total": 22845,
   "monthly": [
     {
       "period": "2026-12",
       "views": 10429
+    },
+    {
+      "period": "2027-01",
+      "views": 12416
     }
   ],
   "yearly": [
     {
       "period": "2026",
       "views": 10429
+    },
+    {
+      "period": "2027",
+      "views": 12416
     }
   ]
 }

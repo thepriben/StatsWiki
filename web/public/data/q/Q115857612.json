@@ -4,7 +4,7 @@
   "title": "2026_United_States_elections",
   "description": "midterm elections in the United States in 2026",
   "image": "",
-  "total": 9545829,
+  "total": 9557398,
   "monthly": [
     {
       "period": "2024-11",
@@ -93,6 +93,10 @@
     {
       "period": "2026-12",
       "views": 429138
+    },
+    {
+      "period": "2027-01",
+      "views": 11569
     }
   ],
   "yearly": [
@@ -107,6 +111,10 @@
     {
       "period": "2026",
       "views": 9056452
+    },
+    {
+      "period": "2027",
+      "views": 11569
     }
   ]
 }

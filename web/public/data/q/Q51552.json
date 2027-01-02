@@ -4,7 +4,7 @@
   "title": "Roman_Polanski",
   "description": "French-Polish filmmaker (born 1933)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Roman_Polanski_2011_2._%28cropped%29.jpg?width=64",
-  "total": 11451106,
+  "total": 11462288,
   "monthly": [
     {
       "period": "2015-08",
@@ -389,6 +389,10 @@
     {
       "period": "2026-12",
       "views": 88049
+    },
+    {
+      "period": "2027-01",
+      "views": 11182
     }
   ],
   "yearly": [
@@ -439,6 +443,10 @@
     {
       "period": "2026",
       "views": 488731
+    },
+    {
+      "period": "2027",
+      "views": 11182
     }
   ]
 }

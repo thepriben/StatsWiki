@@ -4,7 +4,7 @@
   "title": "New_Year's_Eve_(2011_film)",
   "description": "2011 film by Garry Marshall",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/New_year%27s_eve.svg?width=64",
-  "total": 255645,
+  "total": 268506,
   "monthly": [
     {
       "period": "2017-12",
@@ -49,6 +49,10 @@
     {
       "period": "2026-12",
       "views": 12837
+    },
+    {
+      "period": "2027-01",
+      "views": 12861
     }
   ],
   "yearly": [
@@ -83,6 +87,10 @@
     {
       "period": "2026",
       "views": 12837
+    },
+    {
+      "period": "2027",
+      "views": 12861
     }
   ]
 }

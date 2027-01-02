@@ -4,7 +4,7 @@
   "title": "Jason_Momoa",
   "description": "American actor (born 1979)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Jason_Momoa_%2843055621224%29_%28cropped%29.jpg?width=64",
-  "total": 61988938,
+  "total": 62006668,
   "monthly": [
     {
       "period": "2015-07",
@@ -541,6 +541,10 @@
     {
       "period": "2026-12",
       "views": 719438
+    },
+    {
+      "period": "2027-01",
+      "views": 17730
     }
   ],
   "yearly": [
@@ -591,6 +595,10 @@
     {
       "period": "2026",
       "views": 3467919
+    },
+    {
+      "period": "2027",
+      "views": 17730
     }
   ]
 }

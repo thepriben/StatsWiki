@@ -4,7 +4,7 @@
   "title": "Val_Kilmer",
   "description": "American actor (1959–2025)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Val_Kilmer_Cannes.jpg?width=64",
-  "total": 29583083,
+  "total": 29596667,
   "monthly": [
     {
       "period": "2015-08",
@@ -397,6 +397,10 @@
     {
       "period": "2026-12",
       "views": 83444
+    },
+    {
+      "period": "2027-01",
+      "views": 13584
     }
   ],
   "yearly": [
@@ -447,6 +451,10 @@
     {
       "period": "2026",
       "views": 1866452
+    },
+    {
+      "period": "2027",
+      "views": 13584
     }
   ]
 }

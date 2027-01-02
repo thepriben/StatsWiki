@@ -4,7 +4,7 @@
   "title": "The_Traitors_(British_TV_series)",
   "description": "British TV series",
   "image": "",
-  "total": 1771026,
+  "total": 1782575,
   "monthly": [
     {
       "period": "2022-12",
@@ -33,6 +33,10 @@
     {
       "period": "2026-10",
       "views": 153623
+    },
+    {
+      "period": "2027-01",
+      "views": 11549
     }
   ],
   "yearly": [
@@ -51,6 +55,10 @@
     {
       "period": "2026",
       "views": 628377
+    },
+    {
+      "period": "2027",
+      "views": 11549
     }
   ]
 }

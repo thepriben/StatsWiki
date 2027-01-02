@@ -4,7 +4,7 @@
   "title": "Lulu_(singer)",
   "description": "Scottish singer",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Lulu_at_Scotland_House.jpg?width=64",
-  "total": 1493136,
+  "total": 1514546,
   "monthly": [
     {
       "period": "2016-02",
@@ -157,6 +157,10 @@
     {
       "period": "2026-12",
       "views": 12859
+    },
+    {
+      "period": "2027-01",
+      "views": 21410
     }
   ],
   "yearly": [
@@ -203,6 +207,10 @@
     {
       "period": "2026",
       "views": 205060
+    },
+    {
+      "period": "2027",
+      "views": 21410
     }
   ]
 }

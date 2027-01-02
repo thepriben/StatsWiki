@@ -4,7 +4,7 @@
   "title": "Sam_Rockwell",
   "description": "American actor (born 1968)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Sam_Rockwell_%2851492%29_%28cropped%29.jpg?width=64",
-  "total": 4963655,
+  "total": 4978083,
   "monthly": [
     {
       "period": "2016-04",
@@ -173,6 +173,10 @@
     {
       "period": "2026-12",
       "views": 187305
+    },
+    {
+      "period": "2027-01",
+      "views": 14428
     }
   ],
   "yearly": [
@@ -215,6 +219,10 @@
     {
       "period": "2026",
       "views": 472894
+    },
+    {
+      "period": "2027",
+      "views": 14428
     }
   ]
 }

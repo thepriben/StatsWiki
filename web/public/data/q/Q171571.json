@@ -4,7 +4,7 @@
   "title": "Hayden_Panettiere",
   "description": "American actress and singer (1989–2026)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Hayden_Panettiere_2009_%28Straighten_Crop%29.jpg?width=64",
-  "total": 23566463,
+  "total": 23595105,
   "monthly": [
     {
       "period": "2015-07",
@@ -253,6 +253,10 @@
     {
       "period": "2026-12",
       "views": 495245
+    },
+    {
+      "period": "2027-01",
+      "views": 28642
     }
   ],
   "yearly": [
@@ -303,6 +307,10 @@
     {
       "period": "2026",
       "views": 18291129
+    },
+    {
+      "period": "2027",
+      "views": 28642
     }
   ]
 }

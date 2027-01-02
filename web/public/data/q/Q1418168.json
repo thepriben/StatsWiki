@@ -4,7 +4,7 @@
   "title": "NHL_Winter_Classic",
   "description": "ice hockey game",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/NHL_Winter_Classic_2008.jpg?width=64",
-  "total": 539643,
+  "total": 552033,
   "monthly": [
     {
       "period": "2015-12",
@@ -57,6 +57,10 @@
     {
       "period": "2026-12",
       "views": 8249
+    },
+    {
+      "period": "2027-01",
+      "views": 12390
     }
   ],
   "yearly": [
@@ -103,6 +107,10 @@
     {
       "period": "2026",
       "views": 51433
+    },
+    {
+      "period": "2027",
+      "views": 12390
     }
   ]
 }

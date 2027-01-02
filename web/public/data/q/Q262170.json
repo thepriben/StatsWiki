@@ -4,7 +4,7 @@
   "title": "Amy_Sedaris",
   "description": "American comedian and actor",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Amy_Sedaris_Is_This_Thing_On-56_%28cropped%29.jpg?width=64",
-  "total": 457356,
+  "total": 470780,
   "monthly": [
     {
       "period": "2015-07",
@@ -105,6 +105,10 @@
     {
       "period": "2026-10",
       "views": 8337
+    },
+    {
+      "period": "2027-01",
+      "views": 13424
     }
   ],
   "yearly": [
@@ -151,6 +155,10 @@
     {
       "period": "2026",
       "views": 47581
+    },
+    {
+      "period": "2027",
+      "views": 13424
     }
   ]
 }

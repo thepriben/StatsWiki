@@ -4,7 +4,7 @@
   "title": "Jonathan_Cain",
   "description": "American keyboardist and guitarist",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Jonathan_Cain_%2810728%29.jpg?width=64",
-  "total": 202126,
+  "total": 222336,
   "monthly": [
     {
       "period": "2017-01",
@@ -45,6 +45,10 @@
     {
       "period": "2026-07",
       "views": 9200
+    },
+    {
+      "period": "2027-01",
+      "views": 20210
     }
   ],
   "yearly": [
@@ -75,6 +79,10 @@
     {
       "period": "2026",
       "views": 9200
+    },
+    {
+      "period": "2027",
+      "views": 20210
     }
   ]
 }

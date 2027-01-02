@@ -4,7 +4,7 @@
   "title": "Marisa_Tomei",
   "description": "American actress (born 1964)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Marisa_Tomei_at_Berlinale_2023.jpg?width=64",
-  "total": 6990682,
+  "total": 7002345,
   "monthly": [
     {
       "period": "2015-07",
@@ -405,6 +405,10 @@
     {
       "period": "2026-12",
       "views": 72840
+    },
+    {
+      "period": "2027-01",
+      "views": 11663
     }
   ],
   "yearly": [
@@ -455,6 +459,10 @@
     {
       "period": "2026",
       "views": 970046
+    },
+    {
+      "period": "2027",
+      "views": 11663
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Krist_Novoselic",
   "description": "American rock musician",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Krist_Novoselic_15A.jpg?width=64",
-  "total": 235984,
+  "total": 246754,
   "monthly": [
     {
       "period": "2017-06",
@@ -37,6 +37,10 @@
     {
       "period": "2026-09",
       "views": 69534
+    },
+    {
+      "period": "2027-01",
+      "views": 10770
     }
   ],
   "yearly": [
@@ -63,6 +67,10 @@
     {
       "period": "2026",
       "views": 69534
+    },
+    {
+      "period": "2027",
+      "views": 10770
     }
   ]
 }

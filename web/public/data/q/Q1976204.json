@@ -4,7 +4,7 @@
   "title": "Chinese_zodiac",
   "description": "lunar calendar classification, assigning a symbolic animal and its reputed attributes to each traditional Chinese daily hour or Chinese lunar year for a repeating cycle of twelve forming the Earthly Branch",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Chinese_Zodiac_carvings_on_ceiling_of_Kushida_Shrine%2C_Fukuoka.jpg?width=64",
-  "total": 2295843,
+  "total": 2308805,
   "monthly": [
     {
       "period": "2016-02",
@@ -85,6 +85,10 @@
     {
       "period": "2026-12",
       "views": 7898
+    },
+    {
+      "period": "2027-01",
+      "views": 12962
     }
   ],
   "yearly": [
@@ -131,6 +135,10 @@
     {
       "period": "2026",
       "views": 117388
+    },
+    {
+      "period": "2027",
+      "views": 12962
     }
   ]
 }

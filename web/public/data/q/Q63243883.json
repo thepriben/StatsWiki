@@ -4,7 +4,7 @@
   "title": "Olivia_Rodrigo",
   "description": "American singer-songwriter and actress (born 2003)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Glasto2025-546_%28cropped_2%29.jpg?width=64",
-  "total": 24288966,
+  "total": 24300517,
   "monthly": [
     {
       "period": "2021-01",
@@ -265,6 +265,10 @@
     {
       "period": "2026-12",
       "views": 459396
+    },
+    {
+      "period": "2027-01",
+      "views": 11551
     }
   ],
   "yearly": [
@@ -291,6 +295,10 @@
     {
       "period": "2026",
       "views": 4189199
+    },
+    {
+      "period": "2027",
+      "views": 11551
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Dinner_for_One",
   "description": "1963 sketch comedy directed by Heinz Dunkhase",
   "image": "",
-  "total": 370142,
+  "total": 386088,
   "monthly": [
     {
       "period": "2015-12",
@@ -69,6 +69,10 @@
     {
       "period": "2026-12",
       "views": 24796
+    },
+    {
+      "period": "2027-01",
+      "views": 15946
     }
   ],
   "yearly": [
@@ -115,6 +119,10 @@
     {
       "period": "2026",
       "views": 60043
+    },
+    {
+      "period": "2027",
+      "views": 15946
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Paul_McCartney",
   "description": "English musician and member of the Beatles (born 1942)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/ACL18051018-122_%2843716152470%29.jpg?width=64",
-  "total": 28761475,
+  "total": 28772216,
   "monthly": [
     {
       "period": "2015-07",
@@ -541,6 +541,10 @@
     {
       "period": "2026-12",
       "views": 275529
+    },
+    {
+      "period": "2027-01",
+      "views": 10741
     }
   ],
   "yearly": [
@@ -591,6 +595,10 @@
     {
       "period": "2026",
       "views": 4095863
+    },
+    {
+      "period": "2027",
+      "views": 10741
     }
   ]
 }

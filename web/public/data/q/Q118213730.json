@@ -4,7 +4,7 @@
   "title": "120th_United_States_Congress",
   "description": "2027–2029 meeting of U.S. legislature",
   "image": "",
-  "total": 209620,
+  "total": 221057,
   "monthly": [
     {
       "period": "2026-11",
@@ -13,12 +13,20 @@
     {
       "period": "2026-12",
       "views": 51291
+    },
+    {
+      "period": "2027-01",
+      "views": 11437
     }
   ],
   "yearly": [
     {
       "period": "2026",
       "views": 209620
+    },
+    {
+      "period": "2027",
+      "views": 11437
     }
   ]
 }

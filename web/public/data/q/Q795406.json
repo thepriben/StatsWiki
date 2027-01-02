@@ -4,7 +4,7 @@
   "title": "Joe_Flacco",
   "description": "American football player (born 1985)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Joe_Flacco_2025_Browns_Camp_-_54694425196_%28cropped%29.jpg?width=64",
-  "total": 5447779,
+  "total": 5463119,
   "monthly": [
     {
       "period": "2015-09",
@@ -221,6 +221,10 @@
     {
       "period": "2026-12",
       "views": 22265
+    },
+    {
+      "period": "2027-01",
+      "views": 15340
     }
   ],
   "yearly": [
@@ -271,6 +275,10 @@
     {
       "period": "2026",
       "views": 179508
+    },
+    {
+      "period": "2027",
+      "views": 15340
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Meg_Ryan",
   "description": "American actress (born 1961)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Meg_Ryan_2009_portrait.jpg?width=64",
-  "total": 4582033,
+  "total": 4598106,
   "monthly": [
     {
       "period": "2015-07",
@@ -349,6 +349,10 @@
     {
       "period": "2026-12",
       "views": 56231
+    },
+    {
+      "period": "2027-01",
+      "views": 16073
     }
   ],
   "yearly": [
@@ -399,6 +403,10 @@
     {
       "period": "2026",
       "views": 168141
+    },
+    {
+      "period": "2027",
+      "views": 16073
     }
   ]
 }

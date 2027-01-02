@@ -4,7 +4,7 @@
   "title": "Quentin_Tarantino",
   "description": "American filmmaker and actor (born 1963)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Quentin_Tarantino_by_Gage_Skidmore.jpg?width=64",
-  "total": 24160199,
+  "total": 24175289,
   "monthly": [
     {
       "period": "2015-07",
@@ -513,6 +513,10 @@
     {
       "period": "2026-12",
       "views": 292554
+    },
+    {
+      "period": "2027-01",
+      "views": 15090
     }
   ],
   "yearly": [
@@ -563,6 +567,10 @@
     {
       "period": "2026",
       "views": 864083
+    },
+    {
+      "period": "2027",
+      "views": 15090
     }
   ]
 }

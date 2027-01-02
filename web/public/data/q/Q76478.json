@@ -4,7 +4,7 @@
   "title": "Kirsten_Dunst",
   "description": "American actress (born 1982)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Kirsten_Dunst_Cannes_2016.jpg?width=64",
-  "total": 12511870,
+  "total": 12522426,
   "monthly": [
     {
       "period": "2015-08",
@@ -413,6 +413,10 @@
     {
       "period": "2026-12",
       "views": 89694
+    },
+    {
+      "period": "2027-01",
+      "views": 10556
     }
   ],
   "yearly": [
@@ -463,6 +467,10 @@
     {
       "period": "2026",
       "views": 1436861
+    },
+    {
+      "period": "2027",
+      "views": 10556
     }
   ]
 }

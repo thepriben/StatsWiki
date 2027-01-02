@@ -4,7 +4,7 @@
   "title": "Secret_Wars_(2015_comic_book)",
   "description": "2015 comic book storyline published by Marvel Comics",
   "image": "",
-  "total": 487564,
+  "total": 496923,
   "monthly": [
     {
       "period": "2022-07",
@@ -21,6 +21,10 @@
     {
       "period": "2026-12",
       "views": 378925
+    },
+    {
+      "period": "2027-01",
+      "views": 9359
     }
   ],
   "yearly": [
@@ -35,6 +39,10 @@
     {
       "period": "2026",
       "views": 388300
+    },
+    {
+      "period": "2027",
+      "views": 9359
     }
   ]
 }

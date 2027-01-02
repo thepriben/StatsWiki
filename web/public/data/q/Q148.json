@@ -4,7 +4,7 @@
   "title": "China",
   "description": "country in East Asia",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Badaling_China_Great-Wall-of-China-01.jpg?width=64",
-  "total": 72781166,
+  "total": 72791930,
   "monthly": [
     {
       "period": "2015-07",
@@ -557,6 +557,10 @@
     {
       "period": "2026-12",
       "views": 349994
+    },
+    {
+      "period": "2027-01",
+      "views": 10764
     }
   ],
   "yearly": [
@@ -607,6 +611,10 @@
     {
       "period": "2026",
       "views": 4599797
+    },
+    {
+      "period": "2027",
+      "views": 10764
     }
   ]
 }

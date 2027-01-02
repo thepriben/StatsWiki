@@ -4,7 +4,7 @@
   "title": "Stellan_Skarsgård",
   "description": "Swedish actor (born 1951)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Stellan_Skarsg%C3%A5rd_at_the_2017_Berlinalevds.jpg?width=64",
-  "total": 9006963,
+  "total": 9018098,
   "monthly": [
     {
       "period": "2015-10",
@@ -285,6 +285,10 @@
     {
       "period": "2026-12",
       "views": 183694
+    },
+    {
+      "period": "2027-01",
+      "views": 11135
     }
   ],
   "yearly": [
@@ -335,6 +339,10 @@
     {
       "period": "2026",
       "views": 1905886
+    },
+    {
+      "period": "2027",
+      "views": 11135
     }
   ]
 }

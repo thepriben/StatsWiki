@@ -4,7 +4,7 @@
   "title": "AJ_Odudu",
   "description": "British television presenter",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Aj_odudu_2015_3.jpg?width=64",
-  "total": 934906,
+  "total": 948850,
   "monthly": [
     {
       "period": "2018-12",
@@ -69,6 +69,10 @@
     {
       "period": "2026-12",
       "views": 70114
+    },
+    {
+      "period": "2027-01",
+      "views": 13944
     }
   ],
   "yearly": [
@@ -95,6 +99,10 @@
     {
       "period": "2026",
       "views": 319007
+    },
+    {
+      "period": "2027",
+      "views": 13944
     }
   ]
 }

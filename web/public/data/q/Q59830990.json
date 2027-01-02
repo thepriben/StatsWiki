@@ -4,7 +4,7 @@
   "title": "Lewis_Pullman",
   "description": "American actor (born 1993)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Lewis_Pullman_at_San_Diego_Comic_Con_2026-2.jpg?width=64",
-  "total": 3658334,
+  "total": 3676207,
   "monthly": [
     {
       "period": "2022-05",
@@ -121,6 +121,10 @@
     {
       "period": "2026-12",
       "views": 502271
+    },
+    {
+      "period": "2027-01",
+      "views": 17873
     }
   ],
   "yearly": [
@@ -143,6 +147,10 @@
     {
       "period": "2026",
       "views": 1756848
+    },
+    {
+      "period": "2027",
+      "views": 17873
     }
   ]
 }

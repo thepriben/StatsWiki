@@ -4,7 +4,7 @@
   "title": "Nithiin",
   "description": "Indian actor",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Actor_Nithiin.png?width=64",
-  "total": 50843,
+  "total": 60310,
   "monthly": [
     {
       "period": "2020-02",
@@ -21,6 +21,10 @@
     {
       "period": "2026-12",
       "views": 8122
+    },
+    {
+      "period": "2027-01",
+      "views": 9467
     }
   ],
   "yearly": [
@@ -35,6 +39,10 @@
     {
       "period": "2026",
       "views": 8122
+    },
+    {
+      "period": "2027",
+      "views": 9467
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Bad_Monkey_(TV_series)",
   "description": "American television series",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Bad_Monkey.png?width=64",
-  "total": 1151676,
+  "total": 1161591,
   "monthly": [
     {
       "period": "2024-08",
@@ -21,6 +21,10 @@
     {
       "period": "2026-12",
       "views": 191380
+    },
+    {
+      "period": "2027-01",
+      "views": 9915
     }
   ],
   "yearly": [
@@ -31,6 +35,10 @@
     {
       "period": "2026",
       "views": 191380
+    },
+    {
+      "period": "2027",
+      "views": 9915
     }
   ]
 }

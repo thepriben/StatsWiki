@@ -4,7 +4,7 @@
   "title": "Darius_Rucker",
   "description": "American singer-songwriter",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Darius_Rucker.jpg?width=64",
-  "total": 923429,
+  "total": 933319,
   "monthly": [
     {
       "period": "2015-08",
@@ -161,6 +161,10 @@
     {
       "period": "2026-11",
       "views": 46170
+    },
+    {
+      "period": "2027-01",
+      "views": 9890
     }
   ],
   "yearly": [
@@ -207,6 +211,10 @@
     {
       "period": "2026",
       "views": 72810
+    },
+    {
+      "period": "2027",
+      "views": 9890
     }
   ]
 }

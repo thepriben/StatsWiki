@@ -4,7 +4,7 @@
   "title": "Brooks_&_Dunn",
   "description": "American country music duo",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Brooksanddunn2010.jpg?width=64",
-  "total": 332086,
+  "total": 351735,
   "monthly": [
     {
       "period": "2015-11",
@@ -49,6 +49,10 @@
     {
       "period": "2026-11",
       "views": 72382
+    },
+    {
+      "period": "2027-01",
+      "views": 19649
     }
   ],
   "yearly": [
@@ -79,6 +83,10 @@
     {
       "period": "2026",
       "views": 98917
+    },
+    {
+      "period": "2027",
+      "views": 19649
     }
   ]
 }

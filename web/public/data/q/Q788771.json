@@ -4,7 +4,7 @@
   "title": "Donner_Party",
   "description": "group of American pioneers who cannibalized their own family members in order to survive",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Donner_Party_Memorial.jpg?width=64",
-  "total": 930920,
+  "total": 940231,
   "monthly": [
     {
       "period": "2015-11",
@@ -145,6 +145,10 @@
     {
       "period": "2026-12",
       "views": 45166
+    },
+    {
+      "period": "2027-01",
+      "views": 9311
     }
   ],
   "yearly": [
@@ -195,6 +199,10 @@
     {
       "period": "2026",
       "views": 101938
+    },
+    {
+      "period": "2027",
+      "views": 9311
     }
   ]
 }

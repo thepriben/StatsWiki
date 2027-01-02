@@ -4,7 +4,7 @@
   "title": "P-Valley",
   "description": "American television series",
   "image": "",
-  "total": 293965,
+  "total": 304242,
   "monthly": [
     {
       "period": "2020-07",
@@ -33,6 +33,10 @@
     {
       "period": "2026-12",
       "views": 43351
+    },
+    {
+      "period": "2027-01",
+      "views": 10277
     }
   ],
   "yearly": [
@@ -47,6 +51,10 @@
     {
       "period": "2026",
       "views": 43351
+    },
+    {
+      "period": "2027",
+      "views": 10277
     }
   ]
 }

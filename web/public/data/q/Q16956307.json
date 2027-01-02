@@ -4,7 +4,7 @@
   "title": "Theranos",
   "description": "defunct American privately held health-technology company",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Theranos_Logo.svg?width=64",
-  "total": 6590162,
+  "total": 6599598,
   "monthly": [
     {
       "period": "2016-04",
@@ -173,6 +173,10 @@
     {
       "period": "2026-12",
       "views": 318910
+    },
+    {
+      "period": "2027-01",
+      "views": 9436
     }
   ],
   "yearly": [
@@ -211,6 +215,10 @@
     {
       "period": "2026",
       "views": 2163951
+    },
+    {
+      "period": "2027",
+      "views": 9436
     }
   ]
 }

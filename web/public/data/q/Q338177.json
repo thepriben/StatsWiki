@@ -4,7 +4,7 @@
   "title": "Jack_Wild",
   "description": "British actor (1952–2006)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Jack_Wild_%281968%29.jpg?width=64",
-  "total": 523044,
+  "total": 569116,
   "monthly": [
     {
       "period": "2017-04",
@@ -77,6 +77,10 @@
     {
       "period": "2026-09",
       "views": 10777
+    },
+    {
+      "period": "2027-01",
+      "views": 46072
     }
   ],
   "yearly": [
@@ -119,6 +123,10 @@
     {
       "period": "2026",
       "views": 10777
+    },
+    {
+      "period": "2027",
+      "views": 46072
     }
   ]
 }

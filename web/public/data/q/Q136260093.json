@@ -4,7 +4,7 @@
   "title": "Trinidad_Chambliss",
   "description": "American football player (born 2002)",
   "image": "",
-  "total": 942935,
+  "total": 953329,
   "monthly": [
     {
       "period": "2025-09",
@@ -37,6 +37,10 @@
     {
       "period": "2026-10",
       "views": 16992
+    },
+    {
+      "period": "2027-01",
+      "views": 10394
     }
   ],
   "yearly": [
@@ -47,6 +51,10 @@
     {
       "period": "2026",
       "views": 828119
+    },
+    {
+      "period": "2027",
+      "views": 10394
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Christopher_Nolan",
   "description": "English-American filmmaker (born 1970)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Christopher_Nolan_August_2026.jpg?width=64",
-  "total": 22951684,
+  "total": 22962740,
   "monthly": [
     {
       "period": "2015-07",
@@ -385,6 +385,10 @@
     {
       "period": "2026-12",
       "views": 291021
+    },
+    {
+      "period": "2027-01",
+      "views": 11056
     }
   ],
   "yearly": [
@@ -435,6 +439,10 @@
     {
       "period": "2026",
       "views": 5749130
+    },
+    {
+      "period": "2027",
+      "views": 11056
     }
   ]
 }

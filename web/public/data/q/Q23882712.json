@@ -4,7 +4,7 @@
   "title": "Paapa_Essiedu",
   "description": "British actor",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Paapa_Essiedu_%28The_Outrun%2C_Berlinale_2024%29_%28cropped%29.jpg?width=64",
-  "total": 860263,
+  "total": 891820,
   "monthly": [
     {
       "period": "2023-06",
@@ -45,6 +45,10 @@
     {
       "period": "2026-12",
       "views": 477290
+    },
+    {
+      "period": "2027-01",
+      "views": 31557
     }
   ],
   "yearly": [
@@ -63,6 +67,10 @@
     {
       "period": "2026",
       "views": 653659
+    },
+    {
+      "period": "2027",
+      "views": 31557
     }
   ]
 }

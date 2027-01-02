@@ -2,9 +2,9 @@
   "qid": "Q122020",
   "label": "Hilary Duff",
   "title": "Hilary_Duff",
-  "description": "American actress and singer (born 1987)",
+  "description": "American actress (born 1987)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Hilary_Duff_%2835661671285%29_%28cropped%29_%283%29.jpg?width=64",
-  "total": 6501740,
+  "total": 6540188,
   "monthly": [
     {
       "period": "2015-07",
@@ -289,6 +289,10 @@
     {
       "period": "2026-12",
       "views": 17783
+    },
+    {
+      "period": "2027-01",
+      "views": 38448
     }
   ],
   "yearly": [
@@ -339,6 +343,10 @@
     {
       "period": "2026",
       "views": 2251166
+    },
+    {
+      "period": "2027",
+      "views": 38448
     }
   ]
 }

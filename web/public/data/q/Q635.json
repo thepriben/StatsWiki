@@ -4,7 +4,7 @@
   "title": "Cleopatra",
   "description": "Queen of Ptolemaic Kingdom of Egypt from 51 to 30 BCE",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Kleopatra-VII.-Altes-Museum-Berlin1.jpg?width=64",
-  "total": 235584507,
+  "total": 235605127,
   "monthly": [
     {
       "period": "2015-07",
@@ -489,6 +489,10 @@
     {
       "period": "2026-12",
       "views": 612675
+    },
+    {
+      "period": "2027-01",
+      "views": 20620
     }
   ],
   "yearly": [
@@ -539,6 +543,10 @@
     {
       "period": "2026",
       "views": 8330827
+    },
+    {
+      "period": "2027",
+      "views": 20620
     }
   ]
 }

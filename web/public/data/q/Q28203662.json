@@ -4,7 +4,7 @@
   "title": "Ryan_Joyce",
   "description": "English darts player",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ryan_Joyce_2025_European_Championship.png?width=64",
-  "total": 163117,
+  "total": 203083,
   "monthly": [
     {
       "period": "2024-12",
@@ -13,6 +13,10 @@
     {
       "period": "2026-12",
       "views": 99500
+    },
+    {
+      "period": "2027-01",
+      "views": 39966
     }
   ],
   "yearly": [
@@ -23,6 +27,10 @@
     {
       "period": "2026",
       "views": 99500
+    },
+    {
+      "period": "2027",
+      "views": 39966
     }
   ]
 }

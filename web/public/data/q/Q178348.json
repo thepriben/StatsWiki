@@ -4,7 +4,7 @@
   "title": "Chris_Evans_(actor)",
   "description": "American actor (born 1981)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Chris_Evans_Red_2024.jpg?width=64",
-  "total": 32973112,
+  "total": 32990610,
   "monthly": [
     {
       "period": "2015-07",
@@ -505,6 +505,10 @@
     {
       "period": "2026-12",
       "views": 621031
+    },
+    {
+      "period": "2027-01",
+      "views": 17498
     }
   ],
   "yearly": [
@@ -555,6 +559,10 @@
     {
       "period": "2026",
       "views": 1075319
+    },
+    {
+      "period": "2027",
+      "views": 17498
     }
   ]
 }

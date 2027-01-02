@@ -4,7 +4,7 @@
   "title": "Keith_Urban",
   "description": "Australian-American musician",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Keith_Urban_2020.jpg?width=64",
-  "total": 3064837,
+  "total": 3080332,
   "monthly": [
     {
       "period": "2015-08",
@@ -277,6 +277,10 @@
     {
       "period": "2026-06",
       "views": 11128
+    },
+    {
+      "period": "2027-01",
+      "views": 15495
     }
   ],
   "yearly": [
@@ -327,6 +331,10 @@
     {
       "period": "2026",
       "views": 30572
+    },
+    {
+      "period": "2027",
+      "views": 15495
     }
   ]
 }

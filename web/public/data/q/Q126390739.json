@@ -4,7 +4,7 @@
   "title": "The_Hunger_Games:_Sunrise_on_the_Reaping",
   "description": "2026 film directed by Francis Lawrence",
   "image": "",
-  "total": 4147082,
+  "total": 4205873,
   "monthly": [
     {
       "period": "2025-05",
@@ -41,6 +41,10 @@
     {
       "period": "2026-12",
       "views": 1186215
+    },
+    {
+      "period": "2027-01",
+      "views": 58791
     }
   ],
   "yearly": [
@@ -51,6 +55,10 @@
     {
       "period": "2026",
       "views": 3832372
+    },
+    {
+      "period": "2027",
+      "views": 58791
     }
   ]
 }

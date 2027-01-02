@@ -4,7 +4,7 @@
   "title": "John_Williams",
   "description": "American composer and conductor (born 1932)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/John_Williams_2024.jpg?width=64",
-  "total": 1348056,
+  "total": 1368371,
   "monthly": [
     {
       "period": "2015-07",
@@ -161,6 +161,10 @@
     {
       "period": "2026-12",
       "views": 31732
+    },
+    {
+      "period": "2027-01",
+      "views": 20315
     }
   ],
   "yearly": [
@@ -211,6 +215,10 @@
     {
       "period": "2026",
       "views": 94597
+    },
+    {
+      "period": "2027",
+      "views": 20315
     }
   ]
 }

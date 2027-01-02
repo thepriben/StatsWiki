@@ -4,7 +4,7 @@
   "title": "Bonnie_Tyler",
   "description": "Welsh singer (1951–2026)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/2016_Bonnie_Tyler_-_by_2eight_-_DSC8647.jpg?width=64",
-  "total": 3083246,
+  "total": 3094690,
   "monthly": [
     {
       "period": "2015-09",
@@ -81,6 +81,10 @@
     {
       "period": "2026-12",
       "views": 9026
+    },
+    {
+      "period": "2027-01",
+      "views": 11444
     }
   ],
   "yearly": [
@@ -119,6 +123,10 @@
     {
       "period": "2026",
       "views": 2780376
+    },
+    {
+      "period": "2027",
+      "views": 11444
     }
   ]
 }

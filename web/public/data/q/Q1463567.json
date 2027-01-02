@@ -4,7 +4,7 @@
   "title": "Wake_Forest_Demon_Deacons_football",
   "description": "College Football Bowl Subdivision team; member of Atlantic Coast Conference",
   "image": "",
-  "total": 85135,
+  "total": 95343,
   "monthly": [
     {
       "period": "2022-09",
@@ -13,6 +13,10 @@
     {
       "period": "2026-12",
       "views": 74595
+    },
+    {
+      "period": "2027-01",
+      "views": 10208
     }
   ],
   "yearly": [
@@ -23,6 +27,10 @@
     {
       "period": "2026",
       "views": 74595
+    },
+    {
+      "period": "2027",
+      "views": 10208
     }
   ]
 }

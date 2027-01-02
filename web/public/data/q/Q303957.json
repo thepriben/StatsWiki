@@ -4,7 +4,7 @@
   "title": "Josh_Hartnett",
   "description": "American actor and producer (born 1978)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Josh_Hartnett_SDCC_2014.jpg?width=64",
-  "total": 4121763,
+  "total": 4137053,
   "monthly": [
     {
       "period": "2015-07",
@@ -165,6 +165,10 @@
     {
       "period": "2026-12",
       "views": 120722
+    },
+    {
+      "period": "2027-01",
+      "views": 15290
     }
   ],
   "yearly": [
@@ -211,6 +215,10 @@
     {
       "period": "2026",
       "views": 1337709
+    },
+    {
+      "period": "2027",
+      "views": 15290
     }
   ]
 }

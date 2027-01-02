@@ -4,7 +4,7 @@
   "title": "Neal_Schon",
   "description": "American guitarist",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Neal_Schon.jpg?width=64",
-  "total": 154634,
+  "total": 191983,
   "monthly": [
     {
       "period": "2017-04",
@@ -29,6 +29,10 @@
     {
       "period": "2026-12",
       "views": 9815
+    },
+    {
+      "period": "2027-01",
+      "views": 37349
     }
   ],
   "yearly": [
@@ -47,6 +51,10 @@
     {
       "period": "2026",
       "views": 9815
+    },
+    {
+      "period": "2027",
+      "views": 37349
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Johnny_Depp",
   "description": "American actor (born 1963)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Johnny_Depp_2020.jpg?width=64",
-  "total": 73089890,
+  "total": 73104341,
   "monthly": [
     {
       "period": "2015-07",
@@ -557,6 +557,10 @@
     {
       "period": "2026-12",
       "views": 384371
+    },
+    {
+      "period": "2027-01",
+      "views": 14451
     }
   ],
   "yearly": [
@@ -607,6 +611,10 @@
     {
       "period": "2026",
       "views": 2397745
+    },
+    {
+      "period": "2027",
+      "views": 14451
     }
   ]
 }

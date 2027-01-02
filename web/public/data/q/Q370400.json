@@ -1,0 +1,28 @@
+{
+  "qid": "Q370400",
+  "label": "Los Lobos",
+  "title": "Los_Lobos",
+  "description": "Mexican-American Chicano rock band",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/LosLobos.jpg?width=64",
+  "total": 50210,
+  "monthly": [
+    {
+      "period": "2020-01",
+      "views": 24280
+    },
+    {
+      "period": "2027-01",
+      "views": 25930
+    }
+  ],
+  "yearly": [
+    {
+      "period": "2020",
+      "views": 24280
+    },
+    {
+      "period": "2027",
+      "views": 25930
+    }
+  ]
+}

@@ -4,7 +4,7 @@
   "title": "Scarlett_Johansson",
   "description": "American actress (born 1984)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Scarlett_Johansson-8588.jpg?width=64",
-  "total": 79744333,
+  "total": 79769275,
   "monthly": [
     {
       "period": "2015-07",
@@ -557,6 +557,10 @@
     {
       "period": "2026-12",
       "views": 618329
+    },
+    {
+      "period": "2027-01",
+      "views": 24942
     }
   ],
   "yearly": [
@@ -607,6 +611,10 @@
     {
       "period": "2026",
       "views": 5226588
+    },
+    {
+      "period": "2027",
+      "views": 24942
     }
   ]
 }

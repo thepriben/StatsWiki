@@ -4,7 +4,7 @@
   "title": "Black_Doves",
   "description": "British Television series",
   "image": "",
-  "total": 3645503,
+  "total": 3655271,
   "monthly": [
     {
       "period": "2024-12",
@@ -25,6 +25,10 @@
     {
       "period": "2026-12",
       "views": 303670
+    },
+    {
+      "period": "2027-01",
+      "views": 9768
     }
   ],
   "yearly": [
@@ -39,6 +43,10 @@
     {
       "period": "2026",
       "views": 1227398
+    },
+    {
+      "period": "2027",
+      "views": 9768
     }
   ]
 }

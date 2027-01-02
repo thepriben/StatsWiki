@@ -4,7 +4,7 @@
   "title": "Michelle_Visage",
   "description": "American singer, radio DJ, TV host",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Michelle_Visage_%28cropped%29.jpg?width=64",
-  "total": 2028233,
+  "total": 2087831,
   "monthly": [
     {
       "period": "2017-05",
@@ -137,6 +137,10 @@
     {
       "period": "2026-12",
       "views": 52390
+    },
+    {
+      "period": "2027-01",
+      "views": 59598
     }
   ],
   "yearly": [
@@ -179,6 +183,10 @@
     {
       "period": "2026",
       "views": 52390
+    },
+    {
+      "period": "2027",
+      "views": 59598
     }
   ]
 }

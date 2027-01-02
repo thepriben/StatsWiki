@@ -4,7 +4,7 @@
   "title": "Matthew_Broderick",
   "description": "American actor (born 1962)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Matthew_Broderick_2022.jpg?width=64",
-  "total": 3334728,
+  "total": 3347313,
   "monthly": [
     {
       "period": "2015-08",
@@ -281,6 +281,10 @@
     {
       "period": "2026-12",
       "views": 29085
+    },
+    {
+      "period": "2027-01",
+      "views": 12585
     }
   ],
   "yearly": [
@@ -331,6 +335,10 @@
     {
       "period": "2026",
       "views": 185851
+    },
+    {
+      "period": "2027",
+      "views": 12585
     }
   ]
 }

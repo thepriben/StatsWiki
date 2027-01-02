@@ -4,7 +4,7 @@
   "title": "XXX:_State_of_the_Union",
   "description": "2005 film by Lee Tamahori",
   "image": "",
-  "total": 17534424,
+  "total": 17613307,
   "monthly": [
     {
       "period": "2016-07",
@@ -273,6 +273,10 @@
     {
       "period": "2026-12",
       "views": 1042846
+    },
+    {
+      "period": "2027-01",
+      "views": 78883
     }
   ],
   "yearly": [
@@ -319,6 +323,10 @@
     {
       "period": "2026",
       "views": 3073054
+    },
+    {
+      "period": "2027",
+      "views": 78883
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Katherine_Parkinson",
   "description": "British actress",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Katherine_Parkinson_at_BAFTA_2026_%28cropped%29.jpg?width=64",
-  "total": 567194,
+  "total": 581017,
   "monthly": [
     {
       "period": "2015-08",
@@ -73,6 +73,10 @@
     {
       "period": "2026-12",
       "views": 267538
+    },
+    {
+      "period": "2027-01",
+      "views": 13823
     }
   ],
   "yearly": [
@@ -115,6 +119,10 @@
     {
       "period": "2026",
       "views": 319221
+    },
+    {
+      "period": "2027",
+      "views": 13823
     }
   ]
 }

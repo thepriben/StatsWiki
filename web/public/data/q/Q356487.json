@@ -4,7 +4,7 @@
   "title": "Tim_McGraw",
   "description": "American country singer and actor (born 1967)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tim_McGraw_October_24_2015.jpg?width=64",
-  "total": 1255692,
+  "total": 1268072,
   "monthly": [
     {
       "period": "2016-04",
@@ -149,6 +149,10 @@
     {
       "period": "2026-11",
       "views": 74570
+    },
+    {
+      "period": "2027-01",
+      "views": 12380
     }
   ],
   "yearly": [
@@ -191,6 +195,10 @@
     {
       "period": "2026",
       "views": 160536
+    },
+    {
+      "period": "2027",
+      "views": 12380
     }
   ]
 }

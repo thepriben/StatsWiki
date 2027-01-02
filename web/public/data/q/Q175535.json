@@ -4,7 +4,7 @@
   "title": "Matt_Damon",
   "description": "American actor (born 1970)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/MattDamon-byPhilipRomano2.jpg?width=64",
-  "total": 22665461,
+  "total": 22676583,
   "monthly": [
     {
       "period": "2015-07",
@@ -497,6 +497,10 @@
     {
       "period": "2026-12",
       "views": 233177
+    },
+    {
+      "period": "2027-01",
+      "views": 11122
     }
   ],
   "yearly": [
@@ -547,6 +551,10 @@
     {
       "period": "2026",
       "views": 4153074
+    },
+    {
+      "period": "2027",
+      "views": 11122
     }
   ]
 }

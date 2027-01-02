@@ -4,7 +4,7 @@
   "title": "Deaths_in_2025",
   "description": "deaths of notable people, organised by year",
   "image": "",
-  "total": 467863157,
+  "total": 467972025,
   "monthly": [
     {
       "period": "2015-07",
@@ -557,6 +557,10 @@
     {
       "period": "2026-12",
       "views": 4588483
+    },
+    {
+      "period": "2027-01",
+      "views": 108868
     }
   ],
   "yearly": [
@@ -607,6 +611,10 @@
     {
       "period": "2026",
       "views": 49206569
+    },
+    {
+      "period": "2027",
+      "views": 108868
     }
   ]
 }

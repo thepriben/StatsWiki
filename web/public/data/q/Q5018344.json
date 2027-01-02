@@ -4,7 +4,7 @@
   "title": "Calais_Campbell",
   "description": "American football player (born 1986)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Atlanta_Falcons_Calais_Campbell_MAY2023_Practice_%28cropped%29.png?width=64",
-  "total": 369690,
+  "total": 382291,
   "monthly": [
     {
       "period": "2017-03",
@@ -81,6 +81,10 @@
     {
       "period": "2026-11",
       "views": 8311
+    },
+    {
+      "period": "2027-01",
+      "views": 12601
     }
   ],
   "yearly": [
@@ -119,6 +123,10 @@
     {
       "period": "2026",
       "views": 84327
+    },
+    {
+      "period": "2027",
+      "views": 12601
     }
   ]
 }

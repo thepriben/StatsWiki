@@ -4,7 +4,7 @@
   "title": "The_Witch_(2015_film)",
   "description": "2015 film directed by Robert Eggers",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Witch_Logo.svg?width=64",
-  "total": 3494873,
+  "total": 3518883,
   "monthly": [
     {
       "period": "2015-08",
@@ -165,6 +165,10 @@
     {
       "period": "2026-12",
       "views": 263308
+    },
+    {
+      "period": "2027-01",
+      "views": 24010
     }
   ],
   "yearly": [
@@ -215,6 +219,10 @@
     {
       "period": "2026",
       "views": 315551
+    },
+    {
+      "period": "2027",
+      "views": 24010
     }
   ]
 }

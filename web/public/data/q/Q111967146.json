@@ -4,7 +4,7 @@
   "title": "Tulsa_King",
   "description": "American crime drama television series",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tulsa_King.png?width=64",
-  "total": 4699097,
+  "total": 4709820,
   "monthly": [
     {
       "period": "2022-11",
@@ -85,6 +85,10 @@
     {
       "period": "2026-12",
       "views": 403924
+    },
+    {
+      "period": "2027-01",
+      "views": 10723
     }
   ],
   "yearly": [
@@ -107,6 +111,10 @@
     {
       "period": "2026",
       "views": 842938
+    },
+    {
+      "period": "2027",
+      "views": 10723
     }
   ]
 }

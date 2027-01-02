@@ -4,7 +4,7 @@
   "title": "Cruella_(film)",
   "description": "2021 film directed by Craig Gillespie",
   "image": "",
-  "total": 4081581,
+  "total": 4102554,
   "monthly": [
     {
       "period": "2021-02",
@@ -57,6 +57,10 @@
     {
       "period": "2026-10",
       "views": 18306
+    },
+    {
+      "period": "2027-01",
+      "views": 20973
     }
   ],
   "yearly": [
@@ -79,6 +83,10 @@
     {
       "period": "2026",
       "views": 18306
+    },
+    {
+      "period": "2027",
+      "views": 20973
     }
   ]
 }

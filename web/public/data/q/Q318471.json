@@ -2,9 +2,9 @@
   "qid": "Q318471",
   "label": "Nigel Farage",
   "title": "Nigel_Farage",
-  "description": "British politician",
+  "description": "British politician (born 1964)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Nigel_Farage_%2845718080574%29_%28cropped%29.jpg?width=64",
-  "total": 5166264,
+  "total": 5200977,
   "monthly": [
     {
       "period": "2016-06",
@@ -137,6 +137,10 @@
     {
       "period": "2026-09",
       "views": 45581
+    },
+    {
+      "period": "2027-01",
+      "views": 34713
     }
   ],
   "yearly": [
@@ -171,6 +175,10 @@
     {
       "period": "2026",
       "views": 885651
+    },
+    {
+      "period": "2027",
+      "views": 34713
     }
   ]
 }

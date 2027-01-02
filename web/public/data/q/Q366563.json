@@ -4,7 +4,7 @@
   "title": "Dick_Clark",
   "description": "American radio and television personality (1929–2012)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Dick_Clark_American_Bandstand_1961.JPG?width=64",
-  "total": 827763,
+  "total": 880654,
   "monthly": [
     {
       "period": "2015-12",
@@ -73,6 +73,10 @@
     {
       "period": "2026-12",
       "views": 9092
+    },
+    {
+      "period": "2027-01",
+      "views": 52891
     }
   ],
   "yearly": [
@@ -123,6 +127,10 @@
     {
       "period": "2026",
       "views": 73056
+    },
+    {
+      "period": "2027",
+      "views": 52891
     }
   ]
 }

@@ -2,9 +2,9 @@
   "qid": "Q28974",
   "label": "Earth, Wind & Fire",
   "title": "Earth,_Wind_&_Fire",
-  "description": "American funk band from Chicago",
+  "description": "American musical group",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Earth_Wind_and_Fire.jpg?width=64",
-  "total": 910280,
+  "total": 964203,
   "monthly": [
     {
       "period": "2016-01",
@@ -105,6 +105,10 @@
     {
       "period": "2026-09",
       "views": 21048
+    },
+    {
+      "period": "2027-01",
+      "views": 53923
     }
   ],
   "yearly": [
@@ -143,6 +147,10 @@
     {
       "period": "2026",
       "views": 65868
+    },
+    {
+      "period": "2027",
+      "views": 53923
     }
   ]
 }

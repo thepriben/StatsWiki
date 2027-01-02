@@ -4,7 +4,7 @@
   "title": "PDC_World_Darts_Championship",
   "description": "annual World Darts Championship, organised by the Professional Darts Corporation (PDC)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/2009_World_Darts_Championship.jpg?width=64",
-  "total": 3104856,
+  "total": 3140506,
   "monthly": [
     {
       "period": "2015-12",
@@ -93,6 +93,10 @@
     {
       "period": "2026-12",
       "views": 297414
+    },
+    {
+      "period": "2027-01",
+      "views": 35650
     }
   ],
   "yearly": [
@@ -143,6 +147,10 @@
     {
       "period": "2026",
       "views": 568065
+    },
+    {
+      "period": "2027",
+      "views": 35650
     }
   ]
 }

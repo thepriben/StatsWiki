@@ -4,7 +4,7 @@
   "title": "Scott_Eastwood",
   "description": "American actor (born 1986)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Scott_Eastwood_2025.jpg?width=64",
-  "total": 6076807,
+  "total": 6087447,
   "monthly": [
     {
       "period": "2015-07",
@@ -213,6 +213,10 @@
     {
       "period": "2026-12",
       "views": 723759
+    },
+    {
+      "period": "2027-01",
+      "views": 10640
     }
   ],
   "yearly": [
@@ -259,6 +263,10 @@
     {
       "period": "2026",
       "views": 861207
+    },
+    {
+      "period": "2027",
+      "views": 10640
     }
   ]
 }

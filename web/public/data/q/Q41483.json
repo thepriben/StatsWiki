@@ -4,7 +4,7 @@
   "title": "The_Good,_the_Bad_and_the_Ugly",
   "description": "1966 film directed by Sergio Leone",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Il_buono%2C_il_brutto%2C_il_cattivo.png?width=64",
-  "total": 464375,
+  "total": 473871,
   "monthly": [
     {
       "period": "2016-07",
@@ -49,6 +49,10 @@
     {
       "period": "2026-12",
       "views": 239548
+    },
+    {
+      "period": "2027-01",
+      "views": 9496
     }
   ],
   "yearly": [
@@ -71,6 +75,10 @@
     {
       "period": "2026",
       "views": 247795
+    },
+    {
+      "period": "2027",
+      "views": 9496
     }
   ]
 }

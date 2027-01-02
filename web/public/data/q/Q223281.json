@@ -4,7 +4,7 @@
   "title": "Laura_Linney",
   "description": "American actress",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Laura_Linney_Berlinale_2017.jpg?width=64",
-  "total": 3562980,
+  "total": 3575333,
   "monthly": [
     {
       "period": "2015-07",
@@ -193,6 +193,10 @@
     {
       "period": "2026-12",
       "views": 134287
+    },
+    {
+      "period": "2027-01",
+      "views": 12353
     }
   ],
   "yearly": [
@@ -243,6 +247,10 @@
     {
       "period": "2026",
       "views": 235374
+    },
+    {
+      "period": "2027",
+      "views": 12353
     }
   ]
 }

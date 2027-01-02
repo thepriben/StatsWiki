@@ -4,7 +4,7 @@
   "title": "Dustin_Hoffman",
   "description": "American actor (born 1937)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Dustin_Hoffman_at_the_2025_Toronto_International_Film_Festival._02_%28cropped%29.jpg?width=64",
-  "total": 1485545,
+  "total": 1495041,
   "monthly": [
     {
       "period": "2015-12",
@@ -181,6 +181,10 @@
     {
       "period": "2026-12",
       "views": 19966
+    },
+    {
+      "period": "2027-01",
+      "views": 9496
     }
   ],
   "yearly": [
@@ -231,6 +235,10 @@
     {
       "period": "2026",
       "views": 385470
+    },
+    {
+      "period": "2027",
+      "views": 9496
     }
   ]
 }

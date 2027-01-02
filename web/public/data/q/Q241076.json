@@ -4,7 +4,7 @@
   "title": "Mary_Bell",
   "description": "English killer (1957–2026)",
   "image": "",
-  "total": 409434,
+  "total": 649192,
   "monthly": [
     {
       "period": "2015-09",
@@ -37,6 +37,10 @@
     {
       "period": "2026-12",
       "views": 113307
+    },
+    {
+      "period": "2027-01",
+      "views": 239758
     }
   ],
   "yearly": [
@@ -63,6 +67,10 @@
     {
       "period": "2026",
       "views": 186281
+    },
+    {
+      "period": "2027",
+      "views": 239758
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "The_Other_Bennet_Sister",
   "description": "British television series",
   "image": "",
-  "total": 1444058,
+  "total": 1457672,
   "monthly": [
     {
       "period": "2025-12",
@@ -25,6 +25,10 @@
     {
       "period": "2026-12",
       "views": 179465
+    },
+    {
+      "period": "2027-01",
+      "views": 13614
     }
   ],
   "yearly": [
@@ -35,6 +39,10 @@
     {
       "period": "2026",
       "views": 1433567
+    },
+    {
+      "period": "2027",
+      "views": 13614
     }
   ]
 }

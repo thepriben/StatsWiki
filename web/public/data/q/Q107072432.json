@@ -4,7 +4,7 @@
   "title": "From_(TV_series)",
   "description": "2022 science fiction horror television series",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/From_%28Take_5_Productions%29.svg?width=64",
-  "total": 11017844,
+  "total": 11047778,
   "monthly": [
     {
       "period": "2022-02",
@@ -161,6 +161,10 @@
     {
       "period": "2026-12",
       "views": 824768
+    },
+    {
+      "period": "2027-01",
+      "views": 29934
     }
   ],
   "yearly": [
@@ -183,6 +187,10 @@
     {
       "period": "2026",
       "views": 4551393
+    },
+    {
+      "period": "2027",
+      "views": 29934
     }
   ]
 }

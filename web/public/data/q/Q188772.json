@@ -4,7 +4,7 @@
   "title": "Willem_Dafoe",
   "description": "American actor (1955-)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Willem_Dafoe_Cannes_2019.jpg?width=64",
-  "total": 5209088,
+  "total": 5225772,
   "monthly": [
     {
       "period": "2015-11",
@@ -233,6 +233,10 @@
     {
       "period": "2026-12",
       "views": 213358
+    },
+    {
+      "period": "2027-01",
+      "views": 16684
     }
   ],
   "yearly": [
@@ -279,6 +283,10 @@
     {
       "period": "2026",
       "views": 512170
+    },
+    {
+      "period": "2027",
+      "views": 16684
     }
   ]
 }

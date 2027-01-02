@@ -4,7 +4,7 @@
   "title": "Wikipedia:Contact_us",
   "description": "Wikimedia project page",
   "image": "",
-  "total": 52890768,
+  "total": 52902731,
   "monthly": [
     {
       "period": "2015-07",
@@ -513,6 +513,10 @@
     {
       "period": "2026-12",
       "views": 352247
+    },
+    {
+      "period": "2027-01",
+      "views": 11963
     }
   ],
   "yearly": [
@@ -563,6 +567,10 @@
     {
       "period": "2026",
       "views": 4885734
+    },
+    {
+      "period": "2027",
+      "views": 11963
     }
   ]
 }

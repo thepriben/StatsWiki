@@ -4,7 +4,7 @@
   "title": "Jumanji",
   "description": "American media franchise",
   "image": "",
-  "total": 2606983,
+  "total": 2630231,
   "monthly": [
     {
       "period": "2015-08",
@@ -105,6 +105,10 @@
     {
       "period": "2026-12",
       "views": 212321
+    },
+    {
+      "period": "2027-01",
+      "views": 23248
     }
   ],
   "yearly": [
@@ -147,6 +151,10 @@
     {
       "period": "2026",
       "views": 228749
+    },
+    {
+      "period": "2027",
+      "views": 23248
     }
   ]
 }

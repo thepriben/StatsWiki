@@ -4,7 +4,7 @@
   "title": "Maria_Bello",
   "description": "American actress",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Maria_Bello_%2831621213980%29.jpg?width=64",
-  "total": 1036622,
+  "total": 1048273,
   "monthly": [
     {
       "period": "2015-10",
@@ -69,6 +69,10 @@
     {
       "period": "2026-12",
       "views": 68965
+    },
+    {
+      "period": "2027-01",
+      "views": 11651
     }
   ],
   "yearly": [
@@ -111,6 +115,10 @@
     {
       "period": "2026",
       "views": 68965
+    },
+    {
+      "period": "2027",
+      "views": 11651
     }
   ]
 }

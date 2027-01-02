@@ -4,7 +4,7 @@
   "title": "Elon_Musk",
   "description": "businessman (born 1971)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Elon_Musk_%2854816836217%29_%28cropped_2%29_%28b%29.jpg?width=64",
-  "total": 178057629,
+  "total": 178076132,
   "monthly": [
     {
       "period": "2015-07",
@@ -557,6 +557,10 @@
     {
       "period": "2026-12",
       "views": 525399
+    },
+    {
+      "period": "2027-01",
+      "views": 18503
     }
   ],
   "yearly": [
@@ -607,6 +611,10 @@
     {
       "period": "2026",
       "views": 8201023
+    },
+    {
+      "period": "2027",
+      "views": 18503
     }
   ]
 }

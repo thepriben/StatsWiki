@@ -4,7 +4,7 @@
   "title": "New_Year",
   "description": "first day of the year according to some calendar (e.g., January 1 in the Julian and Gregorian calendar)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/New_Year_2016_in_the_city_of_Helsinki.jpg?width=64",
-  "total": 1528336,
+  "total": 1541113,
   "monthly": [
     {
       "period": "2015-12",
@@ -85,6 +85,10 @@
     {
       "period": "2026-12",
       "views": 10146
+    },
+    {
+      "period": "2027-01",
+      "views": 12777
     }
   ],
   "yearly": [
@@ -135,6 +139,10 @@
     {
       "period": "2026",
       "views": 34013
+    },
+    {
+      "period": "2027",
+      "views": 12777
     }
   ]
 }

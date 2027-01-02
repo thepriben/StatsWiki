@@ -4,7 +4,7 @@
   "title": "Peter_Weller",
   "description": "American actor (born 1947)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Peter_Weller_2016.jpg?width=64",
-  "total": 294740,
+  "total": 307794,
   "monthly": [
     {
       "period": "2017-11",
@@ -33,6 +33,10 @@
     {
       "period": "2026-12",
       "views": 154594
+    },
+    {
+      "period": "2027-01",
+      "views": 13054
     }
   ],
   "yearly": [
@@ -55,6 +59,10 @@
     {
       "period": "2026",
       "views": 154594
+    },
+    {
+      "period": "2027",
+      "views": 13054
     }
   ]
 }

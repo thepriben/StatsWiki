@@ -4,7 +4,7 @@
   "title": "Rob_Gronkowski",
   "description": "American football player (born 1989)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/190326-D-SW162-1977_%2846564316465%29.jpg?width=64",
-  "total": 13791053,
+  "total": 13820661,
   "monthly": [
     {
       "period": "2015-07",
@@ -361,6 +361,10 @@
     {
       "period": "2026-11",
       "views": 80556
+    },
+    {
+      "period": "2027-01",
+      "views": 29608
     }
   ],
   "yearly": [
@@ -411,6 +415,10 @@
     {
       "period": "2026",
       "views": 244963
+    },
+    {
+      "period": "2027",
+      "views": 29608
     }
   ]
 }

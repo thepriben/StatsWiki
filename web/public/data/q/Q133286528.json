@@ -4,7 +4,7 @@
   "title": "Your_Mother_Your_Mother_Your_Mother",
   "description": "upcoming film directed by Bassam Tariq",
   "image": "",
-  "total": 173415,
+  "total": 189920,
   "monthly": [
     {
       "period": "2026-06",
@@ -29,12 +29,20 @@
     {
       "period": "2026-12",
       "views": 23623
+    },
+    {
+      "period": "2027-01",
+      "views": 16505
     }
   ],
   "yearly": [
     {
       "period": "2026",
       "views": 173415
+    },
+    {
+      "period": "2027",
+      "views": 16505
     }
   ]
 }

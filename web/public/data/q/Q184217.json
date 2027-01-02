@@ -4,7 +4,7 @@
   "title": "The_Smashing_Pumpkins",
   "description": "American alternative rock band",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Smashing_Pumpkins_den_Atelier%2CLuxembourg.JPG?width=64",
-  "total": 193189,
+  "total": 233781,
   "monthly": [
     {
       "period": "2016-03",
@@ -53,6 +53,10 @@
     {
       "period": "2026-08",
       "views": 15891
+    },
+    {
+      "period": "2027-01",
+      "views": 40592
     }
   ],
   "yearly": [
@@ -83,6 +87,10 @@
     {
       "period": "2026",
       "views": 24947
+    },
+    {
+      "period": "2027",
+      "views": 40592
     }
   ]
 }

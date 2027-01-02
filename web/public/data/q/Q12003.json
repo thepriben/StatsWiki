@@ -4,7 +4,7 @@
   "title": "Cher",
   "description": "American singer, actress and television personality (born 1946)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Cher_%2850537941963%29_%28cropped%29.jpg?width=64",
-  "total": 27920651,
+  "total": 27932047,
   "monthly": [
     {
       "period": "2015-08",
@@ -545,6 +545,10 @@
     {
       "period": "2026-12",
       "views": 63376
+    },
+    {
+      "period": "2027-01",
+      "views": 11396
     }
   ],
   "yearly": [
@@ -595,6 +599,10 @@
     {
       "period": "2026",
       "views": 1543985
+    },
+    {
+      "period": "2027",
+      "views": 11396
     }
   ]
 }

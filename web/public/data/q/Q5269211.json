@@ -4,7 +4,7 @@
   "title": "Wikipedia:Featured_pictures",
   "description": "counterpart of Featured Articles for images",
   "image": "",
-  "total": 567209747,
+  "total": 567751753,
   "monthly": [
     {
       "period": "2019-07",
@@ -325,6 +325,10 @@
     {
       "period": "2026-12",
       "views": 16778945
+    },
+    {
+      "period": "2027-01",
+      "views": 542006
     }
   ],
   "yearly": [
@@ -359,6 +363,10 @@
     {
       "period": "2026",
       "views": 171225591
+    },
+    {
+      "period": "2027",
+      "views": 542006
     }
   ]
 }

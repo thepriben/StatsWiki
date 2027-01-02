@@ -4,7 +4,7 @@
   "title": "Derrick_Henry",
   "description": "American football player (born 1994)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Derrick_Henry_All-American_Bowl.jpg?width=64",
-  "total": 4842494,
+  "total": 4863066,
   "monthly": [
     {
       "period": "2015-09",
@@ -181,6 +181,10 @@
     {
       "period": "2026-11",
       "views": 36709
+    },
+    {
+      "period": "2027-01",
+      "views": 20572
     }
   ],
   "yearly": [
@@ -231,6 +235,10 @@
     {
       "period": "2026",
       "views": 232563
+    },
+    {
+      "period": "2027",
+      "views": 20572
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "The_Beautiful_South",
   "description": "English pop group formed at the end of the 1980s",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Paul_Heaton_w_mic_Beautiful_South_concert.jpg?width=64",
-  "total": 212173,
+  "total": 238519,
   "monthly": [
     {
       "period": "2015-10",
@@ -37,6 +37,10 @@
     {
       "period": "2026-12",
       "views": 10796
+    },
+    {
+      "period": "2027-01",
+      "views": 26346
     }
   ],
   "yearly": [
@@ -63,6 +67,10 @@
     {
       "period": "2026",
       "views": 75816
+    },
+    {
+      "period": "2027",
+      "views": 26346
     }
   ]
 }

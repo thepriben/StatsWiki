@@ -4,7 +4,7 @@
   "title": "Rose_Parade",
   "description": "annual parade in Pasadena, California",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Rose_Parade_2017_%2832465317371%29.jpg?width=64",
-  "total": 419334,
+  "total": 435044,
   "monthly": [
     {
       "period": "2016-01",
@@ -53,6 +53,10 @@
     {
       "period": "2026-12",
       "views": 10660
+    },
+    {
+      "period": "2027-01",
+      "views": 15710
     }
   ],
   "yearly": [
@@ -99,6 +103,10 @@
     {
       "period": "2026",
       "views": 37271
+    },
+    {
+      "period": "2027",
+      "views": 15710
     }
   ]
 }

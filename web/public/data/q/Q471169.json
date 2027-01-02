@@ -4,7 +4,7 @@
   "title": "When_Harry_Met_Sally...",
   "description": "1989 film by Rob Reiner",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Harry%2C_ti_presento_Sally..._-_Logo_originale_del_film.jpg?width=64",
-  "total": 489271,
+  "total": 502341,
   "monthly": [
     {
       "period": "2016-12",
@@ -45,6 +45,10 @@
     {
       "period": "2026-12",
       "views": 15048
+    },
+    {
+      "period": "2027-01",
+      "views": 13070
     }
   ],
   "yearly": [
@@ -71,6 +75,10 @@
     {
       "period": "2026",
       "views": 29080
+    },
+    {
+      "period": "2027",
+      "views": 13070
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Cristiano_Ronaldo",
   "description": "Portuguese association football player (born 1985)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Cristiano_Ronaldo_Croatia_v_Portugal_2_July_2026-075_%28cropped%29.jpg?width=64",
-  "total": 160306682,
+  "total": 160325439,
   "monthly": [
     {
       "period": "2015-07",
@@ -557,6 +557,10 @@
     {
       "period": "2026-12",
       "views": 623426
+    },
+    {
+      "period": "2027-01",
+      "views": 18757
     }
   ],
   "yearly": [
@@ -607,6 +611,10 @@
     {
       "period": "2026",
       "views": 15001793
+    },
+    {
+      "period": "2027",
+      "views": 18757
     }
   ]
 }

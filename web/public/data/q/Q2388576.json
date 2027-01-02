@@ -4,7 +4,7 @@
   "title": "Taika_Waititi",
   "description": "New Zealand filmmaker, actor, and comedian (born 1975)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Taika_Waititi_photo_by_pouria_afkhami_%28cropped%29.jpg?width=64",
-  "total": 14299442,
+  "total": 14320024,
   "monthly": [
     {
       "period": "2017-04",
@@ -337,6 +337,10 @@
     {
       "period": "2026-12",
       "views": 37124
+    },
+    {
+      "period": "2027-01",
+      "views": 20582
     }
   ],
   "yearly": [
@@ -379,6 +383,10 @@
     {
       "period": "2026",
       "views": 252757
+    },
+    {
+      "period": "2027",
+      "views": 20582
     }
   ]
 }

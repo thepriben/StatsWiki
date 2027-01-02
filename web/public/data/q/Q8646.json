@@ -4,7 +4,7 @@
   "title": "Hong_Kong",
   "description": "city and special administrative region of China",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Hong_Kong_from_Victoria_Peak1.jpg?width=64",
-  "total": 31246394,
+  "total": 31257680,
   "monthly": [
     {
       "period": "2015-07",
@@ -537,6 +537,10 @@
     {
       "period": "2026-12",
       "views": 46367
+    },
+    {
+      "period": "2027-01",
+      "views": 11286
     }
   ],
   "yearly": [
@@ -587,6 +591,10 @@
     {
       "period": "2026",
       "views": 590116
+    },
+    {
+      "period": "2027",
+      "views": 11286
     }
   ]
 }

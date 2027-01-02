@@ -4,7 +4,7 @@
   "title": "List_of_films_set_around_New_Year",
   "description": "Wikimedia list article",
   "image": "",
-  "total": 26202,
+  "total": 36068,
   "monthly": [
     {
       "period": "2016-12",
@@ -13,6 +13,10 @@
     {
       "period": "2026-12",
       "views": 9543
+    },
+    {
+      "period": "2027-01",
+      "views": 9866
     }
   ],
   "yearly": [
@@ -23,6 +27,10 @@
     {
       "period": "2026",
       "views": 9543
+    },
+    {
+      "period": "2027",
+      "views": 9866
     }
   ]
 }

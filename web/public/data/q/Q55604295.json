@@ -4,7 +4,7 @@
   "title": "Ashe_(singer)",
   "description": "American singer-songwriter",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ashe-yellow-performance-2025.jpg?width=64",
-  "total": 459814,
+  "total": 521437,
   "monthly": [
     {
       "period": "2021-05",
@@ -21,6 +21,10 @@
     {
       "period": "2026-12",
       "views": 116587
+    },
+    {
+      "period": "2027-01",
+      "views": 61623
     }
   ],
   "yearly": [
@@ -31,6 +35,10 @@
     {
       "period": "2026",
       "views": 431094
+    },
+    {
+      "period": "2027",
+      "views": 61623
     }
   ]
 }

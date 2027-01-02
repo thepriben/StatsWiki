@@ -4,7 +4,7 @@
   "title": "A",
   "description": "1st letter of the basic Latin alphabet",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Latin_alphabet_Aa.svg?width=64",
-  "total": 15974238,
+  "total": 15983867,
   "monthly": [
     {
       "period": "2015-11",
@@ -225,6 +225,10 @@
     {
       "period": "2026-12",
       "views": 303280
+    },
+    {
+      "period": "2027-01",
+      "views": 9629
     }
   ],
   "yearly": [
@@ -263,6 +267,10 @@
     {
       "period": "2026",
       "views": 3724860
+    },
+    {
+      "period": "2027",
+      "views": 9629
     }
   ]
 }

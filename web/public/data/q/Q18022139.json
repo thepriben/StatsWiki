@@ -4,7 +4,7 @@
   "title": "Jacoby_Brissett",
   "description": "American football player (born 1992)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Jacoby_Brissett.jpg?width=64",
-  "total": 1647513,
+  "total": 1678350,
   "monthly": [
     {
       "period": "2016-04",
@@ -105,6 +105,10 @@
     {
       "period": "2026-12",
       "views": 14320
+    },
+    {
+      "period": "2027-01",
+      "views": 30837
     }
   ],
   "yearly": [
@@ -143,6 +147,10 @@
     {
       "period": "2026",
       "views": 252440
+    },
+    {
+      "period": "2027",
+      "views": 30837
     }
   ]
 }

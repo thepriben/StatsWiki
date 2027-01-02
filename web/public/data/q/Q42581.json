@@ -4,7 +4,7 @@
   "title": "Keira_Knightley",
   "description": "British actress (born 1985)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/KeiraKnightleyByAndreaRaffin2011_%28cropped%29.jpg?width=64",
-  "total": 15939557,
+  "total": 15951876,
   "monthly": [
     {
       "period": "2015-07",
@@ -481,6 +481,10 @@
     {
       "period": "2026-12",
       "views": 442276
+    },
+    {
+      "period": "2027-01",
+      "views": 12319
     }
   ],
   "yearly": [
@@ -531,6 +535,10 @@
     {
       "period": "2026",
       "views": 1021824
+    },
+    {
+      "period": "2027",
+      "views": 12319
     }
   ]
 }

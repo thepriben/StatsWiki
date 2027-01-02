@@ -4,7 +4,7 @@
   "title": "Napoleon",
   "description": "French military leader, French Emperor 1804–1814 and again in 1815 (1769–1821)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Jacques-Louis_David_-_The_Emperor_Napoleon_in_His_Study_at_the_Tuileries_-_Google_Art_Project.jpg?width=64",
-  "total": 49532539,
+  "total": 49542397,
   "monthly": [
     {
       "period": "2015-07",
@@ -557,6 +557,10 @@
     {
       "period": "2026-12",
       "views": 296990
+    },
+    {
+      "period": "2027-01",
+      "views": 9858
     }
   ],
   "yearly": [
@@ -607,6 +611,10 @@
     {
       "period": "2026",
       "views": 3930943
+    },
+    {
+      "period": "2027",
+      "views": 9858
     }
   ]
 }

@@ -4,7 +4,7 @@
   "title": "Zoe_Saldaña",
   "description": "American actress (born 1978)",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Zoe_Salda%C3%B1a_at_the_2024_Toronto_International_Film_Festival_%28cropped%29.jpg?width=64",
-  "total": 13465847,
+  "total": 13475975,
   "monthly": [
     {
       "period": "2022-03",
@@ -185,6 +185,10 @@
     {
       "period": "2026-12",
       "views": 136090
+    },
+    {
+      "period": "2027-01",
+      "views": 10128
     }
   ],
   "yearly": [
@@ -207,6 +211,10 @@
     {
       "period": "2026",
       "views": 2050428
+    },
+    {
+      "period": "2027",
+      "views": 10128
     }
   ]
 }
